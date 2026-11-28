@@ -1,0 +1,107 @@
+# GigBid runtime configuration. Every node's model, every budget, every bidding rule and
+# every threshold lives here (never in code) so the 2 Nov "platform policy update" is a
+# config edit. Environment variables override with GIGBID__SECTION__KEY=value.
+
+marketplace:
+  mode: gigsim              # gigsim | upwork_live   (R1: one port, two adapters)
+  gigsim_base_url: ${GIGSIM_BASE_URL:-http://127.0.0.1:8081}
+  upwork_mcp_url: https://mcp.upwork.com/mcp
+  max_requests_per_minute: 60          # stays under GigSim's 120/min per token
+  live_poll_interval_minutes: 240      # justified in docs/RUNBOOK.md
+  request_timeout_s: 8
+  max_retries: 3
+
+mcp:
+  transport: memory          # memory (in-process MCP sessions) | http (docker compose)
+  urls:
+    portfolio: http://portfolio-mcp:9101/mcp
+    marketplace: http://marketplace-mcp:9102/mcp
+    workspace: http://workspace-mcp:9103/mcp
+  # A6: each agent only sees the tools it needs, filtered by name
+  allowlists:
+    scout: [search_jobs, get_job, get_events]
+    risk_assessor: [get_client_history]
+    fit_matcher: [search_evidence, list_skills]
+    pricing: [get_pricing_stats, get_connects_balance, get_policy]
+    writer: [search_evidence, get_case_study]
+    critic: [search_evidence]
+    client_liaison: [list_conversations, get_events, free_slots, create_interview_hold, create_email_draft]
+    approval_executor: [create_proposal_draft, submit_proposal, send_message]
+    # baseline only (R&D question C): one agent holding every tool
+    single_agent: [search_jobs, get_job, get_client_history, get_connects_balance, get_pricing_stats, get_policy, list_conversations, get_events,
+                   create_proposal_draft, submit_proposal, send_message, search_evidence, get_case_study, list_skills]
+
+models:
+  profile: open              # open (required) | paid (optional)
+  profiles:
+    open:
+      provider: ${LLM_PROVIDER:-offline}   # offline | openai_compat
+      base_url: ${LLM_BASE_URL:-https://api.groq.com/openai/v1}
+      api_key_env: LLM_API_KEY
+      nodes:                 # route by node: small models for cheap frequent nodes
+        scout: openai/gpt-oss-20b
+        analyst: openai/gpt-oss-20b
+        risk_assessor: openai/gpt-oss-20b
+        fit_matcher: openai/gpt-oss-20b
+        pricing: openai/gpt-oss-20b
+        compliance: openai/gpt-oss-20b
+        intent: openai/gpt-oss-20b
+        writer: openai/gpt-oss-120b
+        critic: openai/gpt-oss-120b
+        client_liaison: openai/gpt-oss-120b
+        judge: openai/gpt-oss-120b
+      fallback_model: qwen/qwen3-32b
+      usd_per_mtok: {in: 0.0, out: 0.0}   # free tier / local
+    paid:
+      provider: openai_compat
+      base_url: https://api.openai.com/v1
+      api_key_env: OPENAI_API_KEY
+      nodes: {writer: gpt-5-mini, critic: gpt-5-mini, judge: gpt-5-mini}
+      fallback_model: gpt-5-nano
+      usd_per_mtok: {in: 0.25, out: 2.0}
+  embeddings: BAAI/bge-small-en-v1.5      # open, CPU (fastembed / ONNX)
+  reranker: Xenova/ms-marco-MiniLM-L-6-v2 # open cross-encoder, CPU
+  embeddings_backend: ${EMBEDDINGS_BACKEND:-fastembed}   # fastembed | hashing
+
+rag:
+  shipped_variant: v10_graded        # chosen by evals/results/rag_variants*.json + ablation.json (docs/adr/0003)
+  base_variants: [v5_multivector]    # candidates for v10_graded; grading adds honest refusals
+  k: 5
+  min_evidence_score: 0.30           # corrective loop: below this the claim is refused
+
+budgets:
+  max_graph_steps: 40
+  max_revisions: 2
+  max_tokens_per_job: 24000
+  declared_p95_latency_s: {job_analysed: 6.0, proposal: 15.0}
+  declared_usd: {job_analysed: 0.002, proposal: 0.01}
+
+thresholds:
+  minimum_fit_score: 0.45
+  watch_fit_score: 0.30
+  maximum_risk_score: 0.60
+  max_unsupported_claims: 0
+  max_proposal_words: 220
+
+# Bidding rules. The change request is absorbed here.
+bidding:
+  weekly_connects_budget_default: 80
+  min_expected_value_per_connect_usd: 1.5   # skip if expected value / connects is below this
+  price_floor_multiplier: 1.0               # never bid below persona floor * this
+  respect_budget_ceiling: true
+  # 2 Nov 2026 policy update (GigSim policy version 2026-11-02):
+  # bids above the client's budget cost 4 extra Connects; boosts cost 6.
+  policy_updates:
+    - id: "2026-11-02-over-budget-surcharge"
+      enabled: true
+      surcharge_connects_if_over_budget: 4
+      allow_boost: false
+
+guardrails:
+  strip_injection: true      # remove instruction-like lines from untrusted text before use
+  output_filter: true        # Compliance drops injected payload echoes from outgoing text
+
+autonomy:
+  default_level: suggest          # suggest | auto_skip_low_fit (never auto-send)
+
+prompts_version: v3
