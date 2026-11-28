@@ -17,12 +17,9 @@
 | CI: lint, unit, contract, integration, Playwright, 30-job smoke eval with gates | `.github/workflows/` |
 
 ## Only you can do these (before the deadline)
-1. **GitHub:** create a public repo and commit your work in meaningful steps, not one giant commit
-   (the brief says commit history is reviewed). Never commit `.env`.
-2. **Deploy** with the single-container image `infra/docker/deploy.Dockerfile` (UI + API + worker + MCP servers +
-   GigSim stand-in; it needs about 1.5 GB RAM because the embedding and reranker models load in memory). On Render: New Web Service → Docker →
-   Dockerfile path `infra/docker/deploy.Dockerfile`, root = repo. Set `APP_SECRET_KEY`, `TOKEN_ENCRYPTION_KEY`,
-   `REVIEWER_PASSWORD` (and `EMBEDDINGS_BACKEND=hashing` if the free tier has < 1 GB RAM). Put the URL in the README. Keep it live until grades are released.
+1. ~~GitHub~~ **Done:** https://github.com/fastiantaha23/gigbid (public; CI green).
+2. ~~Deploy~~ **Done:** https://gigbid-z39o.onrender.com on Render's free tier (Blueprint `render.yaml`). It uses the light
+   hashing retrieval backend to fit 512 MB; the evaluated numbers used the real open models (documented). It sleeps when idle.
 3. **Reviewer login:** `reviewer@gigbid.dev` plus the password you set. Put it in a **private Classroom comment**, never in the repo.
 4. **3-minute demo video:** one job inbox → approved proposal, one scam caught, one injected instruction
    ignored, one client reply handled. The flow in `docs/images/screens/` is a ready script.

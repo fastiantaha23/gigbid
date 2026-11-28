@@ -1,5 +1,7 @@
 # GigBid: a multi-agent freelancer copilot
 
+[![CI](https://github.com/fastiantaha23/gigbid/actions/workflows/ci.yml/badge.svg)](https://github.com/fastiantaha23/gigbid/actions/workflows/ci.yml)
+
 ![demo](docs/images/demo.gif)
 
 **GigBid finds freelance jobs, decides which ones are worth your Connects, and drafts proposals in
@@ -12,7 +14,7 @@ and a worker with schedules, tracing, guardrails and budgets. It is open-model f
 
 | | |
 |---|---|
-| Live demo | _add your deployed URL here_ (reviewer login in the Classroom private comment) |
+| Live demo | **https://gigbid-z39o.onrender.com** (reviewer login in the Classroom private comment; free tier sleeps when idle, first load can take ~1 min) |
 | Demo video (3 min) | _add link_ |
 | Technical write-up | _add link_ |
 | Portfolio MCP server | [`mcp_servers/portfolio`](mcp_servers/portfolio/README.md) (`uvx … gigbid-portfolio-mcp` or Docker) |
