@@ -1,0 +1,67 @@
+# docker compose -f infra/docker-compose.yml up --build
+# web :8080 -> api :8000 -> (MCP over Streamable HTTP) portfolio :9101, marketplace :9102, workspace :9103
+# marketplace MCP -> GigSim stand-in :8081.  worker = Arq on Redis.  Postgres = LangGraph checkpointer.
+# Ollama serves the open profile locally (LLM_PROVIDER=openai_compat, LLM_BASE_URL=http://ollama:11434/v1).
+x-py: &py
+  build: { context: .., dockerfile: infra/docker/python.Dockerfile }
+  env_file:
+    - path: ../.env
+      required: false
+  environment: &pyenv
+    DATABASE_URL: postgresql://gigbid:gigbid@postgres:5432/gigbid
+    REDIS_URL: redis://redis:6379/0
+    GIGSIM_BASE_URL: http://gigsim:8081
+    MCP_TRANSPORT: http
+    PORTFOLIO_MCP_URL: http://portfolio-mcp:9101/mcp
+    MARKETPLACE_MCP_URL: http://marketplace-mcp:9102/mcp
+    WORKSPACE_MCP_URL: http://workspace-mcp:9103/mcp
+    GIGBID_DB: /data/gigbid.db
+  volumes: [appdata:/data, vectors:/app/data/processed/emb_cache]
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment: { POSTGRES_USER: gigbid, POSTGRES_PASSWORD: gigbid, POSTGRES_DB: gigbid }
+    volumes: [pg:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U gigbid"], interval: 5s, retries: 10 }
+  redis:
+    image: redis:7-alpine
+  ollama:
+    image: ollama/ollama:0.5.4
+    volumes: [ollama:/root/.ollama]
+    profiles: [local-llm]          # `--profile local-llm` (needs ~4 GB RAM for qwen3:4b)
+  gigsim:
+    <<: *py
+    command: uvicorn sim.gigsim_standin.app:app --host 0.0.0.0 --port 8081
+  portfolio-mcp:
+    <<: *py
+    command: python -m mcp_servers.portfolio.server --http 9101
+  marketplace-mcp:
+    <<: *py
+    command: python -m mcp_servers.marketplace.server --http 9102
+    depends_on: [gigsim]
+  workspace-mcp:
+    <<: *py
+    command: python -m mcp_servers.workspace.server --http 9103
+  api:
+    <<: *py
+    environment: { <<: *pyenv, WORKER_MODE: arq }
+    command: uvicorn apps.api.main:app --host 0.0.0.0 --port 8000
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_started }
+      portfolio-mcp: { condition: service_started }
+      marketplace-mcp: { condition: service_started }
+      workspace-mcp: { condition: service_started }
+    ports: ["8000:8000"]
+  worker:
+    <<: *py
+    environment: { <<: *pyenv, WORKER_MODE: arq }
+    command: arq worker.tasks.WorkerSettings
+    depends_on: [api, redis]
+  web:
+    build: { context: .., dockerfile: infra/docker/web.Dockerfile }
+    depends_on: [api]
+    ports: ["8080:80"]
+
+volumes: { pg: {}, appdata: {}, vectors: {}, ollama: {} }
