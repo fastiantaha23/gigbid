@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/processed/
+node_modules/
+apps/web/dist/
+apps/web/test-results/
+apps/web/playwright-report/
+apps/web/openapi.json
+*.db
+*.db-wal
+*.db-shm
+.pytest_cache/
+.ruff_cache/
+.claude/

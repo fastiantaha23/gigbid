@@ -1,0 +1,51 @@
+[project]
+name = "gigbid"
+version = "1.0.0"
+description = "GigBid: a multi-agent freelancer copilot (LangGraph + MCP + advanced RAG) - AI-4016"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi==0.165.0",
+  "uvicorn[standard]==0.54.0",
+  "pydantic==2.14.4",
+  "pyyaml==6.0.4",
+  "langgraph==1.2.24",
+  "langgraph-checkpoint-sqlite==3.1.3",
+  "langchain-core==1.8.5",
+  "langchain-mcp-adapters==0.3.2",
+  "mcp==1.30.0",
+  "httpx==0.29.0",
+  "anyio==4.16.0",
+  "python-dotenv==1.2.4",
+  "numpy==2.5.5",
+  "rank-bm25==0.2.2",
+  "fastembed==0.9.1",
+  "cryptography==50.0.2",
+  "sse-starlette==3.7.1",
+  "arq==0.28.0",
+  "pypdf==7.2.0",
+]
+
+[project.scripts]
+gigbid-portfolio-mcp = "mcp_servers.portfolio.server:main"
+
+[project.optional-dependencies]
+postgres = ["langgraph-checkpoint-postgres", "psycopg[binary]"]
+baselines = ["langgraph-supervisor==0.0.31"]
+report = ["reportlab==5.1.2", "matplotlib==3.11.2"]
+dev = ["pytest==9.2.0", "pytest-asyncio==1.5.0", "ruff==0.17.6"]
+
+[tool.setuptools.packages.find]
+include = ["agent*", "rag*", "mcp_servers*", "apps*", "worker*", "evals*", "sim*"]
+
+[tool.ruff]
+line-length = 160
+extend-exclude = ["apps/web", "data", ".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501", "I001"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "mcp_servers"]
+asyncio_default_fixture_loop_scope = "function"
+filterwarnings = ["ignore::DeprecationWarning"]

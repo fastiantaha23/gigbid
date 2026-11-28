@@ -1,0 +1,3613 @@
+{
+ "persona_id": "ai_ml",
+ "display_name": "Ayesha Raza (synthetic)",
+ "headline": "AI/ML Engineer - LLM apps, RAG, classical ML",
+ "hourly_rate_usd": 35,
+ "minimum_project_budget_usd": 300,
+ "skills": [
+  "AWS",
+  "Airflow",
+  "Docker",
+  "FAISS",
+  "FastAPI",
+  "Hugging Face",
+  "LLM",
+  "LLM evaluation",
+  "LangChain",
+  "LangGraph",
+  "LayoutLM",
+  "LightGBM",
+  "MLOps",
+  "MLflow",
+  "NLP",
+  "OCR",
+  "ONNX",
+  "OpenAI",
+  "Pinecone",
+  "Postgres",
+  "Prophet",
+  "PyTorch",
+  "Python",
+  "RAG",
+  "Redis",
+  "SQL",
+  "Whisper",
+  "XGBoost",
+  "YOLO",
+  "agents",
+  "anomaly detection",
+  "classification",
+  "computer vision",
+  "graph features",
+  "implicit feedback",
+  "model evaluation",
+  "pandas",
+  "prompt engineering",
+  "pytest",
+  "recommender systems",
+  "scikit-learn",
+  "spaCy",
+  "speech-to-text",
+  "time series",
+  "tool calling",
+  "transformers"
+ ],
+ "items": [
+  {
+   "id": "ai_ml-cv",
+   "persona": "ai_ml",
+   "type": "cv",
+   "project": null,
+   "title": "Curriculum vitae",
+   "text": "Ayesha Raza (synthetic) - AI/ML Engineer - LLM apps, RAG, classical ML.\nSkills: AWS, Airflow, Docker, FAISS, FastAPI, Hugging Face, LLM, LLM evaluation, LangChain, LangGraph, LayoutLM, LightGBM, MLOps, MLflow, NLP, OCR, ONNX, OpenAI, Pinecone, Postgres, Prophet, PyTorch, Python, RAG, Redis, SQL, Whisper, XGBoost, YOLO, agents, anomaly detection, classification, computer vision, graph features, implicit feedback, model evaluation, pandas, prompt engineering, pytest, recommender systems, scikit-learn, spaCy, speech-to-text, time series, tool calling, transformers.\n- Telecom churn prediction (telecom): Cut false negatives on the retention list by 18% using gradient boosting and calibrated thresholds.\n- RAG helpdesk assistant (saas): Answered 62% of tier-1 tickets with cited sources, latency under 2 s.\n- Invoice extraction pipeline (fintech): Field-level F1 of 0.93 on 4,000 vendor invoices.\n- Retail demand forecasting (retail): Reduced stock-outs by 11% across 40 stores.\n- Defect detection on assembly line (manufacturing): Detected 97% of scratches at 30 fps on an edge box.\n- LLM evaluation harness (edtech): Caught 3 regressions before release across 600 graded prompts.\n- Clause extraction for contracts (legal): Extracted 14 clause types with 0.88 macro F1.\n- Book recommendation engine (ecommerce): Raised click-through on recommendations by 9%.\n- Model training pipeline on Airflow (insurance): Cut retraining time from 2 days to 3 hours.\n- Meeting transcription summariser (saas): Summarised 1-hour meetings in under 90 s.\n- Card fraud scoring (fintech): Flagged 71% of fraud at 0.5% false-positive rate.\n- Tool-using sales agent (real estate): Booked 120 viewings in the pilot month.",
+   "skills": [
+    "AWS",
+    "Airflow",
+    "Docker",
+    "FAISS",
+    "FastAPI",
+    "Hugging Face",
+    "LLM",
+    "LLM evaluation",
+    "LangChain",
+    "LangGraph",
+    "LayoutLM",
+    "LightGBM",
+    "MLOps",
+    "MLflow",
+    "NLP",
+    "OCR",
+    "ONNX",
+    "OpenAI",
+    "Pinecone",
+    "Postgres",
+    "Prophet",
+    "PyTorch",
+    "Python",
+    "RAG",
+    "Redis",
+    "SQL",
+    "Whisper",
+    "XGBoost",
+    "YOLO",
+    "agents",
+    "anomaly detection",
+    "classification",
+    "computer vision",
+    "graph features",
+    "implicit feedback",
+    "model evaluation",
+    "pandas",
+    "prompt engineering",
+    "pytest",
+    "recommender systems",
+    "scikit-learn",
+    "spaCy",
+    "speech-to-text",
+    "time series",
+    "tool calling",
+    "transformers"
+   ],
+   "date": "2026-09-01",
+   "client_industry": null,
+   "outcome": null,
+   "source": "data/personas/ai_ml/cv.pdf"
+  },
+  {
+   "id": "ai_ml-case-churn-lab",
+   "persona": "ai_ml",
+   "type": "case_study",
+   "project": "churn-lab",
+   "title": "Telecom churn prediction",
+   "text": "# Telecom churn prediction\nClient: a telecom company.\nProblem: they needed a model that tells the retention team which subscribers are about to leave.\nApproach: I designed and delivered the solution with Python, scikit-learn, XGBoost. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Cut false negatives on the retention list by 18% using gradient boosting and calibrated thresholds.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost",
+    "classification",
+    "model evaluation"
+   ],
+   "date": "2024-06-06",
+   "client_industry": "telecom",
+   "outcome": "delivered",
+   "source": "data/personas/ai_ml/case_studies/churn-lab.md"
+  },
+  {
+   "id": "ai_ml-readme-churn-lab",
+   "persona": "ai_ml",
+   "type": "readme",
+   "project": "churn-lab",
+   "title": "churn-lab README",
+   "text": "# churn-lab\nTelecom churn prediction. Stack: Python / scikit-learn / XGBoost / classification / model evaluation.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost",
+    "classification",
+    "model evaluation"
+   ],
+   "date": "2024-06-06",
+   "client_industry": "telecom",
+   "outcome": null,
+   "source": "github://ai_ml/churn-lab/README.md"
+  },
+  {
+   "id": "ai_ml-code-churn-lab",
+   "persona": "ai_ml",
+   "type": "code",
+   "project": "churn-lab",
+   "title": "churn-lab/main",
+   "text": "import classification\nimport model_evaluation\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for churn-lab.\"\"\"\n    ...",
+   "skills": [
+    "classification",
+    "model evaluation"
+   ],
+   "date": "2024-06-06",
+   "client_industry": "telecom",
+   "outcome": null,
+   "source": "github://ai_ml/churn-lab/src/main.py"
+  },
+  {
+   "id": "ai_ml-review-churn-lab",
+   "persona": "ai_ml",
+   "type": "review",
+   "project": "churn-lab",
+   "title": "Review: Telecom churn prediction",
+   "text": "5.0 stars. \"Delivered a model that tells the retention team which subscribers are about to leave on time. Cut false negatives on the retention list by 18% using gradient boosting and calibrated thresholds. Would hire again.\"",
+   "skills": [
+    "Python",
+    "scikit-learn"
+   ],
+   "date": "2024-06-06",
+   "client_industry": "telecom",
+   "outcome": "5.0 stars",
+   "source": "data/personas/ai_ml/reviews.json"
+  },
+  {
+   "id": "ai_ml-case-rag-helpdesk",
+   "persona": "ai_ml",
+   "type": "case_study",
+   "project": "rag-helpdesk",
+   "title": "RAG helpdesk assistant",
+   "text": "# RAG helpdesk assistant\nClient: a saas company.\nProblem: they needed a support bot that answers from the company's own docs and shows where each answer came from.\nApproach: I designed and delivered the solution with Python, LangChain, RAG, Pinecone. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Answered 62% of tier-1 tickets with cited sources, latency under 2 s.",
+   "skills": [
+    "Python",
+    "LangChain",
+    "RAG",
+    "Pinecone",
+    "FastAPI",
+    "OpenAI"
+   ],
+   "date": "2023-01-23",
+   "client_industry": "saas",
+   "outcome": "delivered",
+   "source": "data/personas/ai_ml/case_studies/rag-helpdesk.md"
+  },
+  {
+   "id": "ai_ml-readme-rag-helpdesk",
+   "persona": "ai_ml",
+   "type": "readme",
+   "project": "rag-helpdesk",
+   "title": "rag-helpdesk README",
+   "text": "# rag-helpdesk\nRAG helpdesk assistant. Stack: Python / LangChain / RAG / Pinecone / FastAPI / OpenAI.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "LangChain",
+    "RAG",
+    "Pinecone",
+    "FastAPI",
+    "OpenAI"
+   ],
+   "date": "2023-01-23",
+   "client_industry": "saas",
+   "outcome": null,
+   "source": "github://ai_ml/rag-helpdesk/README.md"
+  },
+  {
+   "id": "ai_ml-code-rag-helpdesk",
+   "persona": "ai_ml",
+   "type": "code",
+   "project": "rag-helpdesk",
+   "title": "rag-helpdesk/main",
+   "text": "import fastapi\nimport openai\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for rag-helpdesk.\"\"\"\n    ...",
+   "skills": [
+    "FastAPI",
+    "OpenAI"
+   ],
+   "date": "2023-01-23",
+   "client_industry": "saas",
+   "outcome": null,
+   "source": "github://ai_ml/rag-helpdesk/src/main.py"
+  },
+  {
+   "id": "ai_ml-review-rag-helpdesk",
+   "persona": "ai_ml",
+   "type": "review",
+   "project": "rag-helpdesk",
+   "title": "Review: RAG helpdesk assistant",
+   "text": "4.8 stars. \"Delivered a support bot that answers from the company's own docs and shows where each answer came from on time. Answered 62% of tier-1 tickets with cited sources, latency under 2 s. Would hire again.\"",
+   "skills": [
+    "Python",
+    "LangChain"
+   ],
+   "date": "2023-01-23",
+   "client_industry": "saas",
+   "outcome": "4.8 stars",
+   "source": "data/personas/ai_ml/reviews.json"
+  },
+  {
+   "id": "ai_ml-case-invoice-ocr",
+   "persona": "ai_ml",
+   "type": "case_study",
+   "project": "invoice-ocr",
+   "title": "Invoice extraction pipeline",
+   "text": "# Invoice extraction pipeline\nClient: a fintech company.\nProblem: they needed a system that reads scanned invoices and fills the accounting form.\nApproach: I designed and delivered the solution with Python, OCR, PyTorch. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Field-level F1 of 0.93 on 4,000 vendor invoices.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch",
+    "LayoutLM",
+    "Docker"
+   ],
+   "date": "2023-02-07",
+   "client_industry": "fintech",
+   "outcome": "delivered",
+   "source": "data/personas/ai_ml/case_studies/invoice-ocr.md"
+  },
+  {
+   "id": "ai_ml-readme-invoice-ocr",
+   "persona": "ai_ml",
+   "type": "readme",
+   "project": "invoice-ocr",
+   "title": "invoice-ocr README",
+   "text": "# invoice-ocr\nInvoice extraction pipeline. Stack: Python / OCR / PyTorch / LayoutLM / Docker.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch",
+    "LayoutLM",
+    "Docker"
+   ],
+   "date": "2023-02-07",
+   "client_industry": "fintech",
+   "outcome": null,
+   "source": "github://ai_ml/invoice-ocr/README.md"
+  },
+  {
+   "id": "ai_ml-code-invoice-ocr",
+   "persona": "ai_ml",
+   "type": "code",
+   "project": "invoice-ocr",
+   "title": "invoice-ocr/main",
+   "text": "import layoutlm\nimport docker\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for invoice-ocr.\"\"\"\n    ...",
+   "skills": [
+    "LayoutLM",
+    "Docker"
+   ],
+   "date": "2023-02-07",
+   "client_industry": "fintech",
+   "outcome": null,
+   "source": "github://ai_ml/invoice-ocr/src/main.py"
+  },
+  {
+   "id": "ai_ml-case-forecast-retail",
+   "persona": "ai_ml",
+   "type": "case_study",
+   "project": "forecast-retail",
+   "title": "Retail demand forecasting",
+   "text": "# Retail demand forecasting\nClient: a retail company.\nProblem: they needed weekly predictions of how much of each product each shop will sell.\nApproach: I designed and delivered the solution with Python, time series, Prophet. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Reduced stock-outs by 11% across 40 stores.",
+   "skills": [
+    "Python",
+    "time series",
+    "Prophet",
+    "LightGBM",
+    "pandas"
+   ],
+   "date": "2026-01-27",
+   "client_industry": "retail",
+   "outcome": "delivered",
+   "source": "data/personas/ai_ml/case_studies/forecast-retail.md"
+  },
+  {
+   "id": "ai_ml-readme-forecast-retail",
+   "persona": "ai_ml",
+   "type": "readme",
+   "project": "forecast-retail",
+   "title": "forecast-retail README",
+   "text": "# forecast-retail\nRetail demand forecasting. Stack: Python / time series / Prophet / LightGBM / pandas.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "time series",
+    "Prophet",
+    "LightGBM",
+    "pandas"
+   ],
+   "date": "2026-01-27",
+   "client_industry": "retail",
+   "outcome": null,
+   "source": "github://ai_ml/forecast-retail/README.md"
+  },
+  {
+   "id": "ai_ml-code-forecast-retail",
+   "persona": "ai_ml",
+   "type": "code",
+   "project": "forecast-retail",
+   "title": "forecast-retail/main",
+   "text": "import lightgbm\nimport pandas\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for forecast-retail.\"\"\"\n    ...",
+   "skills": [
+    "LightGBM",
+    "pandas"
+   ],
+   "date": "2026-01-27",
+   "client_industry": "retail",
+   "outcome": null,
+   "source": "github://ai_ml/forecast-retail/src/main.py"
+  },
+  {
+   "id": "ai_ml-review-forecast-retail",
+   "persona": "ai_ml",
+   "type": "review",
+   "project": "forecast-retail",
+   "title": "Review: Retail demand forecasting",
+   "text": "5.0 stars. \"Delivered weekly predictions of how much of each product each shop will sell on time. Reduced stock-outs by 11% across 40 stores. Would hire again.\"",
+   "skills": [
+    "Python",
+    "time series"
+   ],
+   "date": "2026-01-27",
+   "client_industry": "retail",
+   "outcome": "5.0 stars",
+   "source": "data/personas/ai_ml/reviews.json"
+  },
+  {
+   "id": "ai_ml-case-cv-defects",
+   "persona": "ai_ml",
+   "type": "case_study",
+   "project": "cv-defects",
+   "title": "Defect detection on assembly line",
+   "text": "# Defect detection on assembly line\nClient: a manufacturing company.\nProblem: they needed a camera system that spots scratched parts before they ship.\nApproach: I designed and delivered the solution with Python, computer vision, YOLO. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Detected 97% of scratches at 30 fps on an edge box.",
+   "skills": [
+    "Python",
+    "computer vision",
+    "YOLO",
+    "PyTorch",
+    "ONNX"
+   ],
+   "date": "2026-09-13",
+   "client_industry": "manufacturing",
+   "outcome": "delivered",
+   "source": "data/personas/ai_ml/case_studies/cv-defects.md"
+  },
+  {
+   "id": "ai_ml-readme-cv-defects",
+   "persona": "ai_ml",
+   "type": "readme",
+   "project": "cv-defects",
+   "title": "cv-defects README",
+   "text": "# cv-defects\nDefect detection on assembly line. Stack: Python / computer vision / YOLO / PyTorch / ONNX.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "computer vision",
+    "YOLO",
+    "PyTorch",
+    "ONNX"
+   ],
+   "date": "2026-09-13",
+   "client_industry": "manufacturing",
+   "outcome": null,
+   "source": "github://ai_ml/cv-defects/README.md"
+  },
+  {
+   "id": "ai_ml-code-cv-defects",
+   "persona": "ai_ml",
+   "type": "code",
+   "project": "cv-defects",
+   "title": "cv-defects/main",
+   "text": "import pytorch\nimport onnx\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for cv-defects.\"\"\"\n    ...",
+   "skills": [
+    "PyTorch",
+    "ONNX"
+   ],
+   "date": "2026-09-13",
+   "client_industry": "manufacturing",
+   "outcome": null,
+   "source": "github://ai_ml/cv-defects/src/main.py"
+  },
+  {
+   "id": "ai_ml-review-cv-defects",
+   "persona": "ai_ml",
+   "type": "review",
+   "project": "cv-defects",
+   "title": "Review: Defect detection on assembly line",
+   "text": "4.6 stars. \"Delivered a camera system that spots scratched parts before they ship on time. Detected 97% of scratches at 30 fps on an edge box. Would hire again.\"",
+   "skills": [
+    "Python",
+    "computer vision"
+   ],
+   "date": "2026-09-13",
+   "client_industry": "manufacturing",
+   "outcome": "4.6 stars",
+   "source": "data/personas/ai_ml/reviews.json"
+  },
+  {
+   "id": "ai_ml-case-llm-eval",
+   "persona": "ai_ml",
+   "type": "case_study",
+   "project": "llm-eval",
+   "title": "LLM evaluation harness",
+   "text": "# LLM evaluation harness\nClient: a edtech company.\nProblem: they needed an automatic grader that checks whether chatbot answers got worse after each change.\nApproach: I designed and delivered the solution with Python, LLM evaluation, pytest. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Caught 3 regressions before release across 600 graded prompts.",
+   "skills": [
+    "Python",
+    "LLM evaluation",
+    "pytest",
+    "prompt engineering",
+    "LangGraph"
+   ],
+   "date": "2026-02-23",
+   "client_industry": "edtech",
+   "outcome": "delivered",
+   "source": "data/personas/ai_ml/case_studies/llm-eval.md"
+  },
+  {
+   "id": "ai_ml-readme-llm-eval",
+   "persona": "ai_ml",
+   "type": "readme",
+   "project": "llm-eval",
+   "title": "llm-eval README",
+   "text": "# llm-eval\nLLM evaluation harness. Stack: Python / LLM evaluation / pytest / prompt engineering / LangGraph.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "LLM evaluation",
+    "pytest",
+    "prompt engineering",
+    "LangGraph"
+   ],
+   "date": "2026-02-23",
+   "client_industry": "edtech",
+   "outcome": null,
+   "source": "github://ai_ml/llm-eval/README.md"
+  },
+  {
+   "id": "ai_ml-code-llm-eval",
+   "persona": "ai_ml",
+   "type": "code",
+   "project": "llm-eval",
+   "title": "llm-eval/main",
+   "text": "import prompt_engineering\nimport langgraph\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for llm-eval.\"\"\"\n    ...",
+   "skills": [
+    "prompt engineering",
+    "LangGraph"
+   ],
+   "date": "2026-02-23",
+   "client_industry": "edtech",
+   "outcome": null,
+   "source": "github://ai_ml/llm-eval/src/main.py"
+  },
+  {
+   "id": "ai_ml-review-llm-eval",
+   "persona": "ai_ml",
+   "type": "review",
+   "project": "llm-eval",
+   "title": "Review: LLM evaluation harness",
+   "text": "4.6 stars. \"Delivered an automatic grader that checks whether chatbot answers got worse after each change on time. Caught 3 regressions before release across 600 graded prompts. Would hire again.\"",
+   "skills": [
+    "Python",
+    "LLM evaluation"
+   ],
+   "date": "2026-02-23",
+   "client_industry": "edtech",
+   "outcome": "4.6 stars",
+   "source": "data/personas/ai_ml/reviews.json"
+  },
+  {
+   "id": "ai_ml-case-ner-legal",
+   "persona": "ai_ml",
+   "type": "case_study",
+   "project": "ner-legal",
+   "title": "Clause extraction for contracts",
+   "text": "# Clause extraction for contracts\nClient: a legal company.\nProblem: they needed a tool that highlights termination and liability clauses in contracts.\nApproach: I designed and delivered the solution with Python, NLP, spaCy. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Extracted 14 clause types with 0.88 macro F1.",
+   "skills": [
+    "Python",
+    "NLP",
+    "spaCy",
+    "transformers",
+    "Hugging Face"
+   ],
+   "date": "2024-03-02",
+   "client_industry": "legal",
+   "outcome": "delivered",
+   "source": "data/personas/ai_ml/case_studies/ner-legal.md"
+  },
+  {
+   "id": "ai_ml-readme-ner-legal",
+   "persona": "ai_ml",
+   "type": "readme",
+   "project": "ner-legal",
+   "title": "ner-legal README",
+   "text": "# ner-legal\nClause extraction for contracts. Stack: Python / NLP / spaCy / transformers / Hugging Face.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "NLP",
+    "spaCy",
+    "transformers",
+    "Hugging Face"
+   ],
+   "date": "2024-03-02",
+   "client_industry": "legal",
+   "outcome": null,
+   "source": "github://ai_ml/ner-legal/README.md"
+  },
+  {
+   "id": "ai_ml-code-ner-legal",
+   "persona": "ai_ml",
+   "type": "code",
+   "project": "ner-legal",
+   "title": "ner-legal/main",
+   "text": "import transformers\nimport hugging_face\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for ner-legal.\"\"\"\n    ...",
+   "skills": [
+    "transformers",
+    "Hugging Face"
+   ],
+   "date": "2024-03-02",
+   "client_industry": "legal",
+   "outcome": null,
+   "source": "github://ai_ml/ner-legal/src/main.py"
+  },
+  {
+   "id": "ai_ml-review-ner-legal",
+   "persona": "ai_ml",
+   "type": "review",
+   "project": "ner-legal",
+   "title": "Review: Clause extraction for contracts",
+   "text": "5.0 stars. \"Delivered a tool that highlights termination and liability clauses in contracts on time. Extracted 14 clause types with 0.88 macro F1. Would hire again.\"",
+   "skills": [
+    "Python",
+    "NLP"
+   ],
+   "date": "2024-03-02",
+   "client_industry": "legal",
+   "outcome": "5.0 stars",
+   "source": "data/personas/ai_ml/reviews.json"
+  },
+  {
+   "id": "ai_ml-case-recsys-books",
+   "persona": "ai_ml",
+   "type": "case_study",
+   "project": "recsys-books",
+   "title": "Book recommendation engine",
+   "text": "# Book recommendation engine\nClient: a ecommerce company.\nProblem: they needed personalised 'readers also liked' suggestions on a bookshop.\nApproach: I designed and delivered the solution with Python, recommender systems, implicit feedback. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Raised click-through on recommendations by 9%.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback",
+    "FAISS",
+    "Redis"
+   ],
+   "date": "2025-04-15",
+   "client_industry": "ecommerce",
+   "outcome": "delivered",
+   "source": "data/personas/ai_ml/case_studies/recsys-books.md"
+  },
+  {
+   "id": "ai_ml-readme-recsys-books",
+   "persona": "ai_ml",
+   "type": "readme",
+   "project": "recsys-books",
+   "title": "recsys-books README",
+   "text": "# recsys-books\nBook recommendation engine. Stack: Python / recommender systems / implicit feedback / FAISS / Redis.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback",
+    "FAISS",
+    "Redis"
+   ],
+   "date": "2025-04-15",
+   "client_industry": "ecommerce",
+   "outcome": null,
+   "source": "github://ai_ml/recsys-books/README.md"
+  },
+  {
+   "id": "ai_ml-code-recsys-books",
+   "persona": "ai_ml",
+   "type": "code",
+   "project": "recsys-books",
+   "title": "recsys-books/main",
+   "text": "import faiss\nimport redis\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for recsys-books.\"\"\"\n    ...",
+   "skills": [
+    "FAISS",
+    "Redis"
+   ],
+   "date": "2025-04-15",
+   "client_industry": "ecommerce",
+   "outcome": null,
+   "source": "github://ai_ml/recsys-books/src/main.py"
+  },
+  {
+   "id": "ai_ml-review-recsys-books",
+   "persona": "ai_ml",
+   "type": "review",
+   "project": "recsys-books",
+   "title": "Review: Book recommendation engine",
+   "text": "5.0 stars. \"Delivered personalised 'readers also liked' suggestions on a bookshop on time. Raised click-through on recommendations by 9%. Would hire again.\"",
+   "skills": [
+    "Python",
+    "recommender systems"
+   ],
+   "date": "2025-04-15",
+   "client_industry": "ecommerce",
+   "outcome": "5.0 stars",
+   "source": "data/personas/ai_ml/reviews.json"
+  },
+  {
+   "id": "ai_ml-case-mlops-pipe",
+   "persona": "ai_ml",
+   "type": "case_study",
+   "project": "mlops-pipe",
+   "title": "Model training pipeline on Airflow",
+   "text": "# Model training pipeline on Airflow\nClient: a insurance company.\nProblem: they needed a scheduled job that retrains and registers models every week.\nApproach: I designed and delivered the solution with Python, MLOps, Airflow, MLflow. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Cut retraining time from 2 days to 3 hours.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow",
+    "MLflow",
+    "Docker",
+    "AWS"
+   ],
+   "date": "2025-07-12",
+   "client_industry": "insurance",
+   "outcome": "delivered",
+   "source": "data/personas/ai_ml/case_studies/mlops-pipe.md"
+  },
+  {
+   "id": "ai_ml-readme-mlops-pipe",
+   "persona": "ai_ml",
+   "type": "readme",
+   "project": "mlops-pipe",
+   "title": "mlops-pipe README",
+   "text": "# mlops-pipe\nModel training pipeline on Airflow. Stack: Python / MLOps / Airflow / MLflow / Docker / AWS.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow",
+    "MLflow",
+    "Docker",
+    "AWS"
+   ],
+   "date": "2025-07-12",
+   "client_industry": "insurance",
+   "outcome": null,
+   "source": "github://ai_ml/mlops-pipe/README.md"
+  },
+  {
+   "id": "ai_ml-code-mlops-pipe",
+   "persona": "ai_ml",
+   "type": "code",
+   "project": "mlops-pipe",
+   "title": "mlops-pipe/main",
+   "text": "import docker\nimport aws\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for mlops-pipe.\"\"\"\n    ...",
+   "skills": [
+    "Docker",
+    "AWS"
+   ],
+   "date": "2025-07-12",
+   "client_industry": "insurance",
+   "outcome": null,
+   "source": "github://ai_ml/mlops-pipe/src/main.py"
+  },
+  {
+   "id": "ai_ml-review-mlops-pipe",
+   "persona": "ai_ml",
+   "type": "review",
+   "project": "mlops-pipe",
+   "title": "Review: Model training pipeline on Airflow",
+   "text": "4.6 stars. \"Delivered a scheduled job that retrains and registers models every week on time. Cut retraining time from 2 days to 3 hours. Would hire again.\"",
+   "skills": [
+    "Python",
+    "MLOps"
+   ],
+   "date": "2025-07-12",
+   "client_industry": "insurance",
+   "outcome": "4.6 stars",
+   "source": "data/personas/ai_ml/reviews.json"
+  },
+  {
+   "id": "ai_ml-case-speech-notes",
+   "persona": "ai_ml",
+   "type": "case_study",
+   "project": "speech-notes",
+   "title": "Meeting transcription summariser",
+   "text": "# Meeting transcription summariser\nClient: a saas company.\nProblem: they needed turns recorded meetings into action items.\nApproach: I designed and delivered the solution with Python, Whisper, speech-to-text. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Summarised 1-hour meetings in under 90 s.",
+   "skills": [
+    "Python",
+    "Whisper",
+    "speech-to-text",
+    "LLM",
+    "FastAPI"
+   ],
+   "date": "2024-01-02",
+   "client_industry": "saas",
+   "outcome": "delivered",
+   "source": "data/personas/ai_ml/case_studies/speech-notes.md"
+  },
+  {
+   "id": "ai_ml-readme-speech-notes",
+   "persona": "ai_ml",
+   "type": "readme",
+   "project": "speech-notes",
+   "title": "speech-notes README",
+   "text": "# speech-notes\nMeeting transcription summariser. Stack: Python / Whisper / speech-to-text / LLM / FastAPI.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "Whisper",
+    "speech-to-text",
+    "LLM",
+    "FastAPI"
+   ],
+   "date": "2024-01-02",
+   "client_industry": "saas",
+   "outcome": null,
+   "source": "github://ai_ml/speech-notes/README.md"
+  },
+  {
+   "id": "ai_ml-code-speech-notes",
+   "persona": "ai_ml",
+   "type": "code",
+   "project": "speech-notes",
+   "title": "speech-notes/main",
+   "text": "import llm\nimport fastapi\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for speech-notes.\"\"\"\n    ...",
+   "skills": [
+    "LLM",
+    "FastAPI"
+   ],
+   "date": "2024-01-02",
+   "client_industry": "saas",
+   "outcome": null,
+   "source": "github://ai_ml/speech-notes/src/main.py"
+  },
+  {
+   "id": "ai_ml-case-fraud-graph",
+   "persona": "ai_ml",
+   "type": "case_study",
+   "project": "fraud-graph",
+   "title": "Card fraud scoring",
+   "text": "# Card fraud scoring\nClient: a fintech company.\nProblem: they needed a risk score for each card payment.\nApproach: I designed and delivered the solution with Python, anomaly detection, graph features. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Flagged 71% of fraud at 0.5% false-positive rate.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features",
+    "XGBoost",
+    "SQL"
+   ],
+   "date": "2026-08-04",
+   "client_industry": "fintech",
+   "outcome": "delivered",
+   "source": "data/personas/ai_ml/case_studies/fraud-graph.md"
+  },
+  {
+   "id": "ai_ml-readme-fraud-graph",
+   "persona": "ai_ml",
+   "type": "readme",
+   "project": "fraud-graph",
+   "title": "fraud-graph README",
+   "text": "# fraud-graph\nCard fraud scoring. Stack: Python / anomaly detection / graph features / XGBoost / SQL.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features",
+    "XGBoost",
+    "SQL"
+   ],
+   "date": "2026-08-04",
+   "client_industry": "fintech",
+   "outcome": null,
+   "source": "github://ai_ml/fraud-graph/README.md"
+  },
+  {
+   "id": "ai_ml-code-fraud-graph",
+   "persona": "ai_ml",
+   "type": "code",
+   "project": "fraud-graph",
+   "title": "fraud-graph/main",
+   "text": "import xgboost\nimport sql\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for fraud-graph.\"\"\"\n    ...",
+   "skills": [
+    "XGBoost",
+    "SQL"
+   ],
+   "date": "2026-08-04",
+   "client_industry": "fintech",
+   "outcome": null,
+   "source": "github://ai_ml/fraud-graph/src/main.py"
+  },
+  {
+   "id": "ai_ml-case-chat-agent",
+   "persona": "ai_ml",
+   "type": "case_study",
+   "project": "chat-agent",
+   "title": "Tool-using sales agent",
+   "text": "# Tool-using sales agent\nClient: a real estate company.\nProblem: they needed a chat assistant that checks listings and books property viewings.\nApproach: I designed and delivered the solution with Python, LangGraph, agents. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Booked 120 viewings in the pilot month.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents",
+    "tool calling",
+    "Postgres"
+   ],
+   "date": "2024-06-01",
+   "client_industry": "real estate",
+   "outcome": "delivered",
+   "source": "data/personas/ai_ml/case_studies/chat-agent.md"
+  },
+  {
+   "id": "ai_ml-readme-chat-agent",
+   "persona": "ai_ml",
+   "type": "readme",
+   "project": "chat-agent",
+   "title": "chat-agent README",
+   "text": "# chat-agent\nTool-using sales agent. Stack: Python / LangGraph / agents / tool calling / Postgres.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents",
+    "tool calling",
+    "Postgres"
+   ],
+   "date": "2024-06-01",
+   "client_industry": "real estate",
+   "outcome": null,
+   "source": "github://ai_ml/chat-agent/README.md"
+  },
+  {
+   "id": "ai_ml-code-chat-agent",
+   "persona": "ai_ml",
+   "type": "code",
+   "project": "chat-agent",
+   "title": "chat-agent/main",
+   "text": "import tool_calling\nimport postgres\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for chat-agent.\"\"\"\n    ...",
+   "skills": [
+    "tool calling",
+    "Postgres"
+   ],
+   "date": "2024-06-01",
+   "client_industry": "real estate",
+   "outcome": null,
+   "source": "github://ai_ml/chat-agent/src/main.py"
+  },
+  {
+   "id": "ai_ml-review-chat-agent",
+   "persona": "ai_ml",
+   "type": "review",
+   "project": "chat-agent",
+   "title": "Review: Tool-using sales agent",
+   "text": "5.0 stars. \"Delivered a chat assistant that checks listings and books property viewings on time. Booked 120 viewings in the pilot month. Would hire again.\"",
+   "skills": [
+    "Python",
+    "LangGraph"
+   ],
+   "date": "2024-06-01",
+   "client_industry": "real estate",
+   "outcome": "5.0 stars",
+   "source": "data/personas/ai_ml/reviews.json"
+  },
+  {
+   "id": "ai_ml-prop-000",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "cv-defects",
+   "title": "Proposal for defect detection on assembly line job",
+   "text": "You need a camera system that spots scratched parts before they ship; I built exactly that for a manufacturing client. Detected 97% of scratches at 30 fps on an edge box. I used Python, computer vision, YOLO. Happy to share details.",
+   "skills": [
+    "Python",
+    "computer vision",
+    "YOLO"
+   ],
+   "date": "2025-08-27",
+   "client_industry": "manufacturing",
+   "outcome": "won",
+   "category": "Defect detection on assembly line",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-001",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "llm-eval",
+   "title": "Proposal for llm evaluation harness job",
+   "text": "You need an automatic grader that checks whether chatbot answers got worse after each change; I built exactly that for a edtech client. Caught 3 regressions before release across 600 graded prompts. I used Python, LLM evaluation, pytest. Happy to share details.",
+   "skills": [
+    "Python",
+    "LLM evaluation",
+    "pytest"
+   ],
+   "date": "2025-03-15",
+   "client_industry": "edtech",
+   "outcome": "replied",
+   "category": "LLM evaluation harness",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-002",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "llm-eval",
+   "title": "Proposal for llm evaluation harness job",
+   "text": "You need an automatic grader that checks whether chatbot answers got worse after each change; I built exactly that for a edtech client. Caught 3 regressions before release across 600 graded prompts. I used Python, LLM evaluation, pytest. Happy to share details.",
+   "skills": [
+    "Python",
+    "LLM evaluation",
+    "pytest"
+   ],
+   "date": "2024-05-10",
+   "client_industry": "edtech",
+   "outcome": "won",
+   "category": "LLM evaluation harness",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-003",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "speech-notes",
+   "title": "Proposal for meeting transcription summariser job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know LLM, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "Whisper",
+    "speech-to-text"
+   ],
+   "date": "2025-08-02",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Meeting transcription summariser",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-004",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "speech-notes",
+   "title": "Proposal for meeting transcription summariser job",
+   "text": "You need turns recorded meetings into action items; I built exactly that for a saas client. Summarised 1-hour meetings in under 90 s. I used Python, Whisper, speech-to-text. Happy to share details.",
+   "skills": [
+    "Python",
+    "Whisper",
+    "speech-to-text"
+   ],
+   "date": "2024-09-11",
+   "client_industry": "saas",
+   "outcome": "won",
+   "category": "Meeting transcription summariser",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-005",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "speech-notes",
+   "title": "Proposal for meeting transcription summariser job",
+   "text": "You need turns recorded meetings into action items; I built exactly that for a saas client. Summarised 1-hour meetings in under 90 s. I used Python, Whisper, speech-to-text. Happy to share details.",
+   "skills": [
+    "Python",
+    "Whisper",
+    "speech-to-text"
+   ],
+   "date": "2024-06-14",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Meeting transcription summariser",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-006",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "cv-defects",
+   "title": "Proposal for defect detection on assembly line job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know ONNX, computer vision and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "computer vision",
+    "YOLO"
+   ],
+   "date": "2024-09-13",
+   "client_industry": "manufacturing",
+   "outcome": "ignored",
+   "category": "Defect detection on assembly line",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-007",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "rag-helpdesk",
+   "title": "Proposal for rag helpdesk assistant job",
+   "text": "You need a support bot that answers from the company's own docs and shows where each answer came from; I built exactly that for a saas client. Answered 62% of tier-1 tickets with cited sources, latency under 2 s. I used Python, LangChain, RAG. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangChain",
+    "RAG"
+   ],
+   "date": "2025-11-14",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "RAG helpdesk assistant",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-008",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "chat-agent",
+   "title": "Proposal for tool-using sales agent job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know LangGraph, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents"
+   ],
+   "date": "2026-09-04",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "Tool-using sales agent",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-009",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "mlops-pipe",
+   "title": "Proposal for model training pipeline on airflow job",
+   "text": "You need a scheduled job that retrains and registers models every week; I built exactly that for a insurance client. Cut retraining time from 2 days to 3 hours. I used Python, MLOps, Airflow. Happy to share details.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow"
+   ],
+   "date": "2025-06-26",
+   "client_industry": "insurance",
+   "outcome": "won",
+   "category": "Model training pipeline on Airflow",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-010",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "churn-lab",
+   "title": "Proposal for telecom churn prediction job",
+   "text": "You need a model that tells the retention team which subscribers are about to leave; I built exactly that for a telecom client. Cut false negatives on the retention list by 18% using gradient boosting and calibrated thresholds. I used Python, scikit-learn, XGBoost. Happy to share details.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost"
+   ],
+   "date": "2026-08-24",
+   "client_industry": "telecom",
+   "outcome": "replied",
+   "category": "Telecom churn prediction",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-011",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "rag-helpdesk",
+   "title": "Proposal for rag helpdesk assistant job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know RAG, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangChain",
+    "RAG"
+   ],
+   "date": "2024-05-03",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "RAG helpdesk assistant",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-012",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "llm-eval",
+   "title": "Proposal for llm evaluation harness job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know pytest, LangGraph and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LLM evaluation",
+    "pytest"
+   ],
+   "date": "2026-03-20",
+   "client_industry": "edtech",
+   "outcome": "ignored",
+   "category": "LLM evaluation harness",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-013",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "speech-notes",
+   "title": "Proposal for meeting transcription summariser job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Whisper, FastAPI and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "Whisper",
+    "speech-to-text"
+   ],
+   "date": "2025-05-16",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Meeting transcription summariser",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-014",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "forecast-retail",
+   "title": "Proposal for retail demand forecasting job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know LightGBM, pandas and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "time series",
+    "Prophet"
+   ],
+   "date": "2024-07-28",
+   "client_industry": "retail",
+   "outcome": "won",
+   "category": "Retail demand forecasting",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-015",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "chat-agent",
+   "title": "Proposal for tool-using sales agent job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Postgres, agents and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents"
+   ],
+   "date": "2025-09-18",
+   "client_industry": "real estate",
+   "outcome": "won",
+   "category": "Tool-using sales agent",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-016",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "speech-notes",
+   "title": "Proposal for meeting transcription summariser job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Whisper, FastAPI and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "Whisper",
+    "speech-to-text"
+   ],
+   "date": "2025-05-16",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Meeting transcription summariser",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-017",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "speech-notes",
+   "title": "Proposal for meeting transcription summariser job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know LLM, FastAPI and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "Whisper",
+    "speech-to-text"
+   ],
+   "date": "2026-12-08",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Meeting transcription summariser",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-018",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "cv-defects",
+   "title": "Proposal for defect detection on assembly line job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know PyTorch, YOLO and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "computer vision",
+    "YOLO"
+   ],
+   "date": "2024-05-28",
+   "client_industry": "manufacturing",
+   "outcome": "ignored",
+   "category": "Defect detection on assembly line",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-019",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "chat-agent",
+   "title": "Proposal for tool-using sales agent job",
+   "text": "You need a chat assistant that checks listings and books property viewings; I built exactly that for a real estate client. Booked 120 viewings in the pilot month. I used Python, LangGraph, agents. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents"
+   ],
+   "date": "2025-01-21",
+   "client_industry": "real estate",
+   "outcome": "replied",
+   "category": "Tool-using sales agent",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-020",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "speech-notes",
+   "title": "Proposal for meeting transcription summariser job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know speech-to-text, Whisper and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "Whisper",
+    "speech-to-text"
+   ],
+   "date": "2024-12-27",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Meeting transcription summariser",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-021",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "ner-legal",
+   "title": "Proposal for clause extraction for contracts job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Python, spaCy and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "NLP",
+    "spaCy"
+   ],
+   "date": "2024-03-10",
+   "client_industry": "legal",
+   "outcome": "replied",
+   "category": "Clause extraction for contracts",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-022",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "fraud-graph",
+   "title": "Proposal for card fraud scoring job",
+   "text": "You need a risk score for each card payment; I built exactly that for a fintech client. Flagged 71% of fraud at 0.5% false-positive rate. I used Python, anomaly detection, graph features. Happy to share details.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features"
+   ],
+   "date": "2026-01-14",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Card fraud scoring",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-023",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "forecast-retail",
+   "title": "Proposal for retail demand forecasting job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know pandas, LightGBM and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "time series",
+    "Prophet"
+   ],
+   "date": "2026-03-06",
+   "client_industry": "retail",
+   "outcome": "won",
+   "category": "Retail demand forecasting",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-024",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "You need a system that reads scanned invoices and fills the accounting form; I built exactly that for a fintech client. Field-level F1 of 0.93 on 4,000 vendor invoices. I used Python, OCR, PyTorch. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2025-07-11",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-025",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "forecast-retail",
+   "title": "Proposal for retail demand forecasting job",
+   "text": "You need weekly predictions of how much of each product each shop will sell; I built exactly that for a retail client. Reduced stock-outs by 11% across 40 stores. I used Python, time series, Prophet. Happy to share details.",
+   "skills": [
+    "Python",
+    "time series",
+    "Prophet"
+   ],
+   "date": "2025-08-11",
+   "client_industry": "retail",
+   "outcome": "won",
+   "category": "Retail demand forecasting",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-026",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "forecast-retail",
+   "title": "Proposal for retail demand forecasting job",
+   "text": "You need weekly predictions of how much of each product each shop will sell; I built exactly that for a retail client. Reduced stock-outs by 11% across 40 stores. I used Python, time series, Prophet. Happy to share details.",
+   "skills": [
+    "Python",
+    "time series",
+    "Prophet"
+   ],
+   "date": "2024-08-26",
+   "client_industry": "retail",
+   "outcome": "replied",
+   "category": "Retail demand forecasting",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-027",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "rag-helpdesk",
+   "title": "Proposal for rag helpdesk assistant job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know LangChain, RAG and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangChain",
+    "RAG"
+   ],
+   "date": "2024-10-12",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "RAG helpdesk assistant",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-028",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "recsys-books",
+   "title": "Proposal for book recommendation engine job",
+   "text": "You need personalised 'readers also liked' suggestions on a bookshop; I built exactly that for a ecommerce client. Raised click-through on recommendations by 9%. I used Python, recommender systems, implicit feedback. Happy to share details.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback"
+   ],
+   "date": "2026-11-07",
+   "client_industry": "ecommerce",
+   "outcome": "won",
+   "category": "Book recommendation engine",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-029",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "rag-helpdesk",
+   "title": "Proposal for rag helpdesk assistant job",
+   "text": "You need a support bot that answers from the company's own docs and shows where each answer came from; I built exactly that for a saas client. Answered 62% of tier-1 tickets with cited sources, latency under 2 s. I used Python, LangChain, RAG. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangChain",
+    "RAG"
+   ],
+   "date": "2025-02-03",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "RAG helpdesk assistant",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-030",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "speech-notes",
+   "title": "Proposal for meeting transcription summariser job",
+   "text": "You need turns recorded meetings into action items; I built exactly that for a saas client. Summarised 1-hour meetings in under 90 s. I used Python, Whisper, speech-to-text. Happy to share details.",
+   "skills": [
+    "Python",
+    "Whisper",
+    "speech-to-text"
+   ],
+   "date": "2024-01-22",
+   "client_industry": "saas",
+   "outcome": "won",
+   "category": "Meeting transcription summariser",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-031",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "llm-eval",
+   "title": "Proposal for llm evaluation harness job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know pytest, LangGraph and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LLM evaluation",
+    "pytest"
+   ],
+   "date": "2026-01-11",
+   "client_industry": "edtech",
+   "outcome": "ignored",
+   "category": "LLM evaluation harness",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-032",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "forecast-retail",
+   "title": "Proposal for retail demand forecasting job",
+   "text": "You need weekly predictions of how much of each product each shop will sell; I built exactly that for a retail client. Reduced stock-outs by 11% across 40 stores. I used Python, time series, Prophet. Happy to share details.",
+   "skills": [
+    "Python",
+    "time series",
+    "Prophet"
+   ],
+   "date": "2025-11-01",
+   "client_industry": "retail",
+   "outcome": "ignored",
+   "category": "Retail demand forecasting",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-033",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "rag-helpdesk",
+   "title": "Proposal for rag helpdesk assistant job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know LangChain, Pinecone and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangChain",
+    "RAG"
+   ],
+   "date": "2024-03-06",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "RAG helpdesk assistant",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-034",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "fraud-graph",
+   "title": "Proposal for card fraud scoring job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know XGBoost, graph features and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features"
+   ],
+   "date": "2024-09-21",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Card fraud scoring",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-035",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "churn-lab",
+   "title": "Proposal for telecom churn prediction job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know classification, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost"
+   ],
+   "date": "2025-03-14",
+   "client_industry": "telecom",
+   "outcome": "replied",
+   "category": "Telecom churn prediction",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-036",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "mlops-pipe",
+   "title": "Proposal for model training pipeline on airflow job",
+   "text": "You need a scheduled job that retrains and registers models every week; I built exactly that for a insurance client. Cut retraining time from 2 days to 3 hours. I used Python, MLOps, Airflow. Happy to share details.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow"
+   ],
+   "date": "2024-08-15",
+   "client_industry": "insurance",
+   "outcome": "replied",
+   "category": "Model training pipeline on Airflow",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-037",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "ner-legal",
+   "title": "Proposal for clause extraction for contracts job",
+   "text": "You need a tool that highlights termination and liability clauses in contracts; I built exactly that for a legal client. Extracted 14 clause types with 0.88 macro F1. I used Python, NLP, spaCy. Happy to share details.",
+   "skills": [
+    "Python",
+    "NLP",
+    "spaCy"
+   ],
+   "date": "2026-04-09",
+   "client_industry": "legal",
+   "outcome": "won",
+   "category": "Clause extraction for contracts",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-038",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "cv-defects",
+   "title": "Proposal for defect detection on assembly line job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know YOLO, computer vision and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "computer vision",
+    "YOLO"
+   ],
+   "date": "2024-04-26",
+   "client_industry": "manufacturing",
+   "outcome": "ignored",
+   "category": "Defect detection on assembly line",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-039",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "cv-defects",
+   "title": "Proposal for defect detection on assembly line job",
+   "text": "You need a camera system that spots scratched parts before they ship; I built exactly that for a manufacturing client. Detected 97% of scratches at 30 fps on an edge box. I used Python, computer vision, YOLO. Happy to share details.",
+   "skills": [
+    "Python",
+    "computer vision",
+    "YOLO"
+   ],
+   "date": "2026-12-05",
+   "client_industry": "manufacturing",
+   "outcome": "replied",
+   "category": "Defect detection on assembly line",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-040",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "recsys-books",
+   "title": "Proposal for book recommendation engine job",
+   "text": "You need personalised 'readers also liked' suggestions on a bookshop; I built exactly that for a ecommerce client. Raised click-through on recommendations by 9%. I used Python, recommender systems, implicit feedback. Happy to share details.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback"
+   ],
+   "date": "2024-05-22",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "Book recommendation engine",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-041",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "chat-agent",
+   "title": "Proposal for tool-using sales agent job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know tool calling, LangGraph and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents"
+   ],
+   "date": "2024-11-14",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "Tool-using sales agent",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-042",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "recsys-books",
+   "title": "Proposal for book recommendation engine job",
+   "text": "You need personalised 'readers also liked' suggestions on a bookshop; I built exactly that for a ecommerce client. Raised click-through on recommendations by 9%. I used Python, recommender systems, implicit feedback. Happy to share details.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback"
+   ],
+   "date": "2026-07-13",
+   "client_industry": "ecommerce",
+   "outcome": "replied",
+   "category": "Book recommendation engine",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-043",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "cv-defects",
+   "title": "Proposal for defect detection on assembly line job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know YOLO, ONNX and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "computer vision",
+    "YOLO"
+   ],
+   "date": "2026-05-17",
+   "client_industry": "manufacturing",
+   "outcome": "ignored",
+   "category": "Defect detection on assembly line",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-044",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "churn-lab",
+   "title": "Proposal for telecom churn prediction job",
+   "text": "You need a model that tells the retention team which subscribers are about to leave; I built exactly that for a telecom client. Cut false negatives on the retention list by 18% using gradient boosting and calibrated thresholds. I used Python, scikit-learn, XGBoost. Happy to share details.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost"
+   ],
+   "date": "2024-04-07",
+   "client_industry": "telecom",
+   "outcome": "replied",
+   "category": "Telecom churn prediction",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-045",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "ner-legal",
+   "title": "Proposal for clause extraction for contracts job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Python, transformers and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "NLP",
+    "spaCy"
+   ],
+   "date": "2025-08-08",
+   "client_industry": "legal",
+   "outcome": "replied",
+   "category": "Clause extraction for contracts",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-046",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "recsys-books",
+   "title": "Proposal for book recommendation engine job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know recommender systems, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback"
+   ],
+   "date": "2026-04-20",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "Book recommendation engine",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-047",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "ner-legal",
+   "title": "Proposal for clause extraction for contracts job",
+   "text": "You need a tool that highlights termination and liability clauses in contracts; I built exactly that for a legal client. Extracted 14 clause types with 0.88 macro F1. I used Python, NLP, spaCy. Happy to share details.",
+   "skills": [
+    "Python",
+    "NLP",
+    "spaCy"
+   ],
+   "date": "2026-03-03",
+   "client_industry": "legal",
+   "outcome": "ignored",
+   "category": "Clause extraction for contracts",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-048",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "llm-eval",
+   "title": "Proposal for llm evaluation harness job",
+   "text": "You need an automatic grader that checks whether chatbot answers got worse after each change; I built exactly that for a edtech client. Caught 3 regressions before release across 600 graded prompts. I used Python, LLM evaluation, pytest. Happy to share details.",
+   "skills": [
+    "Python",
+    "LLM evaluation",
+    "pytest"
+   ],
+   "date": "2025-04-12",
+   "client_industry": "edtech",
+   "outcome": "ignored",
+   "category": "LLM evaluation harness",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-049",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "recsys-books",
+   "title": "Proposal for book recommendation engine job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Python, Redis and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback"
+   ],
+   "date": "2025-09-07",
+   "client_industry": "ecommerce",
+   "outcome": "replied",
+   "category": "Book recommendation engine",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-050",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "chat-agent",
+   "title": "Proposal for tool-using sales agent job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Python, agents and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents"
+   ],
+   "date": "2026-08-25",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "Tool-using sales agent",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-051",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "mlops-pipe",
+   "title": "Proposal for model training pipeline on airflow job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Python, MLOps and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow"
+   ],
+   "date": "2024-05-06",
+   "client_industry": "insurance",
+   "outcome": "ignored",
+   "category": "Model training pipeline on Airflow",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-052",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "llm-eval",
+   "title": "Proposal for llm evaluation harness job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know prompt engineering, pytest and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LLM evaluation",
+    "pytest"
+   ],
+   "date": "2024-05-26",
+   "client_industry": "edtech",
+   "outcome": "ignored",
+   "category": "LLM evaluation harness",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-053",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "ner-legal",
+   "title": "Proposal for clause extraction for contracts job",
+   "text": "You need a tool that highlights termination and liability clauses in contracts; I built exactly that for a legal client. Extracted 14 clause types with 0.88 macro F1. I used Python, NLP, spaCy. Happy to share details.",
+   "skills": [
+    "Python",
+    "NLP",
+    "spaCy"
+   ],
+   "date": "2026-09-10",
+   "client_industry": "legal",
+   "outcome": "replied",
+   "category": "Clause extraction for contracts",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-054",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "ner-legal",
+   "title": "Proposal for clause extraction for contracts job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know spaCy, transformers and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "NLP",
+    "spaCy"
+   ],
+   "date": "2026-09-02",
+   "client_industry": "legal",
+   "outcome": "replied",
+   "category": "Clause extraction for contracts",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-055",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "churn-lab",
+   "title": "Proposal for telecom churn prediction job",
+   "text": "You need a model that tells the retention team which subscribers are about to leave; I built exactly that for a telecom client. Cut false negatives on the retention list by 18% using gradient boosting and calibrated thresholds. I used Python, scikit-learn, XGBoost. Happy to share details.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost"
+   ],
+   "date": "2025-01-26",
+   "client_industry": "telecom",
+   "outcome": "replied",
+   "category": "Telecom churn prediction",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-056",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "You need a system that reads scanned invoices and fills the accounting form; I built exactly that for a fintech client. Field-level F1 of 0.93 on 4,000 vendor invoices. I used Python, OCR, PyTorch. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2024-06-23",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-057",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "chat-agent",
+   "title": "Proposal for tool-using sales agent job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Python, tool calling and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents"
+   ],
+   "date": "2025-06-04",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "Tool-using sales agent",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-058",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "recsys-books",
+   "title": "Proposal for book recommendation engine job",
+   "text": "You need personalised 'readers also liked' suggestions on a bookshop; I built exactly that for a ecommerce client. Raised click-through on recommendations by 9%. I used Python, recommender systems, implicit feedback. Happy to share details.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback"
+   ],
+   "date": "2025-09-17",
+   "client_industry": "ecommerce",
+   "outcome": "replied",
+   "category": "Book recommendation engine",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-059",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "cv-defects",
+   "title": "Proposal for defect detection on assembly line job",
+   "text": "You need a camera system that spots scratched parts before they ship; I built exactly that for a manufacturing client. Detected 97% of scratches at 30 fps on an edge box. I used Python, computer vision, YOLO. Happy to share details.",
+   "skills": [
+    "Python",
+    "computer vision",
+    "YOLO"
+   ],
+   "date": "2024-01-19",
+   "client_industry": "manufacturing",
+   "outcome": "won",
+   "category": "Defect detection on assembly line",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-060",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "llm-eval",
+   "title": "Proposal for llm evaluation harness job",
+   "text": "You need an automatic grader that checks whether chatbot answers got worse after each change; I built exactly that for a edtech client. Caught 3 regressions before release across 600 graded prompts. I used Python, LLM evaluation, pytest. Happy to share details.",
+   "skills": [
+    "Python",
+    "LLM evaluation",
+    "pytest"
+   ],
+   "date": "2026-03-20",
+   "client_industry": "edtech",
+   "outcome": "replied",
+   "category": "LLM evaluation harness",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-061",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "rag-helpdesk",
+   "title": "Proposal for rag helpdesk assistant job",
+   "text": "You need a support bot that answers from the company's own docs and shows where each answer came from; I built exactly that for a saas client. Answered 62% of tier-1 tickets with cited sources, latency under 2 s. I used Python, LangChain, RAG. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangChain",
+    "RAG"
+   ],
+   "date": "2026-12-26",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "RAG helpdesk assistant",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-062",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "mlops-pipe",
+   "title": "Proposal for model training pipeline on airflow job",
+   "text": "You need a scheduled job that retrains and registers models every week; I built exactly that for a insurance client. Cut retraining time from 2 days to 3 hours. I used Python, MLOps, Airflow. Happy to share details.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow"
+   ],
+   "date": "2026-05-17",
+   "client_industry": "insurance",
+   "outcome": "replied",
+   "category": "Model training pipeline on Airflow",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-063",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "llm-eval",
+   "title": "Proposal for llm evaluation harness job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know LangGraph, LLM evaluation and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LLM evaluation",
+    "pytest"
+   ],
+   "date": "2025-02-11",
+   "client_industry": "edtech",
+   "outcome": "ignored",
+   "category": "LLM evaluation harness",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-064",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "chat-agent",
+   "title": "Proposal for tool-using sales agent job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Postgres, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents"
+   ],
+   "date": "2026-07-15",
+   "client_industry": "real estate",
+   "outcome": "replied",
+   "category": "Tool-using sales agent",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-065",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "fraud-graph",
+   "title": "Proposal for card fraud scoring job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know graph features, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features"
+   ],
+   "date": "2024-05-09",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Card fraud scoring",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-066",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "recsys-books",
+   "title": "Proposal for book recommendation engine job",
+   "text": "You need personalised 'readers also liked' suggestions on a bookshop; I built exactly that for a ecommerce client. Raised click-through on recommendations by 9%. I used Python, recommender systems, implicit feedback. Happy to share details.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback"
+   ],
+   "date": "2024-12-07",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "Book recommendation engine",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-067",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "rag-helpdesk",
+   "title": "Proposal for rag helpdesk assistant job",
+   "text": "You need a support bot that answers from the company's own docs and shows where each answer came from; I built exactly that for a saas client. Answered 62% of tier-1 tickets with cited sources, latency under 2 s. I used Python, LangChain, RAG. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangChain",
+    "RAG"
+   ],
+   "date": "2026-05-14",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "RAG helpdesk assistant",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-068",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "fraud-graph",
+   "title": "Proposal for card fraud scoring job",
+   "text": "You need a risk score for each card payment; I built exactly that for a fintech client. Flagged 71% of fraud at 0.5% false-positive rate. I used Python, anomaly detection, graph features. Happy to share details.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features"
+   ],
+   "date": "2025-10-05",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Card fraud scoring",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-069",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "You need a system that reads scanned invoices and fills the accounting form; I built exactly that for a fintech client. Field-level F1 of 0.93 on 4,000 vendor invoices. I used Python, OCR, PyTorch. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2026-03-03",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-070",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "You need a system that reads scanned invoices and fills the accounting form; I built exactly that for a fintech client. Field-level F1 of 0.93 on 4,000 vendor invoices. I used Python, OCR, PyTorch. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2024-12-28",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-071",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "mlops-pipe",
+   "title": "Proposal for model training pipeline on airflow job",
+   "text": "You need a scheduled job that retrains and registers models every week; I built exactly that for a insurance client. Cut retraining time from 2 days to 3 hours. I used Python, MLOps, Airflow. Happy to share details.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow"
+   ],
+   "date": "2026-07-04",
+   "client_industry": "insurance",
+   "outcome": "replied",
+   "category": "Model training pipeline on Airflow",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-072",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "You need a system that reads scanned invoices and fills the accounting form; I built exactly that for a fintech client. Field-level F1 of 0.93 on 4,000 vendor invoices. I used Python, OCR, PyTorch. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2024-01-25",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-073",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "mlops-pipe",
+   "title": "Proposal for model training pipeline on airflow job",
+   "text": "You need a scheduled job that retrains and registers models every week; I built exactly that for a insurance client. Cut retraining time from 2 days to 3 hours. I used Python, MLOps, Airflow. Happy to share details.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow"
+   ],
+   "date": "2024-12-26",
+   "client_industry": "insurance",
+   "outcome": "ignored",
+   "category": "Model training pipeline on Airflow",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-074",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "ner-legal",
+   "title": "Proposal for clause extraction for contracts job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Hugging Face, transformers and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "NLP",
+    "spaCy"
+   ],
+   "date": "2026-04-11",
+   "client_industry": "legal",
+   "outcome": "ignored",
+   "category": "Clause extraction for contracts",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-075",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "You need a system that reads scanned invoices and fills the accounting form; I built exactly that for a fintech client. Field-level F1 of 0.93 on 4,000 vendor invoices. I used Python, OCR, PyTorch. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2025-04-20",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-076",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "fraud-graph",
+   "title": "Proposal for card fraud scoring job",
+   "text": "You need a risk score for each card payment; I built exactly that for a fintech client. Flagged 71% of fraud at 0.5% false-positive rate. I used Python, anomaly detection, graph features. Happy to share details.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features"
+   ],
+   "date": "2024-11-06",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Card fraud scoring",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-077",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "mlops-pipe",
+   "title": "Proposal for model training pipeline on airflow job",
+   "text": "You need a scheduled job that retrains and registers models every week; I built exactly that for a insurance client. Cut retraining time from 2 days to 3 hours. I used Python, MLOps, Airflow. Happy to share details.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow"
+   ],
+   "date": "2024-03-25",
+   "client_industry": "insurance",
+   "outcome": "won",
+   "category": "Model training pipeline on Airflow",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-078",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "churn-lab",
+   "title": "Proposal for telecom churn prediction job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know model evaluation, classification and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost"
+   ],
+   "date": "2024-10-06",
+   "client_industry": "telecom",
+   "outcome": "ignored",
+   "category": "Telecom churn prediction",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-079",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "chat-agent",
+   "title": "Proposal for tool-using sales agent job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Python, tool calling and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents"
+   ],
+   "date": "2024-05-12",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "Tool-using sales agent",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-080",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "forecast-retail",
+   "title": "Proposal for retail demand forecasting job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know pandas, Prophet and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "time series",
+    "Prophet"
+   ],
+   "date": "2025-05-20",
+   "client_industry": "retail",
+   "outcome": "replied",
+   "category": "Retail demand forecasting",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-081",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "chat-agent",
+   "title": "Proposal for tool-using sales agent job",
+   "text": "You need a chat assistant that checks listings and books property viewings; I built exactly that for a real estate client. Booked 120 viewings in the pilot month. I used Python, LangGraph, agents. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents"
+   ],
+   "date": "2026-10-14",
+   "client_industry": "real estate",
+   "outcome": "won",
+   "category": "Tool-using sales agent",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-082",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "forecast-retail",
+   "title": "Proposal for retail demand forecasting job",
+   "text": "You need weekly predictions of how much of each product each shop will sell; I built exactly that for a retail client. Reduced stock-outs by 11% across 40 stores. I used Python, time series, Prophet. Happy to share details.",
+   "skills": [
+    "Python",
+    "time series",
+    "Prophet"
+   ],
+   "date": "2026-04-22",
+   "client_industry": "retail",
+   "outcome": "replied",
+   "category": "Retail demand forecasting",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-083",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "recsys-books",
+   "title": "Proposal for book recommendation engine job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know FAISS, Redis and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback"
+   ],
+   "date": "2024-07-12",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "Book recommendation engine",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-084",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "churn-lab",
+   "title": "Proposal for telecom churn prediction job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know XGBoost, scikit-learn and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost"
+   ],
+   "date": "2026-03-15",
+   "client_industry": "telecom",
+   "outcome": "ignored",
+   "category": "Telecom churn prediction",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-085",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "cv-defects",
+   "title": "Proposal for defect detection on assembly line job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Python, ONNX and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "computer vision",
+    "YOLO"
+   ],
+   "date": "2025-08-19",
+   "client_industry": "manufacturing",
+   "outcome": "ignored",
+   "category": "Defect detection on assembly line",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-086",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "speech-notes",
+   "title": "Proposal for meeting transcription summariser job",
+   "text": "You need turns recorded meetings into action items; I built exactly that for a saas client. Summarised 1-hour meetings in under 90 s. I used Python, Whisper, speech-to-text. Happy to share details.",
+   "skills": [
+    "Python",
+    "Whisper",
+    "speech-to-text"
+   ],
+   "date": "2024-08-08",
+   "client_industry": "saas",
+   "outcome": "won",
+   "category": "Meeting transcription summariser",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-087",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "fraud-graph",
+   "title": "Proposal for card fraud scoring job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know graph features, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features"
+   ],
+   "date": "2025-01-05",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Card fraud scoring",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-088",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "chat-agent",
+   "title": "Proposal for tool-using sales agent job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know tool calling, Postgres and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents"
+   ],
+   "date": "2026-07-08",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "Tool-using sales agent",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-089",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "recsys-books",
+   "title": "Proposal for book recommendation engine job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know FAISS, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback"
+   ],
+   "date": "2025-07-08",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "Book recommendation engine",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-090",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "chat-agent",
+   "title": "Proposal for tool-using sales agent job",
+   "text": "You need a chat assistant that checks listings and books property viewings; I built exactly that for a real estate client. Booked 120 viewings in the pilot month. I used Python, LangGraph, agents. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents"
+   ],
+   "date": "2025-08-03",
+   "client_industry": "real estate",
+   "outcome": "replied",
+   "category": "Tool-using sales agent",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-091",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "recsys-books",
+   "title": "Proposal for book recommendation engine job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know recommender systems, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback"
+   ],
+   "date": "2025-02-05",
+   "client_industry": "ecommerce",
+   "outcome": "won",
+   "category": "Book recommendation engine",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-092",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "mlops-pipe",
+   "title": "Proposal for model training pipeline on airflow job",
+   "text": "You need a scheduled job that retrains and registers models every week; I built exactly that for a insurance client. Cut retraining time from 2 days to 3 hours. I used Python, MLOps, Airflow. Happy to share details.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow"
+   ],
+   "date": "2025-10-03",
+   "client_industry": "insurance",
+   "outcome": "won",
+   "category": "Model training pipeline on Airflow",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-093",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "churn-lab",
+   "title": "Proposal for telecom churn prediction job",
+   "text": "You need a model that tells the retention team which subscribers are about to leave; I built exactly that for a telecom client. Cut false negatives on the retention list by 18% using gradient boosting and calibrated thresholds. I used Python, scikit-learn, XGBoost. Happy to share details.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost"
+   ],
+   "date": "2024-07-19",
+   "client_industry": "telecom",
+   "outcome": "replied",
+   "category": "Telecom churn prediction",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-094",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "cv-defects",
+   "title": "Proposal for defect detection on assembly line job",
+   "text": "You need a camera system that spots scratched parts before they ship; I built exactly that for a manufacturing client. Detected 97% of scratches at 30 fps on an edge box. I used Python, computer vision, YOLO. Happy to share details.",
+   "skills": [
+    "Python",
+    "computer vision",
+    "YOLO"
+   ],
+   "date": "2026-06-16",
+   "client_industry": "manufacturing",
+   "outcome": "replied",
+   "category": "Defect detection on assembly line",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-095",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "You need a system that reads scanned invoices and fills the accounting form; I built exactly that for a fintech client. Field-level F1 of 0.93 on 4,000 vendor invoices. I used Python, OCR, PyTorch. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2025-08-12",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-096",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "fraud-graph",
+   "title": "Proposal for card fraud scoring job",
+   "text": "You need a risk score for each card payment; I built exactly that for a fintech client. Flagged 71% of fraud at 0.5% false-positive rate. I used Python, anomaly detection, graph features. Happy to share details.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features"
+   ],
+   "date": "2026-02-05",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Card fraud scoring",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-097",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "ner-legal",
+   "title": "Proposal for clause extraction for contracts job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know spaCy, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "NLP",
+    "spaCy"
+   ],
+   "date": "2025-08-28",
+   "client_industry": "legal",
+   "outcome": "ignored",
+   "category": "Clause extraction for contracts",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-098",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "rag-helpdesk",
+   "title": "Proposal for rag helpdesk assistant job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know OpenAI, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangChain",
+    "RAG"
+   ],
+   "date": "2025-08-28",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "RAG helpdesk assistant",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-099",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "You need a system that reads scanned invoices and fills the accounting form; I built exactly that for a fintech client. Field-level F1 of 0.93 on 4,000 vendor invoices. I used Python, OCR, PyTorch. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2026-05-19",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-100",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "recsys-books",
+   "title": "Proposal for book recommendation engine job",
+   "text": "You need personalised 'readers also liked' suggestions on a bookshop; I built exactly that for a ecommerce client. Raised click-through on recommendations by 9%. I used Python, recommender systems, implicit feedback. Happy to share details.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback"
+   ],
+   "date": "2026-06-26",
+   "client_industry": "ecommerce",
+   "outcome": "won",
+   "category": "Book recommendation engine",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-101",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "You need a system that reads scanned invoices and fills the accounting form; I built exactly that for a fintech client. Field-level F1 of 0.93 on 4,000 vendor invoices. I used Python, OCR, PyTorch. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2026-05-03",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-102",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "mlops-pipe",
+   "title": "Proposal for model training pipeline on airflow job",
+   "text": "You need a scheduled job that retrains and registers models every week; I built exactly that for a insurance client. Cut retraining time from 2 days to 3 hours. I used Python, MLOps, Airflow. Happy to share details.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow"
+   ],
+   "date": "2024-05-19",
+   "client_industry": "insurance",
+   "outcome": "replied",
+   "category": "Model training pipeline on Airflow",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-103",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "You need a system that reads scanned invoices and fills the accounting form; I built exactly that for a fintech client. Field-level F1 of 0.93 on 4,000 vendor invoices. I used Python, OCR, PyTorch. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2026-09-13",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-104",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "churn-lab",
+   "title": "Proposal for telecom churn prediction job",
+   "text": "You need a model that tells the retention team which subscribers are about to leave; I built exactly that for a telecom client. Cut false negatives on the retention list by 18% using gradient boosting and calibrated thresholds. I used Python, scikit-learn, XGBoost. Happy to share details.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost"
+   ],
+   "date": "2024-06-26",
+   "client_industry": "telecom",
+   "outcome": "won",
+   "category": "Telecom churn prediction",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-105",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "llm-eval",
+   "title": "Proposal for llm evaluation harness job",
+   "text": "You need an automatic grader that checks whether chatbot answers got worse after each change; I built exactly that for a edtech client. Caught 3 regressions before release across 600 graded prompts. I used Python, LLM evaluation, pytest. Happy to share details.",
+   "skills": [
+    "Python",
+    "LLM evaluation",
+    "pytest"
+   ],
+   "date": "2024-06-10",
+   "client_industry": "edtech",
+   "outcome": "ignored",
+   "category": "LLM evaluation harness",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-106",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Python, PyTorch and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2025-03-21",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-107",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "ner-legal",
+   "title": "Proposal for clause extraction for contracts job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know spaCy, transformers and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "NLP",
+    "spaCy"
+   ],
+   "date": "2024-08-09",
+   "client_industry": "legal",
+   "outcome": "replied",
+   "category": "Clause extraction for contracts",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-108",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "fraud-graph",
+   "title": "Proposal for card fraud scoring job",
+   "text": "You need a risk score for each card payment; I built exactly that for a fintech client. Flagged 71% of fraud at 0.5% false-positive rate. I used Python, anomaly detection, graph features. Happy to share details.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features"
+   ],
+   "date": "2025-11-04",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Card fraud scoring",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-109",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "ner-legal",
+   "title": "Proposal for clause extraction for contracts job",
+   "text": "You need a tool that highlights termination and liability clauses in contracts; I built exactly that for a legal client. Extracted 14 clause types with 0.88 macro F1. I used Python, NLP, spaCy. Happy to share details.",
+   "skills": [
+    "Python",
+    "NLP",
+    "spaCy"
+   ],
+   "date": "2024-11-07",
+   "client_industry": "legal",
+   "outcome": "won",
+   "category": "Clause extraction for contracts",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-110",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "churn-lab",
+   "title": "Proposal for telecom churn prediction job",
+   "text": "You need a model that tells the retention team which subscribers are about to leave; I built exactly that for a telecom client. Cut false negatives on the retention list by 18% using gradient boosting and calibrated thresholds. I used Python, scikit-learn, XGBoost. Happy to share details.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost"
+   ],
+   "date": "2025-08-15",
+   "client_industry": "telecom",
+   "outcome": "ignored",
+   "category": "Telecom churn prediction",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-111",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "rag-helpdesk",
+   "title": "Proposal for rag helpdesk assistant job",
+   "text": "You need a support bot that answers from the company's own docs and shows where each answer came from; I built exactly that for a saas client. Answered 62% of tier-1 tickets with cited sources, latency under 2 s. I used Python, LangChain, RAG. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangChain",
+    "RAG"
+   ],
+   "date": "2026-01-26",
+   "client_industry": "saas",
+   "outcome": "won",
+   "category": "RAG helpdesk assistant",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-112",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "ner-legal",
+   "title": "Proposal for clause extraction for contracts job",
+   "text": "You need a tool that highlights termination and liability clauses in contracts; I built exactly that for a legal client. Extracted 14 clause types with 0.88 macro F1. I used Python, NLP, spaCy. Happy to share details.",
+   "skills": [
+    "Python",
+    "NLP",
+    "spaCy"
+   ],
+   "date": "2026-07-17",
+   "client_industry": "legal",
+   "outcome": "won",
+   "category": "Clause extraction for contracts",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-113",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "fraud-graph",
+   "title": "Proposal for card fraud scoring job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know anomaly detection, SQL and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features"
+   ],
+   "date": "2025-04-18",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Card fraud scoring",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-114",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "fraud-graph",
+   "title": "Proposal for card fraud scoring job",
+   "text": "You need a risk score for each card payment; I built exactly that for a fintech client. Flagged 71% of fraud at 0.5% false-positive rate. I used Python, anomaly detection, graph features. Happy to share details.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features"
+   ],
+   "date": "2025-01-07",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Card fraud scoring",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-115",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "You need a system that reads scanned invoices and fills the accounting form; I built exactly that for a fintech client. Field-level F1 of 0.93 on 4,000 vendor invoices. I used Python, OCR, PyTorch. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2025-12-13",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-116",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "ner-legal",
+   "title": "Proposal for clause extraction for contracts job",
+   "text": "You need a tool that highlights termination and liability clauses in contracts; I built exactly that for a legal client. Extracted 14 clause types with 0.88 macro F1. I used Python, NLP, spaCy. Happy to share details.",
+   "skills": [
+    "Python",
+    "NLP",
+    "spaCy"
+   ],
+   "date": "2025-06-10",
+   "client_industry": "legal",
+   "outcome": "won",
+   "category": "Clause extraction for contracts",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-117",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "rag-helpdesk",
+   "title": "Proposal for rag helpdesk assistant job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Python, LangChain and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangChain",
+    "RAG"
+   ],
+   "date": "2025-02-18",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "RAG helpdesk assistant",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-118",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "fraud-graph",
+   "title": "Proposal for card fraud scoring job",
+   "text": "You need a risk score for each card payment; I built exactly that for a fintech client. Flagged 71% of fraud at 0.5% false-positive rate. I used Python, anomaly detection, graph features. Happy to share details.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features"
+   ],
+   "date": "2026-08-21",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Card fraud scoring",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-119",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "mlops-pipe",
+   "title": "Proposal for model training pipeline on airflow job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know MLflow, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow"
+   ],
+   "date": "2026-07-01",
+   "client_industry": "insurance",
+   "outcome": "ignored",
+   "category": "Model training pipeline on Airflow",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-120",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "You need a system that reads scanned invoices and fills the accounting form; I built exactly that for a fintech client. Field-level F1 of 0.93 on 4,000 vendor invoices. I used Python, OCR, PyTorch. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2025-07-27",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-121",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "mlops-pipe",
+   "title": "Proposal for model training pipeline on airflow job",
+   "text": "You need a scheduled job that retrains and registers models every week; I built exactly that for a insurance client. Cut retraining time from 2 days to 3 hours. I used Python, MLOps, Airflow. Happy to share details.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow"
+   ],
+   "date": "2025-06-17",
+   "client_industry": "insurance",
+   "outcome": "replied",
+   "category": "Model training pipeline on Airflow",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-122",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "llm-eval",
+   "title": "Proposal for llm evaluation harness job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know LangGraph, prompt engineering and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LLM evaluation",
+    "pytest"
+   ],
+   "date": "2026-07-28",
+   "client_industry": "edtech",
+   "outcome": "replied",
+   "category": "LLM evaluation harness",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-123",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "cv-defects",
+   "title": "Proposal for defect detection on assembly line job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know YOLO, PyTorch and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "computer vision",
+    "YOLO"
+   ],
+   "date": "2024-09-15",
+   "client_industry": "manufacturing",
+   "outcome": "ignored",
+   "category": "Defect detection on assembly line",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-124",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "rag-helpdesk",
+   "title": "Proposal for rag helpdesk assistant job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know FastAPI, RAG and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangChain",
+    "RAG"
+   ],
+   "date": "2026-02-22",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "RAG helpdesk assistant",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-125",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "mlops-pipe",
+   "title": "Proposal for model training pipeline on airflow job",
+   "text": "You need a scheduled job that retrains and registers models every week; I built exactly that for a insurance client. Cut retraining time from 2 days to 3 hours. I used Python, MLOps, Airflow. Happy to share details.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow"
+   ],
+   "date": "2024-09-12",
+   "client_industry": "insurance",
+   "outcome": "won",
+   "category": "Model training pipeline on Airflow",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-126",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "cv-defects",
+   "title": "Proposal for defect detection on assembly line job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Python, YOLO and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "computer vision",
+    "YOLO"
+   ],
+   "date": "2026-01-25",
+   "client_industry": "manufacturing",
+   "outcome": "replied",
+   "category": "Defect detection on assembly line",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-127",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "You need a system that reads scanned invoices and fills the accounting form; I built exactly that for a fintech client. Field-level F1 of 0.93 on 4,000 vendor invoices. I used Python, OCR, PyTorch. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2025-07-17",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-128",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "churn-lab",
+   "title": "Proposal for telecom churn prediction job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know model evaluation, scikit-learn and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost"
+   ],
+   "date": "2025-06-24",
+   "client_industry": "telecom",
+   "outcome": "ignored",
+   "category": "Telecom churn prediction",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-129",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "chat-agent",
+   "title": "Proposal for tool-using sales agent job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know LangGraph, agents and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents"
+   ],
+   "date": "2026-03-08",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "Tool-using sales agent",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-130",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "chat-agent",
+   "title": "Proposal for tool-using sales agent job",
+   "text": "You need a chat assistant that checks listings and books property viewings; I built exactly that for a real estate client. Booked 120 viewings in the pilot month. I used Python, LangGraph, agents. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents"
+   ],
+   "date": "2024-02-08",
+   "client_industry": "real estate",
+   "outcome": "replied",
+   "category": "Tool-using sales agent",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-131",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "forecast-retail",
+   "title": "Proposal for retail demand forecasting job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know time series, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "time series",
+    "Prophet"
+   ],
+   "date": "2025-07-19",
+   "client_industry": "retail",
+   "outcome": "replied",
+   "category": "Retail demand forecasting",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-132",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "churn-lab",
+   "title": "Proposal for telecom churn prediction job",
+   "text": "You need a model that tells the retention team which subscribers are about to leave; I built exactly that for a telecom client. Cut false negatives on the retention list by 18% using gradient boosting and calibrated thresholds. I used Python, scikit-learn, XGBoost. Happy to share details.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost"
+   ],
+   "date": "2025-11-08",
+   "client_industry": "telecom",
+   "outcome": "ignored",
+   "category": "Telecom churn prediction",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-133",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "speech-notes",
+   "title": "Proposal for meeting transcription summariser job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Python, speech-to-text and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "Whisper",
+    "speech-to-text"
+   ],
+   "date": "2025-12-15",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Meeting transcription summariser",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-134",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "recsys-books",
+   "title": "Proposal for book recommendation engine job",
+   "text": "You need personalised 'readers also liked' suggestions on a bookshop; I built exactly that for a ecommerce client. Raised click-through on recommendations by 9%. I used Python, recommender systems, implicit feedback. Happy to share details.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback"
+   ],
+   "date": "2026-01-12",
+   "client_industry": "ecommerce",
+   "outcome": "won",
+   "category": "Book recommendation engine",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-135",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "cv-defects",
+   "title": "Proposal for defect detection on assembly line job",
+   "text": "You need a camera system that spots scratched parts before they ship; I built exactly that for a manufacturing client. Detected 97% of scratches at 30 fps on an edge box. I used Python, computer vision, YOLO. Happy to share details.",
+   "skills": [
+    "Python",
+    "computer vision",
+    "YOLO"
+   ],
+   "date": "2026-11-22",
+   "client_industry": "manufacturing",
+   "outcome": "replied",
+   "category": "Defect detection on assembly line",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-136",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "churn-lab",
+   "title": "Proposal for telecom churn prediction job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know classification, XGBoost and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost"
+   ],
+   "date": "2024-02-11",
+   "client_industry": "telecom",
+   "outcome": "ignored",
+   "category": "Telecom churn prediction",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-137",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "mlops-pipe",
+   "title": "Proposal for model training pipeline on airflow job",
+   "text": "You need a scheduled job that retrains and registers models every week; I built exactly that for a insurance client. Cut retraining time from 2 days to 3 hours. I used Python, MLOps, Airflow. Happy to share details.",
+   "skills": [
+    "Python",
+    "MLOps",
+    "Airflow"
+   ],
+   "date": "2026-06-05",
+   "client_industry": "insurance",
+   "outcome": "ignored",
+   "category": "Model training pipeline on Airflow",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-138",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "forecast-retail",
+   "title": "Proposal for retail demand forecasting job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know pandas, LightGBM and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "time series",
+    "Prophet"
+   ],
+   "date": "2024-08-02",
+   "client_industry": "retail",
+   "outcome": "ignored",
+   "category": "Retail demand forecasting",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-139",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "fraud-graph",
+   "title": "Proposal for card fraud scoring job",
+   "text": "You need a risk score for each card payment; I built exactly that for a fintech client. Flagged 71% of fraud at 0.5% false-positive rate. I used Python, anomaly detection, graph features. Happy to share details.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features"
+   ],
+   "date": "2025-04-14",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Card fraud scoring",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-140",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "fraud-graph",
+   "title": "Proposal for card fraud scoring job",
+   "text": "You need a risk score for each card payment; I built exactly that for a fintech client. Flagged 71% of fraud at 0.5% false-positive rate. I used Python, anomaly detection, graph features. Happy to share details.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features"
+   ],
+   "date": "2025-06-11",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Card fraud scoring",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-141",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "rag-helpdesk",
+   "title": "Proposal for rag helpdesk assistant job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know LangChain, Pinecone and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangChain",
+    "RAG"
+   ],
+   "date": "2025-07-04",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "RAG helpdesk assistant",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-142",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "churn-lab",
+   "title": "Proposal for telecom churn prediction job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know classification, model evaluation and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost"
+   ],
+   "date": "2025-09-28",
+   "client_industry": "telecom",
+   "outcome": "ignored",
+   "category": "Telecom churn prediction",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-143",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "chat-agent",
+   "title": "Proposal for tool-using sales agent job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know tool calling, Postgres and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "LangGraph",
+    "agents"
+   ],
+   "date": "2026-10-19",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "Tool-using sales agent",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-144",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "speech-notes",
+   "title": "Proposal for meeting transcription summariser job",
+   "text": "You need turns recorded meetings into action items; I built exactly that for a saas client. Summarised 1-hour meetings in under 90 s. I used Python, Whisper, speech-to-text. Happy to share details.",
+   "skills": [
+    "Python",
+    "Whisper",
+    "speech-to-text"
+   ],
+   "date": "2026-10-07",
+   "client_industry": "saas",
+   "outcome": "won",
+   "category": "Meeting transcription summariser",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-145",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Docker, PyTorch and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2024-08-17",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-146",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "fraud-graph",
+   "title": "Proposal for card fraud scoring job",
+   "text": "You need a risk score for each card payment; I built exactly that for a fintech client. Flagged 71% of fraud at 0.5% false-positive rate. I used Python, anomaly detection, graph features. Happy to share details.",
+   "skills": [
+    "Python",
+    "anomaly detection",
+    "graph features"
+   ],
+   "date": "2024-07-07",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Card fraud scoring",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-147",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "invoice-ocr",
+   "title": "Proposal for invoice extraction pipeline job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know OCR, LayoutLM and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "OCR",
+    "PyTorch"
+   ],
+   "date": "2025-04-23",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Invoice extraction pipeline",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-148",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "churn-lab",
+   "title": "Proposal for telecom churn prediction job",
+   "text": "You need a model that tells the retention team which subscribers are about to leave; I built exactly that for a telecom client. Cut false negatives on the retention list by 18% using gradient boosting and calibrated thresholds. I used Python, scikit-learn, XGBoost. Happy to share details.",
+   "skills": [
+    "Python",
+    "scikit-learn",
+    "XGBoost"
+   ],
+   "date": "2024-03-19",
+   "client_industry": "telecom",
+   "outcome": "won",
+   "category": "Telecom churn prediction",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  },
+  {
+   "id": "ai_ml-prop-149",
+   "persona": "ai_ml",
+   "type": "past_proposal",
+   "project": "recsys-books",
+   "title": "Proposal for book recommendation engine job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know recommender systems, FAISS and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "recommender systems",
+    "implicit feedback"
+   ],
+   "date": "2024-01-08",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "Book recommendation engine",
+   "source": "data/personas/ai_ml/past_proposals.jsonl"
+  }
+ ]
+}

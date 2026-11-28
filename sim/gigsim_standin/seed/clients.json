@@ -1,0 +1,962 @@
+[
+ {
+  "client_id": "client-000",
+  "name": "Client 000 (synthetic)",
+  "industry": "retail",
+  "payment_verified": true,
+  "total_spent_usd": 54548,
+  "hires": 40,
+  "avg_rating": 4.0,
+  "country": "AE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 0.92,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-001",
+  "name": "Client 001 (synthetic)",
+  "industry": "healthcare",
+  "payment_verified": true,
+  "total_spent_usd": 24829,
+  "hires": 25,
+  "avg_rating": 5.0,
+  "country": "AU",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.2,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-002",
+  "name": "Client 002 (synthetic)",
+  "industry": "saas",
+  "payment_verified": false,
+  "total_spent_usd": 181,
+  "hires": 5,
+  "avg_rating": 3.7,
+  "country": "AE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.09,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-003",
+  "name": "Client 003 (synthetic)",
+  "industry": "logistics",
+  "payment_verified": true,
+  "total_spent_usd": 10754,
+  "hires": 6,
+  "avg_rating": 4.0,
+  "country": "US",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.14,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-004",
+  "name": "Client 004 (synthetic)",
+  "industry": "fintech",
+  "payment_verified": true,
+  "total_spent_usd": 2892,
+  "hires": 15,
+  "avg_rating": 4.7,
+  "country": "AE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 0.93,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-005",
+  "name": "Client 005 (synthetic)",
+  "industry": "marketing",
+  "payment_verified": false,
+  "total_spent_usd": 154,
+  "hires": 38,
+  "avg_rating": 4.2,
+  "country": "US",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 0.96,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-006",
+  "name": "Client 006 (synthetic)",
+  "industry": "ecommerce",
+  "payment_verified": false,
+  "total_spent_usd": 216,
+  "hires": 28,
+  "avg_rating": 3.4,
+  "country": "UK",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.27,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-007",
+  "name": "Client 007 (synthetic)",
+  "industry": "logistics",
+  "payment_verified": true,
+  "total_spent_usd": 27052,
+  "hires": 27,
+  "avg_rating": 4.3,
+  "country": "UK",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.23,
+   "dislikes_generic_openings": false,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-008",
+  "name": "Client 008 (synthetic)",
+  "industry": "edtech",
+  "payment_verified": true,
+  "total_spent_usd": 51925,
+  "hires": 20,
+  "avg_rating": 4.2,
+  "country": "UK",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.1,
+   "dislikes_generic_openings": true,
+   "wants_evidence": false,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-009",
+  "name": "Client 009 (synthetic)",
+  "industry": "legal",
+  "payment_verified": false,
+  "total_spent_usd": 291,
+  "hires": 25,
+  "avg_rating": 4.5,
+  "country": "DE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 0.94,
+   "dislikes_generic_openings": false,
+   "wants_evidence": false,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-010",
+  "name": "Client 010 (synthetic)",
+  "industry": "real estate",
+  "payment_verified": true,
+  "total_spent_usd": 44380,
+  "hires": 35,
+  "avg_rating": 4.3,
+  "country": "DE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.1,
+   "dislikes_generic_openings": true,
+   "wants_evidence": false,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-011",
+  "name": "Client 011 (synthetic)",
+  "industry": "ecommerce",
+  "payment_verified": true,
+  "total_spent_usd": 59603,
+  "hires": 7,
+  "avg_rating": 4.3,
+  "country": "CA",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.01,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-012",
+  "name": "Client 012 (synthetic)",
+  "industry": "logistics",
+  "payment_verified": true,
+  "total_spent_usd": 3238,
+  "hires": 33,
+  "avg_rating": 4.9,
+  "country": "UK",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.04,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-013",
+  "name": "Client 013 (synthetic)",
+  "industry": "edtech",
+  "payment_verified": true,
+  "total_spent_usd": 46632,
+  "hires": 24,
+  "avg_rating": 4.5,
+  "country": "AE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.29,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-014",
+  "name": "Client 014 (synthetic)",
+  "industry": "marketing",
+  "payment_verified": true,
+  "total_spent_usd": 51108,
+  "hires": 38,
+  "avg_rating": 4.9,
+  "country": "AU",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.28,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-015",
+  "name": "Client 015 (synthetic)",
+  "industry": "real estate",
+  "payment_verified": true,
+  "total_spent_usd": 7273,
+  "hires": 4,
+  "avg_rating": 4.6,
+  "country": "AU",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 0.95,
+   "dislikes_generic_openings": false,
+   "wants_evidence": false,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-016",
+  "name": "Client 016 (synthetic)",
+  "industry": "saas",
+  "payment_verified": true,
+  "total_spent_usd": 77971,
+  "hires": 4,
+  "avg_rating": 4.5,
+  "country": "DE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.04,
+   "dislikes_generic_openings": true,
+   "wants_evidence": false,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-017",
+  "name": "Client 017 (synthetic)",
+  "industry": "healthcare",
+  "payment_verified": true,
+  "total_spent_usd": 41235,
+  "hires": 6,
+  "avg_rating": 4.7,
+  "country": "DE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.02,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-018",
+  "name": "Client 018 (synthetic)",
+  "industry": "edtech",
+  "payment_verified": true,
+  "total_spent_usd": 45193,
+  "hires": 1,
+  "avg_rating": 4.1,
+  "country": "UK",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 0.96,
+   "dislikes_generic_openings": true,
+   "wants_evidence": false,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-019",
+  "name": "Client 019 (synthetic)",
+  "industry": "ecommerce",
+  "payment_verified": true,
+  "total_spent_usd": 39726,
+  "hires": 38,
+  "avg_rating": 4.7,
+  "country": "DE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 0.96,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-020",
+  "name": "Client 020 (synthetic)",
+  "industry": "media",
+  "payment_verified": true,
+  "total_spent_usd": 78183,
+  "hires": 10,
+  "avg_rating": 5.0,
+  "country": "AU",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.05,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-021",
+  "name": "Client 021 (synthetic)",
+  "industry": "media",
+  "payment_verified": false,
+  "total_spent_usd": 269,
+  "hires": 29,
+  "avg_rating": 3.6,
+  "country": "AU",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 0.92,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-022",
+  "name": "Client 022 (synthetic)",
+  "industry": "marketing",
+  "payment_verified": true,
+  "total_spent_usd": 15108,
+  "hires": 30,
+  "avg_rating": 4.7,
+  "country": "UK",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.13,
+   "dislikes_generic_openings": true,
+   "wants_evidence": false,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-023",
+  "name": "Client 023 (synthetic)",
+  "industry": "marketing",
+  "payment_verified": true,
+  "total_spent_usd": 43288,
+  "hires": 8,
+  "avg_rating": 4.8,
+  "country": "DE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.07,
+   "dislikes_generic_openings": true,
+   "wants_evidence": false,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-024",
+  "name": "Client 024 (synthetic)",
+  "industry": "retail",
+  "payment_verified": true,
+  "total_spent_usd": 8170,
+  "hires": 32,
+  "avg_rating": 4.4,
+  "country": "AU",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.18,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-025",
+  "name": "Client 025 (synthetic)",
+  "industry": "media",
+  "payment_verified": true,
+  "total_spent_usd": 16899,
+  "hires": 15,
+  "avg_rating": 4.4,
+  "country": "UK",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.19,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-026",
+  "name": "Client 026 (synthetic)",
+  "industry": "retail",
+  "payment_verified": true,
+  "total_spent_usd": 22999,
+  "hires": 26,
+  "avg_rating": 4.3,
+  "country": "US",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.26,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-027",
+  "name": "Client 027 (synthetic)",
+  "industry": "real estate",
+  "payment_verified": false,
+  "total_spent_usd": 162,
+  "hires": 31,
+  "avg_rating": 3.3,
+  "country": "AU",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.25,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-028",
+  "name": "Client 028 (synthetic)",
+  "industry": "saas",
+  "payment_verified": true,
+  "total_spent_usd": 27394,
+  "hires": 16,
+  "avg_rating": 4.0,
+  "country": "UK",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.1,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-029",
+  "name": "Client 029 (synthetic)",
+  "industry": "edtech",
+  "payment_verified": true,
+  "total_spent_usd": 50887,
+  "hires": 34,
+  "avg_rating": 4.1,
+  "country": "CA",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.22,
+   "dislikes_generic_openings": false,
+   "wants_evidence": false,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-030",
+  "name": "Client 030 (synthetic)",
+  "industry": "retail",
+  "payment_verified": true,
+  "total_spent_usd": 47651,
+  "hires": 30,
+  "avg_rating": 3.8,
+  "country": "DE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.2,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-031",
+  "name": "Client 031 (synthetic)",
+  "industry": "media",
+  "payment_verified": true,
+  "total_spent_usd": 19816,
+  "hires": 19,
+  "avg_rating": 3.7,
+  "country": "UK",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.22,
+   "dislikes_generic_openings": true,
+   "wants_evidence": false,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-032",
+  "name": "Client 032 (synthetic)",
+  "industry": "healthcare",
+  "payment_verified": true,
+  "total_spent_usd": 75550,
+  "hires": 29,
+  "avg_rating": 3.6,
+  "country": "AE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.09,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-033",
+  "name": "Client 033 (synthetic)",
+  "industry": "saas",
+  "payment_verified": true,
+  "total_spent_usd": 79429,
+  "hires": 8,
+  "avg_rating": 3.8,
+  "country": "AU",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.25,
+   "dislikes_generic_openings": true,
+   "wants_evidence": false,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-034",
+  "name": "Client 034 (synthetic)",
+  "industry": "real estate",
+  "payment_verified": false,
+  "total_spent_usd": 134,
+  "hires": 27,
+  "avg_rating": 4.1,
+  "country": "US",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 0.99,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-035",
+  "name": "Client 035 (synthetic)",
+  "industry": "logistics",
+  "payment_verified": true,
+  "total_spent_usd": 12530,
+  "hires": 36,
+  "avg_rating": 3.8,
+  "country": "AE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.21,
+   "dislikes_generic_openings": true,
+   "wants_evidence": false,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-036",
+  "name": "Client 036 (synthetic)",
+  "industry": "healthcare",
+  "payment_verified": true,
+  "total_spent_usd": 77408,
+  "hires": 1,
+  "avg_rating": 3.2,
+  "country": "DE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.07,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-037",
+  "name": "Client 037 (synthetic)",
+  "industry": "media",
+  "payment_verified": true,
+  "total_spent_usd": 16697,
+  "hires": 9,
+  "avg_rating": 4.7,
+  "country": "DE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.22,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-038",
+  "name": "Client 038 (synthetic)",
+  "industry": "logistics",
+  "payment_verified": true,
+  "total_spent_usd": 3924,
+  "hires": 3,
+  "avg_rating": 4.5,
+  "country": "CA",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.05,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-039",
+  "name": "Client 039 (synthetic)",
+  "industry": "marketing",
+  "payment_verified": true,
+  "total_spent_usd": 72273,
+  "hires": 39,
+  "avg_rating": 3.3,
+  "country": "AU",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.02,
+   "dislikes_generic_openings": false,
+   "wants_evidence": true,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-040",
+  "name": "Client 040 (synthetic)",
+  "industry": "logistics",
+  "payment_verified": true,
+  "total_spent_usd": 58505,
+  "hires": 36,
+  "avg_rating": 4.9,
+  "country": "AE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.1,
+   "dislikes_generic_openings": true,
+   "wants_evidence": false,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-041",
+  "name": "Client 041 (synthetic)",
+  "industry": "retail",
+  "payment_verified": true,
+  "total_spent_usd": 45758,
+  "hires": 20,
+  "avg_rating": 3.6,
+  "country": "AE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.14,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-042",
+  "name": "Client 042 (synthetic)",
+  "industry": "saas",
+  "payment_verified": true,
+  "total_spent_usd": 3764,
+  "hires": 36,
+  "avg_rating": 4.0,
+  "country": "AU",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.12,
+   "dislikes_generic_openings": false,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-043",
+  "name": "Client 043 (synthetic)",
+  "industry": "edtech",
+  "payment_verified": true,
+  "total_spent_usd": 144,
+  "hires": 5,
+  "avg_rating": 4.0,
+  "country": "AU",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.16,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-044",
+  "name": "Client 044 (synthetic)",
+  "industry": "retail",
+  "payment_verified": true,
+  "total_spent_usd": 78521,
+  "hires": 37,
+  "avg_rating": 4.7,
+  "country": "CA",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.06,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-045",
+  "name": "Client 045 (synthetic)",
+  "industry": "ecommerce",
+  "payment_verified": true,
+  "total_spent_usd": 19798,
+  "hires": 3,
+  "avg_rating": 3.3,
+  "country": "DE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.04,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-046",
+  "name": "Client 046 (synthetic)",
+  "industry": "media",
+  "payment_verified": true,
+  "total_spent_usd": 9949,
+  "hires": 31,
+  "avg_rating": 4.8,
+  "country": "CA",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.26,
+   "dislikes_generic_openings": true,
+   "wants_evidence": false,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-047",
+  "name": "Client 047 (synthetic)",
+  "industry": "manufacturing",
+  "payment_verified": true,
+  "total_spent_usd": 51645,
+  "hires": 26,
+  "avg_rating": 3.9,
+  "country": "DE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 0.93,
+   "dislikes_generic_openings": false,
+   "wants_evidence": false,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-048",
+  "name": "Client 048 (synthetic)",
+  "industry": "edtech",
+  "payment_verified": true,
+  "total_spent_usd": 31578,
+  "hires": 1,
+  "avg_rating": 4.5,
+  "country": "AE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.13,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-049",
+  "name": "Client 049 (synthetic)",
+  "industry": "fintech",
+  "payment_verified": true,
+  "total_spent_usd": 49536,
+  "hires": 36,
+  "avg_rating": 3.4,
+  "country": "AU",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.03,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-050",
+  "name": "Client 050 (synthetic)",
+  "industry": "marketing",
+  "payment_verified": true,
+  "total_spent_usd": 3710,
+  "hires": 17,
+  "avg_rating": 4.3,
+  "country": "DE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.06,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-051",
+  "name": "Client 051 (synthetic)",
+  "industry": "real estate",
+  "payment_verified": true,
+  "total_spent_usd": 19970,
+  "hires": 14,
+  "avg_rating": 4.0,
+  "country": "CA",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.11,
+   "dislikes_generic_openings": true,
+   "wants_evidence": false,
+   "max_words": 180
+  }
+ },
+ {
+  "client_id": "client-052",
+  "name": "Client 052 (synthetic)",
+  "industry": "fintech",
+  "payment_verified": true,
+  "total_spent_usd": 21380,
+  "hires": 3,
+  "avg_rating": 4.3,
+  "country": "AU",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.17,
+   "dislikes_generic_openings": true,
+   "wants_evidence": false,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-053",
+  "name": "Client 053 (synthetic)",
+  "industry": "fintech",
+  "payment_verified": true,
+  "total_spent_usd": 36691,
+  "hires": 10,
+  "avg_rating": 3.8,
+  "country": "CA",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.28,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-054",
+  "name": "Client 054 (synthetic)",
+  "industry": "edtech",
+  "payment_verified": true,
+  "total_spent_usd": 51495,
+  "hires": 4,
+  "avg_rating": 3.5,
+  "country": "AU",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.12,
+   "dislikes_generic_openings": false,
+   "wants_evidence": true,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-055",
+  "name": "Client 055 (synthetic)",
+  "industry": "saas",
+  "payment_verified": true,
+  "total_spent_usd": 4026,
+  "hires": 10,
+  "avg_rating": 3.3,
+  "country": "CA",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.05,
+   "dislikes_generic_openings": false,
+   "wants_evidence": false,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-056",
+  "name": "Client 056 (synthetic)",
+  "industry": "saas",
+  "payment_verified": true,
+  "total_spent_usd": 18049,
+  "hires": 35,
+  "avg_rating": 3.3,
+  "country": "AE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 0.97,
+   "dislikes_generic_openings": false,
+   "wants_evidence": true,
+   "max_words": 350
+  }
+ },
+ {
+  "client_id": "client-057",
+  "name": "Client 057 (synthetic)",
+  "industry": "marketing",
+  "payment_verified": false,
+  "total_spent_usd": 4,
+  "hires": 30,
+  "avg_rating": 4.8,
+  "country": "UK",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.12,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-058",
+  "name": "Client 058 (synthetic)",
+  "industry": "marketing",
+  "payment_verified": true,
+  "total_spent_usd": 1504,
+  "hires": 16,
+  "avg_rating": 4.8,
+  "country": "DE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.01,
+   "dislikes_generic_openings": true,
+   "wants_evidence": true,
+   "max_words": 250
+  }
+ },
+ {
+  "client_id": "client-059",
+  "name": "Client 059 (synthetic)",
+  "industry": "real estate",
+  "payment_verified": true,
+  "total_spent_usd": 17892,
+  "hires": 25,
+  "avg_rating": 4.8,
+  "country": "AE",
+  "hidden_preferences": {
+   "budget_ceiling_factor": 1.21,
+   "dislikes_generic_openings": true,
+   "wants_evidence": false,
+   "max_words": 250
+  }
+ }
+]

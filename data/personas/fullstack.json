@@ -1,0 +1,3593 @@
+{
+ "persona_id": "fullstack",
+ "display_name": "Bilal Khan (synthetic)",
+ "headline": "Full-stack web developer - React, Node, Django",
+ "hourly_rate_usd": 30,
+ "minimum_project_budget_usd": 250,
+ "skills": [
+  "AWS",
+  "AWS S3",
+  "CDN",
+  "CI/CD",
+  "Celery",
+  "Core Web Vitals",
+  "Django",
+  "Docker",
+  "Express",
+  "Firebase",
+  "GitHub Actions",
+  "GraphQL",
+  "HubSpot API",
+  "Jest",
+  "Keycloak",
+  "Lighthouse",
+  "Mapbox",
+  "Next.js",
+  "Node.js",
+  "OAuth2",
+  "PWA",
+  "Playwright",
+  "Postgres",
+  "Prisma",
+  "Python",
+  "React",
+  "Redis",
+  "SEO",
+  "Sanity",
+  "Socket.IO",
+  "Stripe",
+  "Tailwind",
+  "TypeScript",
+  "Vercel",
+  "WebSockets",
+  "Webpack",
+  "security",
+  "webhooks"
+ ],
+ "items": [
+  {
+   "id": "fullstack-cv",
+   "persona": "fullstack",
+   "type": "cv",
+   "project": null,
+   "title": "Curriculum vitae",
+   "text": "Bilal Khan (synthetic) - Full-stack web developer - React, Node, Django.\nSkills: AWS, AWS S3, CDN, CI/CD, Celery, Core Web Vitals, Django, Docker, Express, Firebase, GitHub Actions, GraphQL, HubSpot API, Jest, Keycloak, Lighthouse, Mapbox, Next.js, Node.js, OAuth2, PWA, Playwright, Postgres, Prisma, Python, React, Redis, SEO, Sanity, Socket.IO, Stripe, Tailwind, TypeScript, Vercel, WebSockets, Webpack, security, webhooks.\n- Headless e-commerce storefront (ecommerce): Lifted mobile conversion by 14% after the rebuild.\n- Multi-tenant SaaS dashboard (saas): Onboarded 35 customer workspaces in 2 months.\n- Clinic appointment booking (healthcare): Cut no-shows by 22% with automatic SMS reminders.\n- Realtime support chat (saas): Handled 2,000 concurrent chats on one instance.\n- REST and GraphQL API layer (logistics): Reduced p95 API latency from 900 ms to 180 ms.\n- Content site with headless CMS (media): Organic traffic doubled in 5 months.\n- Course platform (edtech): Sold 1,300 course seats in launch quarter.\n- Delivery tracking PWA (logistics): Drivers updated 98% of drops in real time.\n- Single sign-on integration (enterprise): Replaced 4 separate logins with one.\n- Test automation suite (fintech): Cut regression bugs reaching production by 60%.\n- Web performance overhaul (travel): LCP improved from 4.1 s to 1.6 s.\n- CRM and payment integrations (real estate): Synced 50k contacts nightly without loss.",
+   "skills": [
+    "AWS",
+    "AWS S3",
+    "CDN",
+    "CI/CD",
+    "Celery",
+    "Core Web Vitals",
+    "Django",
+    "Docker",
+    "Express",
+    "Firebase",
+    "GitHub Actions",
+    "GraphQL",
+    "HubSpot API",
+    "Jest",
+    "Keycloak",
+    "Lighthouse",
+    "Mapbox",
+    "Next.js",
+    "Node.js",
+    "OAuth2",
+    "PWA",
+    "Playwright",
+    "Postgres",
+    "Prisma",
+    "Python",
+    "React",
+    "Redis",
+    "SEO",
+    "Sanity",
+    "Socket.IO",
+    "Stripe",
+    "Tailwind",
+    "TypeScript",
+    "Vercel",
+    "WebSockets",
+    "Webpack",
+    "security",
+    "webhooks"
+   ],
+   "date": "2026-09-01",
+   "client_industry": null,
+   "outcome": null,
+   "source": "data/personas/fullstack/cv.pdf"
+  },
+  {
+   "id": "fullstack-case-shop-next",
+   "persona": "fullstack",
+   "type": "case_study",
+   "project": "shop-next",
+   "title": "Headless e-commerce storefront",
+   "text": "# Headless e-commerce storefront\nClient: a ecommerce company.\nProblem: they needed a faster online shop that takes card payments.\nApproach: I designed and delivered the solution with React, Next.js, TypeScript. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Lifted mobile conversion by 14% after the rebuild.",
+   "skills": [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "Stripe",
+    "Tailwind"
+   ],
+   "date": "2023-07-19",
+   "client_industry": "ecommerce",
+   "outcome": "delivered",
+   "source": "data/personas/fullstack/case_studies/shop-next.md"
+  },
+  {
+   "id": "fullstack-readme-shop-next",
+   "persona": "fullstack",
+   "type": "readme",
+   "project": "shop-next",
+   "title": "shop-next README",
+   "text": "# shop-next\nHeadless e-commerce storefront. Stack: React / Next.js / TypeScript / Stripe / Tailwind.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "Stripe",
+    "Tailwind"
+   ],
+   "date": "2023-07-19",
+   "client_industry": "ecommerce",
+   "outcome": null,
+   "source": "github://fullstack/shop-next/README.md"
+  },
+  {
+   "id": "fullstack-code-shop-next",
+   "persona": "fullstack",
+   "type": "code",
+   "project": "shop-next",
+   "title": "shop-next/main",
+   "text": "import stripe\nimport tailwind\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for shop-next.\"\"\"\n    ...",
+   "skills": [
+    "Stripe",
+    "Tailwind"
+   ],
+   "date": "2023-07-19",
+   "client_industry": "ecommerce",
+   "outcome": null,
+   "source": "github://fullstack/shop-next/src/main.py"
+  },
+  {
+   "id": "fullstack-review-shop-next",
+   "persona": "fullstack",
+   "type": "review",
+   "project": "shop-next",
+   "title": "Review: Headless e-commerce storefront",
+   "text": "4.6 stars. \"Delivered a faster online shop that takes card payments on time. Lifted mobile conversion by 14% after the rebuild. Would hire again.\"",
+   "skills": [
+    "React",
+    "Next.js"
+   ],
+   "date": "2023-07-19",
+   "client_industry": "ecommerce",
+   "outcome": "4.6 stars",
+   "source": "data/personas/fullstack/reviews.json"
+  },
+  {
+   "id": "fullstack-case-saas-dash",
+   "persona": "fullstack",
+   "type": "case_study",
+   "project": "saas-dash",
+   "title": "Multi-tenant SaaS dashboard",
+   "text": "# Multi-tenant SaaS dashboard\nClient: a saas company.\nProblem: they needed an admin portal where each company sees only its own data.\nApproach: I designed and delivered the solution with React, TypeScript, Node.js. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Onboarded 35 customer workspaces in 2 months.",
+   "skills": [
+    "React",
+    "TypeScript",
+    "Node.js",
+    "Postgres",
+    "Prisma"
+   ],
+   "date": "2025-12-11",
+   "client_industry": "saas",
+   "outcome": "delivered",
+   "source": "data/personas/fullstack/case_studies/saas-dash.md"
+  },
+  {
+   "id": "fullstack-readme-saas-dash",
+   "persona": "fullstack",
+   "type": "readme",
+   "project": "saas-dash",
+   "title": "saas-dash README",
+   "text": "# saas-dash\nMulti-tenant SaaS dashboard. Stack: React / TypeScript / Node.js / Postgres / Prisma.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "React",
+    "TypeScript",
+    "Node.js",
+    "Postgres",
+    "Prisma"
+   ],
+   "date": "2025-12-11",
+   "client_industry": "saas",
+   "outcome": null,
+   "source": "github://fullstack/saas-dash/README.md"
+  },
+  {
+   "id": "fullstack-code-saas-dash",
+   "persona": "fullstack",
+   "type": "code",
+   "project": "saas-dash",
+   "title": "saas-dash/main",
+   "text": "import postgres\nimport prisma\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for saas-dash.\"\"\"\n    ...",
+   "skills": [
+    "Postgres",
+    "Prisma"
+   ],
+   "date": "2025-12-11",
+   "client_industry": "saas",
+   "outcome": null,
+   "source": "github://fullstack/saas-dash/src/main.py"
+  },
+  {
+   "id": "fullstack-review-saas-dash",
+   "persona": "fullstack",
+   "type": "review",
+   "project": "saas-dash",
+   "title": "Review: Multi-tenant SaaS dashboard",
+   "text": "4.6 stars. \"Delivered an admin portal where each company sees only its own data on time. Onboarded 35 customer workspaces in 2 months. Would hire again.\"",
+   "skills": [
+    "React",
+    "TypeScript"
+   ],
+   "date": "2025-12-11",
+   "client_industry": "saas",
+   "outcome": "4.6 stars",
+   "source": "data/personas/fullstack/reviews.json"
+  },
+  {
+   "id": "fullstack-case-clinic-book",
+   "persona": "fullstack",
+   "type": "case_study",
+   "project": "clinic-book",
+   "title": "Clinic appointment booking",
+   "text": "# Clinic appointment booking\nClient: a healthcare company.\nProblem: they needed online booking with reminders sent in the background.\nApproach: I designed and delivered the solution with Django, Python, Celery. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Cut no-shows by 22% with automatic SMS reminders.",
+   "skills": [
+    "Django",
+    "Python",
+    "Celery",
+    "Redis",
+    "Postgres"
+   ],
+   "date": "2023-02-16",
+   "client_industry": "healthcare",
+   "outcome": "delivered",
+   "source": "data/personas/fullstack/case_studies/clinic-book.md"
+  },
+  {
+   "id": "fullstack-readme-clinic-book",
+   "persona": "fullstack",
+   "type": "readme",
+   "project": "clinic-book",
+   "title": "clinic-book README",
+   "text": "# clinic-book\nClinic appointment booking. Stack: Django / Python / Celery / Redis / Postgres.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Django",
+    "Python",
+    "Celery",
+    "Redis",
+    "Postgres"
+   ],
+   "date": "2023-02-16",
+   "client_industry": "healthcare",
+   "outcome": null,
+   "source": "github://fullstack/clinic-book/README.md"
+  },
+  {
+   "id": "fullstack-code-clinic-book",
+   "persona": "fullstack",
+   "type": "code",
+   "project": "clinic-book",
+   "title": "clinic-book/main",
+   "text": "import redis\nimport postgres\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for clinic-book.\"\"\"\n    ...",
+   "skills": [
+    "Redis",
+    "Postgres"
+   ],
+   "date": "2023-02-16",
+   "client_industry": "healthcare",
+   "outcome": null,
+   "source": "github://fullstack/clinic-book/src/main.py"
+  },
+  {
+   "id": "fullstack-review-clinic-book",
+   "persona": "fullstack",
+   "type": "review",
+   "project": "clinic-book",
+   "title": "Review: Clinic appointment booking",
+   "text": "4.6 stars. \"Delivered online booking with reminders sent in the background on time. Cut no-shows by 22% with automatic SMS reminders. Would hire again.\"",
+   "skills": [
+    "Django",
+    "Python"
+   ],
+   "date": "2023-02-16",
+   "client_industry": "healthcare",
+   "outcome": "4.6 stars",
+   "source": "data/personas/fullstack/reviews.json"
+  },
+  {
+   "id": "fullstack-case-realtime-chat",
+   "persona": "fullstack",
+   "type": "case_study",
+   "project": "realtime-chat",
+   "title": "Realtime support chat",
+   "text": "# Realtime support chat\nClient: a saas company.\nProblem: they needed live chat between customers and agents.\nApproach: I designed and delivered the solution with Node.js, WebSockets, Socket.IO. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Handled 2,000 concurrent chats on one instance.",
+   "skills": [
+    "Node.js",
+    "WebSockets",
+    "Socket.IO",
+    "React",
+    "Redis"
+   ],
+   "date": "2026-09-23",
+   "client_industry": "saas",
+   "outcome": "delivered",
+   "source": "data/personas/fullstack/case_studies/realtime-chat.md"
+  },
+  {
+   "id": "fullstack-readme-realtime-chat",
+   "persona": "fullstack",
+   "type": "readme",
+   "project": "realtime-chat",
+   "title": "realtime-chat README",
+   "text": "# realtime-chat\nRealtime support chat. Stack: Node.js / WebSockets / Socket.IO / React / Redis.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Node.js",
+    "WebSockets",
+    "Socket.IO",
+    "React",
+    "Redis"
+   ],
+   "date": "2026-09-23",
+   "client_industry": "saas",
+   "outcome": null,
+   "source": "github://fullstack/realtime-chat/README.md"
+  },
+  {
+   "id": "fullstack-code-realtime-chat",
+   "persona": "fullstack",
+   "type": "code",
+   "project": "realtime-chat",
+   "title": "realtime-chat/main",
+   "text": "import react\nimport redis\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for realtime-chat.\"\"\"\n    ...",
+   "skills": [
+    "React",
+    "Redis"
+   ],
+   "date": "2026-09-23",
+   "client_industry": "saas",
+   "outcome": null,
+   "source": "github://fullstack/realtime-chat/src/main.py"
+  },
+  {
+   "id": "fullstack-case-api-gateway",
+   "persona": "fullstack",
+   "type": "case_study",
+   "project": "api-gateway",
+   "title": "REST and GraphQL API layer",
+   "text": "# REST and GraphQL API layer\nClient: a logistics company.\nProblem: they needed one API that the mobile app and partners call.\nApproach: I designed and delivered the solution with Node.js, GraphQL, Express. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Reduced p95 API latency from 900 ms to 180 ms.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express",
+    "Docker",
+    "AWS"
+   ],
+   "date": "2024-01-09",
+   "client_industry": "logistics",
+   "outcome": "delivered",
+   "source": "data/personas/fullstack/case_studies/api-gateway.md"
+  },
+  {
+   "id": "fullstack-readme-api-gateway",
+   "persona": "fullstack",
+   "type": "readme",
+   "project": "api-gateway",
+   "title": "api-gateway README",
+   "text": "# api-gateway\nREST and GraphQL API layer. Stack: Node.js / GraphQL / Express / Docker / AWS.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express",
+    "Docker",
+    "AWS"
+   ],
+   "date": "2024-01-09",
+   "client_industry": "logistics",
+   "outcome": null,
+   "source": "github://fullstack/api-gateway/README.md"
+  },
+  {
+   "id": "fullstack-code-api-gateway",
+   "persona": "fullstack",
+   "type": "code",
+   "project": "api-gateway",
+   "title": "api-gateway/main",
+   "text": "import docker\nimport aws\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for api-gateway.\"\"\"\n    ...",
+   "skills": [
+    "Docker",
+    "AWS"
+   ],
+   "date": "2024-01-09",
+   "client_industry": "logistics",
+   "outcome": null,
+   "source": "github://fullstack/api-gateway/src/main.py"
+  },
+  {
+   "id": "fullstack-review-api-gateway",
+   "persona": "fullstack",
+   "type": "review",
+   "project": "api-gateway",
+   "title": "Review: REST and GraphQL API layer",
+   "text": "4.6 stars. \"Delivered one API that the mobile app and partners call on time. Reduced p95 API latency from 900 ms to 180 ms. Would hire again.\"",
+   "skills": [
+    "Node.js",
+    "GraphQL"
+   ],
+   "date": "2024-01-09",
+   "client_industry": "logistics",
+   "outcome": "4.6 stars",
+   "source": "data/personas/fullstack/reviews.json"
+  },
+  {
+   "id": "fullstack-case-cms-blog",
+   "persona": "fullstack",
+   "type": "case_study",
+   "project": "cms-blog",
+   "title": "Content site with headless CMS",
+   "text": "# Content site with headless CMS\nClient: a media company.\nProblem: they needed a fast magazine site editors can update themselves.\nApproach: I designed and delivered the solution with Next.js, Sanity, SEO. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Organic traffic doubled in 5 months.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO",
+    "Vercel",
+    "TypeScript"
+   ],
+   "date": "2023-06-03",
+   "client_industry": "media",
+   "outcome": "delivered",
+   "source": "data/personas/fullstack/case_studies/cms-blog.md"
+  },
+  {
+   "id": "fullstack-readme-cms-blog",
+   "persona": "fullstack",
+   "type": "readme",
+   "project": "cms-blog",
+   "title": "cms-blog README",
+   "text": "# cms-blog\nContent site with headless CMS. Stack: Next.js / Sanity / SEO / Vercel / TypeScript.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO",
+    "Vercel",
+    "TypeScript"
+   ],
+   "date": "2023-06-03",
+   "client_industry": "media",
+   "outcome": null,
+   "source": "github://fullstack/cms-blog/README.md"
+  },
+  {
+   "id": "fullstack-code-cms-blog",
+   "persona": "fullstack",
+   "type": "code",
+   "project": "cms-blog",
+   "title": "cms-blog/main",
+   "text": "import vercel\nimport typescript\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for cms-blog.\"\"\"\n    ...",
+   "skills": [
+    "Vercel",
+    "TypeScript"
+   ],
+   "date": "2023-06-03",
+   "client_industry": "media",
+   "outcome": null,
+   "source": "github://fullstack/cms-blog/src/main.py"
+  },
+  {
+   "id": "fullstack-review-cms-blog",
+   "persona": "fullstack",
+   "type": "review",
+   "project": "cms-blog",
+   "title": "Review: Content site with headless CMS",
+   "text": "5.0 stars. \"Delivered a fast magazine site editors can update themselves on time. Organic traffic doubled in 5 months. Would hire again.\"",
+   "skills": [
+    "Next.js",
+    "Sanity"
+   ],
+   "date": "2023-06-03",
+   "client_industry": "media",
+   "outcome": "5.0 stars",
+   "source": "data/personas/fullstack/reviews.json"
+  },
+  {
+   "id": "fullstack-case-lms-portal",
+   "persona": "fullstack",
+   "type": "case_study",
+   "project": "lms-portal",
+   "title": "Course platform",
+   "text": "# Course platform\nClient: a edtech company.\nProblem: they needed a site where students buy and watch courses.\nApproach: I designed and delivered the solution with Django, React, Postgres. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Sold 1,300 course seats in launch quarter.",
+   "skills": [
+    "Django",
+    "React",
+    "Postgres",
+    "Stripe",
+    "AWS S3"
+   ],
+   "date": "2024-09-18",
+   "client_industry": "edtech",
+   "outcome": "delivered",
+   "source": "data/personas/fullstack/case_studies/lms-portal.md"
+  },
+  {
+   "id": "fullstack-readme-lms-portal",
+   "persona": "fullstack",
+   "type": "readme",
+   "project": "lms-portal",
+   "title": "lms-portal README",
+   "text": "# lms-portal\nCourse platform. Stack: Django / React / Postgres / Stripe / AWS S3.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Django",
+    "React",
+    "Postgres",
+    "Stripe",
+    "AWS S3"
+   ],
+   "date": "2024-09-18",
+   "client_industry": "edtech",
+   "outcome": null,
+   "source": "github://fullstack/lms-portal/README.md"
+  },
+  {
+   "id": "fullstack-code-lms-portal",
+   "persona": "fullstack",
+   "type": "code",
+   "project": "lms-portal",
+   "title": "lms-portal/main",
+   "text": "import stripe\nimport aws_s3\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for lms-portal.\"\"\"\n    ...",
+   "skills": [
+    "Stripe",
+    "AWS S3"
+   ],
+   "date": "2024-09-18",
+   "client_industry": "edtech",
+   "outcome": null,
+   "source": "github://fullstack/lms-portal/src/main.py"
+  },
+  {
+   "id": "fullstack-review-lms-portal",
+   "persona": "fullstack",
+   "type": "review",
+   "project": "lms-portal",
+   "title": "Review: Course platform",
+   "text": "5.0 stars. \"Delivered a site where students buy and watch courses on time. Sold 1,300 course seats in launch quarter. Would hire again.\"",
+   "skills": [
+    "Django",
+    "React"
+   ],
+   "date": "2024-09-18",
+   "client_industry": "edtech",
+   "outcome": "5.0 stars",
+   "source": "data/personas/fullstack/reviews.json"
+  },
+  {
+   "id": "fullstack-case-pwa-delivery",
+   "persona": "fullstack",
+   "type": "case_study",
+   "project": "pwa-delivery",
+   "title": "Delivery tracking PWA",
+   "text": "# Delivery tracking PWA\nClient: a logistics company.\nProblem: they needed an installable app that shows where each parcel is.\nApproach: I designed and delivered the solution with React, PWA, Mapbox. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Drivers updated 98% of drops in real time.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox",
+    "Firebase",
+    "TypeScript"
+   ],
+   "date": "2025-04-20",
+   "client_industry": "logistics",
+   "outcome": "delivered",
+   "source": "data/personas/fullstack/case_studies/pwa-delivery.md"
+  },
+  {
+   "id": "fullstack-readme-pwa-delivery",
+   "persona": "fullstack",
+   "type": "readme",
+   "project": "pwa-delivery",
+   "title": "pwa-delivery README",
+   "text": "# pwa-delivery\nDelivery tracking PWA. Stack: React / PWA / Mapbox / Firebase / TypeScript.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox",
+    "Firebase",
+    "TypeScript"
+   ],
+   "date": "2025-04-20",
+   "client_industry": "logistics",
+   "outcome": null,
+   "source": "github://fullstack/pwa-delivery/README.md"
+  },
+  {
+   "id": "fullstack-code-pwa-delivery",
+   "persona": "fullstack",
+   "type": "code",
+   "project": "pwa-delivery",
+   "title": "pwa-delivery/main",
+   "text": "import firebase\nimport typescript\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for pwa-delivery.\"\"\"\n    ...",
+   "skills": [
+    "Firebase",
+    "TypeScript"
+   ],
+   "date": "2025-04-20",
+   "client_industry": "logistics",
+   "outcome": null,
+   "source": "github://fullstack/pwa-delivery/src/main.py"
+  },
+  {
+   "id": "fullstack-review-pwa-delivery",
+   "persona": "fullstack",
+   "type": "review",
+   "project": "pwa-delivery",
+   "title": "Review: Delivery tracking PWA",
+   "text": "4.6 stars. \"Delivered an installable app that shows where each parcel is on time. Drivers updated 98% of drops in real time. Would hire again.\"",
+   "skills": [
+    "React",
+    "PWA"
+   ],
+   "date": "2025-04-20",
+   "client_industry": "logistics",
+   "outcome": "4.6 stars",
+   "source": "data/personas/fullstack/reviews.json"
+  },
+  {
+   "id": "fullstack-case-auth-sso",
+   "persona": "fullstack",
+   "type": "case_study",
+   "project": "auth-sso",
+   "title": "Single sign-on integration",
+   "text": "# Single sign-on integration\nClient: a enterprise company.\nProblem: they needed one login for all the internal tools.\nApproach: I designed and delivered the solution with OAuth2, Node.js, Keycloak. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Replaced 4 separate logins with one.",
+   "skills": [
+    "OAuth2",
+    "Node.js",
+    "Keycloak",
+    "TypeScript",
+    "security"
+   ],
+   "date": "2025-11-23",
+   "client_industry": "enterprise",
+   "outcome": "delivered",
+   "source": "data/personas/fullstack/case_studies/auth-sso.md"
+  },
+  {
+   "id": "fullstack-readme-auth-sso",
+   "persona": "fullstack",
+   "type": "readme",
+   "project": "auth-sso",
+   "title": "auth-sso README",
+   "text": "# auth-sso\nSingle sign-on integration. Stack: OAuth2 / Node.js / Keycloak / TypeScript / security.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "OAuth2",
+    "Node.js",
+    "Keycloak",
+    "TypeScript",
+    "security"
+   ],
+   "date": "2025-11-23",
+   "client_industry": "enterprise",
+   "outcome": null,
+   "source": "github://fullstack/auth-sso/README.md"
+  },
+  {
+   "id": "fullstack-code-auth-sso",
+   "persona": "fullstack",
+   "type": "code",
+   "project": "auth-sso",
+   "title": "auth-sso/main",
+   "text": "import typescript\nimport security\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for auth-sso.\"\"\"\n    ...",
+   "skills": [
+    "TypeScript",
+    "security"
+   ],
+   "date": "2025-11-23",
+   "client_industry": "enterprise",
+   "outcome": null,
+   "source": "github://fullstack/auth-sso/src/main.py"
+  },
+  {
+   "id": "fullstack-case-e2e-tests",
+   "persona": "fullstack",
+   "type": "case_study",
+   "project": "e2e-tests",
+   "title": "Test automation suite",
+   "text": "# Test automation suite\nClient: a fintech company.\nProblem: they needed automatic browser tests that run before every release.\nApproach: I designed and delivered the solution with Playwright, Jest, CI/CD. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Cut regression bugs reaching production by 60%.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD",
+    "GitHub Actions",
+    "TypeScript"
+   ],
+   "date": "2023-01-23",
+   "client_industry": "fintech",
+   "outcome": "delivered",
+   "source": "data/personas/fullstack/case_studies/e2e-tests.md"
+  },
+  {
+   "id": "fullstack-readme-e2e-tests",
+   "persona": "fullstack",
+   "type": "readme",
+   "project": "e2e-tests",
+   "title": "e2e-tests README",
+   "text": "# e2e-tests\nTest automation suite. Stack: Playwright / Jest / CI/CD / GitHub Actions / TypeScript.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD",
+    "GitHub Actions",
+    "TypeScript"
+   ],
+   "date": "2023-01-23",
+   "client_industry": "fintech",
+   "outcome": null,
+   "source": "github://fullstack/e2e-tests/README.md"
+  },
+  {
+   "id": "fullstack-code-e2e-tests",
+   "persona": "fullstack",
+   "type": "code",
+   "project": "e2e-tests",
+   "title": "e2e-tests/main",
+   "text": "import github_actions\nimport typescript\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for e2e-tests.\"\"\"\n    ...",
+   "skills": [
+    "GitHub Actions",
+    "TypeScript"
+   ],
+   "date": "2023-01-23",
+   "client_industry": "fintech",
+   "outcome": null,
+   "source": "github://fullstack/e2e-tests/src/main.py"
+  },
+  {
+   "id": "fullstack-review-e2e-tests",
+   "persona": "fullstack",
+   "type": "review",
+   "project": "e2e-tests",
+   "title": "Review: Test automation suite",
+   "text": "5.0 stars. \"Delivered automatic browser tests that run before every release on time. Cut regression bugs reaching production by 60%. Would hire again.\"",
+   "skills": [
+    "Playwright",
+    "Jest"
+   ],
+   "date": "2023-01-23",
+   "client_industry": "fintech",
+   "outcome": "5.0 stars",
+   "source": "data/personas/fullstack/reviews.json"
+  },
+  {
+   "id": "fullstack-case-perf-audit",
+   "persona": "fullstack",
+   "type": "case_study",
+   "project": "perf-audit",
+   "title": "Web performance overhaul",
+   "text": "# Web performance overhaul\nClient: a travel company.\nProblem: they needed made a slow booking site load fast on phones.\nApproach: I designed and delivered the solution with Lighthouse, React, Webpack. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: LCP improved from 4.1 s to 1.6 s.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack",
+    "CDN",
+    "Core Web Vitals"
+   ],
+   "date": "2023-12-12",
+   "client_industry": "travel",
+   "outcome": "delivered",
+   "source": "data/personas/fullstack/case_studies/perf-audit.md"
+  },
+  {
+   "id": "fullstack-readme-perf-audit",
+   "persona": "fullstack",
+   "type": "readme",
+   "project": "perf-audit",
+   "title": "perf-audit README",
+   "text": "# perf-audit\nWeb performance overhaul. Stack: Lighthouse / React / Webpack / CDN / Core Web Vitals.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack",
+    "CDN",
+    "Core Web Vitals"
+   ],
+   "date": "2023-12-12",
+   "client_industry": "travel",
+   "outcome": null,
+   "source": "github://fullstack/perf-audit/README.md"
+  },
+  {
+   "id": "fullstack-code-perf-audit",
+   "persona": "fullstack",
+   "type": "code",
+   "project": "perf-audit",
+   "title": "perf-audit/main",
+   "text": "import cdn\nimport core_web_vitals\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for perf-audit.\"\"\"\n    ...",
+   "skills": [
+    "CDN",
+    "Core Web Vitals"
+   ],
+   "date": "2023-12-12",
+   "client_industry": "travel",
+   "outcome": null,
+   "source": "github://fullstack/perf-audit/src/main.py"
+  },
+  {
+   "id": "fullstack-review-perf-audit",
+   "persona": "fullstack",
+   "type": "review",
+   "project": "perf-audit",
+   "title": "Review: Web performance overhaul",
+   "text": "5.0 stars. \"Delivered made a slow booking site load fast on phones on time. LCP improved from 4.1 s to 1.6 s. Would hire again.\"",
+   "skills": [
+    "Lighthouse",
+    "React"
+   ],
+   "date": "2023-12-12",
+   "client_industry": "travel",
+   "outcome": "5.0 stars",
+   "source": "data/personas/fullstack/reviews.json"
+  },
+  {
+   "id": "fullstack-case-crm-integr",
+   "persona": "fullstack",
+   "type": "case_study",
+   "project": "crm-integr",
+   "title": "CRM and payment integrations",
+   "text": "# CRM and payment integrations\nClient: a real estate company.\nProblem: they needed kept the sales system and the website in sync.\nApproach: I designed and delivered the solution with Python, Django, HubSpot API. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Synced 50k contacts nightly without loss.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API",
+    "Stripe",
+    "webhooks"
+   ],
+   "date": "2024-10-09",
+   "client_industry": "real estate",
+   "outcome": "delivered",
+   "source": "data/personas/fullstack/case_studies/crm-integr.md"
+  },
+  {
+   "id": "fullstack-readme-crm-integr",
+   "persona": "fullstack",
+   "type": "readme",
+   "project": "crm-integr",
+   "title": "crm-integr README",
+   "text": "# crm-integr\nCRM and payment integrations. Stack: Python / Django / HubSpot API / Stripe / webhooks.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API",
+    "Stripe",
+    "webhooks"
+   ],
+   "date": "2024-10-09",
+   "client_industry": "real estate",
+   "outcome": null,
+   "source": "github://fullstack/crm-integr/README.md"
+  },
+  {
+   "id": "fullstack-code-crm-integr",
+   "persona": "fullstack",
+   "type": "code",
+   "project": "crm-integr",
+   "title": "crm-integr/main",
+   "text": "import stripe\nimport webhooks\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for crm-integr.\"\"\"\n    ...",
+   "skills": [
+    "Stripe",
+    "webhooks"
+   ],
+   "date": "2024-10-09",
+   "client_industry": "real estate",
+   "outcome": null,
+   "source": "github://fullstack/crm-integr/src/main.py"
+  },
+  {
+   "id": "fullstack-prop-000",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "You need one API that the mobile app and partners call; I built exactly that for a logistics client. Reduced p95 API latency from 900 ms to 180 ms. I used Node.js, GraphQL, Express. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2026-11-05",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-001",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "You need one API that the mobile app and partners call; I built exactly that for a logistics client. Reduced p95 API latency from 900 ms to 180 ms. I used Node.js, GraphQL, Express. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2026-08-26",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-002",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "clinic-book",
+   "title": "Proposal for clinic appointment booking job",
+   "text": "You need online booking with reminders sent in the background; I built exactly that for a healthcare client. Cut no-shows by 22% with automatic SMS reminders. I used Django, Python, Celery. Happy to share details.",
+   "skills": [
+    "Django",
+    "Python",
+    "Celery"
+   ],
+   "date": "2024-08-18",
+   "client_industry": "healthcare",
+   "outcome": "ignored",
+   "category": "Clinic appointment booking",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-003",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know CDN, Lighthouse and many other technologies. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2025-05-12",
+   "client_industry": "travel",
+   "outcome": "replied",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-004",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "lms-portal",
+   "title": "Proposal for course platform job",
+   "text": "You need a site where students buy and watch courses; I built exactly that for a edtech client. Sold 1,300 course seats in launch quarter. I used Django, React, Postgres. Happy to share details.",
+   "skills": [
+    "Django",
+    "React",
+    "Postgres"
+   ],
+   "date": "2025-04-07",
+   "client_industry": "edtech",
+   "outcome": "won",
+   "category": "Course platform",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-005",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "shop-next",
+   "title": "Proposal for headless e-commerce storefront job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Tailwind, Next.js and many other technologies. Happy to share details.",
+   "skills": [
+    "React",
+    "Next.js",
+    "TypeScript"
+   ],
+   "date": "2024-12-10",
+   "client_industry": "ecommerce",
+   "outcome": "won",
+   "category": "Headless e-commerce storefront",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-006",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "lms-portal",
+   "title": "Proposal for course platform job",
+   "text": "You need a site where students buy and watch courses; I built exactly that for a edtech client. Sold 1,300 course seats in launch quarter. I used Django, React, Postgres. Happy to share details.",
+   "skills": [
+    "Django",
+    "React",
+    "Postgres"
+   ],
+   "date": "2025-06-01",
+   "client_industry": "edtech",
+   "outcome": "won",
+   "category": "Course platform",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-007",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "auth-sso",
+   "title": "Proposal for single sign-on integration job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Node.js, TypeScript and many other technologies. Happy to share details.",
+   "skills": [
+    "OAuth2",
+    "Node.js",
+    "Keycloak"
+   ],
+   "date": "2026-09-23",
+   "client_industry": "enterprise",
+   "outcome": "replied",
+   "category": "Single sign-on integration",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-008",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Express, GraphQL and many other technologies. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2025-03-16",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-009",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "clinic-book",
+   "title": "Proposal for clinic appointment booking job",
+   "text": "You need online booking with reminders sent in the background; I built exactly that for a healthcare client. Cut no-shows by 22% with automatic SMS reminders. I used Django, Python, Celery. Happy to share details.",
+   "skills": [
+    "Django",
+    "Python",
+    "Celery"
+   ],
+   "date": "2026-09-18",
+   "client_industry": "healthcare",
+   "outcome": "won",
+   "category": "Clinic appointment booking",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-010",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Node.js, Docker and many other technologies. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2026-03-27",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-011",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "You need an installable app that shows where each parcel is; I built exactly that for a logistics client. Drivers updated 98% of drops in real time. I used React, PWA, Mapbox. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2026-09-03",
+   "client_industry": "logistics",
+   "outcome": "won",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-012",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "You need a fast magazine site editors can update themselves; I built exactly that for a media client. Organic traffic doubled in 5 months. I used Next.js, Sanity, SEO. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2025-03-14",
+   "client_industry": "media",
+   "outcome": "replied",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-013",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know SEO, Next.js and many other technologies. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2025-07-19",
+   "client_industry": "media",
+   "outcome": "ignored",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-014",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know HubSpot API, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2026-04-07",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-015",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "lms-portal",
+   "title": "Proposal for course platform job",
+   "text": "You need a site where students buy and watch courses; I built exactly that for a edtech client. Sold 1,300 course seats in launch quarter. I used Django, React, Postgres. Happy to share details.",
+   "skills": [
+    "Django",
+    "React",
+    "Postgres"
+   ],
+   "date": "2026-12-01",
+   "client_industry": "edtech",
+   "outcome": "ignored",
+   "category": "Course platform",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-016",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know SEO, Next.js and many other technologies. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2026-04-01",
+   "client_industry": "media",
+   "outcome": "ignored",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-017",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "saas-dash",
+   "title": "Proposal for multi-tenant saas dashboard job",
+   "text": "You need an admin portal where each company sees only its own data; I built exactly that for a saas client. Onboarded 35 customer workspaces in 2 months. I used React, TypeScript, Node.js. Happy to share details.",
+   "skills": [
+    "React",
+    "TypeScript",
+    "Node.js"
+   ],
+   "date": "2025-11-09",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Multi-tenant SaaS dashboard",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-018",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know HubSpot API, Stripe and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2025-02-22",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-019",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Lighthouse, Core Web Vitals and many other technologies. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2026-11-28",
+   "client_industry": "travel",
+   "outcome": "replied",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-020",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Mapbox, Firebase and many other technologies. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2025-12-08",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-021",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "You need kept the sales system and the website in sync; I built exactly that for a real estate client. Synced 50k contacts nightly without loss. I used Python, Django, HubSpot API. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2025-07-07",
+   "client_industry": "real estate",
+   "outcome": "replied",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-022",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "lms-portal",
+   "title": "Proposal for course platform job",
+   "text": "You need a site where students buy and watch courses; I built exactly that for a edtech client. Sold 1,300 course seats in launch quarter. I used Django, React, Postgres. Happy to share details.",
+   "skills": [
+    "Django",
+    "React",
+    "Postgres"
+   ],
+   "date": "2025-04-02",
+   "client_industry": "edtech",
+   "outcome": "won",
+   "category": "Course platform",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-023",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "You need kept the sales system and the website in sync; I built exactly that for a real estate client. Synced 50k contacts nightly without loss. I used Python, Django, HubSpot API. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2024-12-28",
+   "client_industry": "real estate",
+   "outcome": "won",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-024",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "saas-dash",
+   "title": "Proposal for multi-tenant saas dashboard job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Prisma, TypeScript and many other technologies. Happy to share details.",
+   "skills": [
+    "React",
+    "TypeScript",
+    "Node.js"
+   ],
+   "date": "2024-12-05",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Multi-tenant SaaS dashboard",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-025",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "realtime-chat",
+   "title": "Proposal for realtime support chat job",
+   "text": "You need live chat between customers and agents; I built exactly that for a saas client. Handled 2,000 concurrent chats on one instance. I used Node.js, WebSockets, Socket.IO. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "WebSockets",
+    "Socket.IO"
+   ],
+   "date": "2026-10-16",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Realtime support chat",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-026",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "realtime-chat",
+   "title": "Proposal for realtime support chat job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Socket.IO, React and many other technologies. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "WebSockets",
+    "Socket.IO"
+   ],
+   "date": "2024-09-10",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Realtime support chat",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-027",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "You need a fast magazine site editors can update themselves; I built exactly that for a media client. Organic traffic doubled in 5 months. I used Next.js, Sanity, SEO. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2025-02-09",
+   "client_industry": "media",
+   "outcome": "ignored",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-028",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Core Web Vitals, Lighthouse and many other technologies. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2024-09-19",
+   "client_industry": "travel",
+   "outcome": "replied",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-029",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "e2e-tests",
+   "title": "Proposal for test automation suite job",
+   "text": "You need automatic browser tests that run before every release; I built exactly that for a fintech client. Cut regression bugs reaching production by 60%. I used Playwright, Jest, CI/CD. Happy to share details.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD"
+   ],
+   "date": "2024-05-25",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Test automation suite",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-030",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "saas-dash",
+   "title": "Proposal for multi-tenant saas dashboard job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Postgres, Node.js and many other technologies. Happy to share details.",
+   "skills": [
+    "React",
+    "TypeScript",
+    "Node.js"
+   ],
+   "date": "2025-10-26",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Multi-tenant SaaS dashboard",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-031",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "You need a fast magazine site editors can update themselves; I built exactly that for a media client. Organic traffic doubled in 5 months. I used Next.js, Sanity, SEO. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2024-12-27",
+   "client_industry": "media",
+   "outcome": "replied",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-032",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "You need one API that the mobile app and partners call; I built exactly that for a logistics client. Reduced p95 API latency from 900 ms to 180 ms. I used Node.js, GraphQL, Express. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2025-09-18",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-033",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "You need one API that the mobile app and partners call; I built exactly that for a logistics client. Reduced p95 API latency from 900 ms to 180 ms. I used Node.js, GraphQL, Express. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2025-10-16",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-034",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "You need an installable app that shows where each parcel is; I built exactly that for a logistics client. Drivers updated 98% of drops in real time. I used React, PWA, Mapbox. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2026-07-08",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-035",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "You need made a slow booking site load fast on phones; I built exactly that for a travel client. LCP improved from 4.1 s to 1.6 s. I used Lighthouse, React, Webpack. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2024-02-12",
+   "client_industry": "travel",
+   "outcome": "ignored",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-036",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Next.js, TypeScript and many other technologies. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2025-01-23",
+   "client_industry": "media",
+   "outcome": "replied",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-037",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Express, AWS and many other technologies. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2026-06-07",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-038",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Lighthouse, Webpack and many other technologies. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2026-11-01",
+   "client_industry": "travel",
+   "outcome": "ignored",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-039",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "lms-portal",
+   "title": "Proposal for course platform job",
+   "text": "You need a site where students buy and watch courses; I built exactly that for a edtech client. Sold 1,300 course seats in launch quarter. I used Django, React, Postgres. Happy to share details.",
+   "skills": [
+    "Django",
+    "React",
+    "Postgres"
+   ],
+   "date": "2024-03-21",
+   "client_industry": "edtech",
+   "outcome": "won",
+   "category": "Course platform",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-040",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "You need kept the sales system and the website in sync; I built exactly that for a real estate client. Synced 50k contacts nightly without loss. I used Python, Django, HubSpot API. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2025-11-10",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-041",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "e2e-tests",
+   "title": "Proposal for test automation suite job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know TypeScript, GitHub Actions and many other technologies. Happy to share details.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD"
+   ],
+   "date": "2026-08-15",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Test automation suite",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-042",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "clinic-book",
+   "title": "Proposal for clinic appointment booking job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Postgres, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Django",
+    "Python",
+    "Celery"
+   ],
+   "date": "2026-11-11",
+   "client_industry": "healthcare",
+   "outcome": "ignored",
+   "category": "Clinic appointment booking",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-043",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "clinic-book",
+   "title": "Proposal for clinic appointment booking job",
+   "text": "You need online booking with reminders sent in the background; I built exactly that for a healthcare client. Cut no-shows by 22% with automatic SMS reminders. I used Django, Python, Celery. Happy to share details.",
+   "skills": [
+    "Django",
+    "Python",
+    "Celery"
+   ],
+   "date": "2025-04-12",
+   "client_industry": "healthcare",
+   "outcome": "won",
+   "category": "Clinic appointment booking",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-044",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "e2e-tests",
+   "title": "Proposal for test automation suite job",
+   "text": "You need automatic browser tests that run before every release; I built exactly that for a fintech client. Cut regression bugs reaching production by 60%. I used Playwright, Jest, CI/CD. Happy to share details.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD"
+   ],
+   "date": "2026-12-26",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Test automation suite",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-045",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "saas-dash",
+   "title": "Proposal for multi-tenant saas dashboard job",
+   "text": "You need an admin portal where each company sees only its own data; I built exactly that for a saas client. Onboarded 35 customer workspaces in 2 months. I used React, TypeScript, Node.js. Happy to share details.",
+   "skills": [
+    "React",
+    "TypeScript",
+    "Node.js"
+   ],
+   "date": "2025-01-10",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Multi-tenant SaaS dashboard",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-046",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "e2e-tests",
+   "title": "Proposal for test automation suite job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Playwright, CI/CD and many other technologies. Happy to share details.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD"
+   ],
+   "date": "2026-07-20",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Test automation suite",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-047",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know TypeScript, Vercel and many other technologies. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2024-03-17",
+   "client_industry": "media",
+   "outcome": "ignored",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-048",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know HubSpot API, Django and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2024-11-28",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-049",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "realtime-chat",
+   "title": "Proposal for realtime support chat job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know WebSockets, Socket.IO and many other technologies. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "WebSockets",
+    "Socket.IO"
+   ],
+   "date": "2025-04-13",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Realtime support chat",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-050",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Django, HubSpot API and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2026-05-23",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-051",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "You need an installable app that shows where each parcel is; I built exactly that for a logistics client. Drivers updated 98% of drops in real time. I used React, PWA, Mapbox. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2024-12-04",
+   "client_industry": "logistics",
+   "outcome": "won",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-052",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "clinic-book",
+   "title": "Proposal for clinic appointment booking job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Django, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "Django",
+    "Python",
+    "Celery"
+   ],
+   "date": "2026-02-14",
+   "client_industry": "healthcare",
+   "outcome": "ignored",
+   "category": "Clinic appointment booking",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-053",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "clinic-book",
+   "title": "Proposal for clinic appointment booking job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Python, Celery and many other technologies. Happy to share details.",
+   "skills": [
+    "Django",
+    "Python",
+    "Celery"
+   ],
+   "date": "2025-01-19",
+   "client_industry": "healthcare",
+   "outcome": "ignored",
+   "category": "Clinic appointment booking",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-054",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "You need a fast magazine site editors can update themselves; I built exactly that for a media client. Organic traffic doubled in 5 months. I used Next.js, Sanity, SEO. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2026-11-25",
+   "client_industry": "media",
+   "outcome": "won",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-055",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "You need kept the sales system and the website in sync; I built exactly that for a real estate client. Synced 50k contacts nightly without loss. I used Python, Django, HubSpot API. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2024-01-24",
+   "client_industry": "real estate",
+   "outcome": "replied",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-056",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "e2e-tests",
+   "title": "Proposal for test automation suite job",
+   "text": "You need automatic browser tests that run before every release; I built exactly that for a fintech client. Cut regression bugs reaching production by 60%. I used Playwright, Jest, CI/CD. Happy to share details.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD"
+   ],
+   "date": "2026-07-20",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Test automation suite",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-057",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "You need an installable app that shows where each parcel is; I built exactly that for a logistics client. Drivers updated 98% of drops in real time. I used React, PWA, Mapbox. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2025-10-01",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-058",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "You need a fast magazine site editors can update themselves; I built exactly that for a media client. Organic traffic doubled in 5 months. I used Next.js, Sanity, SEO. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2024-11-22",
+   "client_industry": "media",
+   "outcome": "won",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-059",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Node.js, GraphQL and many other technologies. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2024-07-28",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-060",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "auth-sso",
+   "title": "Proposal for single sign-on integration job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Node.js, Keycloak and many other technologies. Happy to share details.",
+   "skills": [
+    "OAuth2",
+    "Node.js",
+    "Keycloak"
+   ],
+   "date": "2025-01-28",
+   "client_industry": "enterprise",
+   "outcome": "replied",
+   "category": "Single sign-on integration",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-061",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "You need made a slow booking site load fast on phones; I built exactly that for a travel client. LCP improved from 4.1 s to 1.6 s. I used Lighthouse, React, Webpack. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2024-06-24",
+   "client_industry": "travel",
+   "outcome": "replied",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-062",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "clinic-book",
+   "title": "Proposal for clinic appointment booking job",
+   "text": "You need online booking with reminders sent in the background; I built exactly that for a healthcare client. Cut no-shows by 22% with automatic SMS reminders. I used Django, Python, Celery. Happy to share details.",
+   "skills": [
+    "Django",
+    "Python",
+    "Celery"
+   ],
+   "date": "2026-01-11",
+   "client_industry": "healthcare",
+   "outcome": "won",
+   "category": "Clinic appointment booking",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-063",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "shop-next",
+   "title": "Proposal for headless e-commerce storefront job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Tailwind, Next.js and many other technologies. Happy to share details.",
+   "skills": [
+    "React",
+    "Next.js",
+    "TypeScript"
+   ],
+   "date": "2026-02-14",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "Headless e-commerce storefront",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-064",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "You need a fast magazine site editors can update themselves; I built exactly that for a media client. Organic traffic doubled in 5 months. I used Next.js, Sanity, SEO. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2024-09-18",
+   "client_industry": "media",
+   "outcome": "replied",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-065",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Sanity, Next.js and many other technologies. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2025-03-06",
+   "client_industry": "media",
+   "outcome": "ignored",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-066",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Mapbox, Firebase and many other technologies. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2024-06-16",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-067",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "e2e-tests",
+   "title": "Proposal for test automation suite job",
+   "text": "You need automatic browser tests that run before every release; I built exactly that for a fintech client. Cut regression bugs reaching production by 60%. I used Playwright, Jest, CI/CD. Happy to share details.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD"
+   ],
+   "date": "2026-06-09",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Test automation suite",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-068",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "You need made a slow booking site load fast on phones; I built exactly that for a travel client. LCP improved from 4.1 s to 1.6 s. I used Lighthouse, React, Webpack. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2025-12-28",
+   "client_industry": "travel",
+   "outcome": "replied",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-069",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Stripe, webhooks and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2026-04-28",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-070",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "You need an installable app that shows where each parcel is; I built exactly that for a logistics client. Drivers updated 98% of drops in real time. I used React, PWA, Mapbox. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2025-04-14",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-071",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "You need a fast magazine site editors can update themselves; I built exactly that for a media client. Organic traffic doubled in 5 months. I used Next.js, Sanity, SEO. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2026-06-06",
+   "client_industry": "media",
+   "outcome": "replied",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-072",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Vercel, SEO and many other technologies. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2025-05-16",
+   "client_industry": "media",
+   "outcome": "ignored",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-073",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "You need an installable app that shows where each parcel is; I built exactly that for a logistics client. Drivers updated 98% of drops in real time. I used React, PWA, Mapbox. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2025-12-17",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-074",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "You need kept the sales system and the website in sync; I built exactly that for a real estate client. Synced 50k contacts nightly without loss. I used Python, Django, HubSpot API. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2024-12-03",
+   "client_industry": "real estate",
+   "outcome": "replied",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-075",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "e2e-tests",
+   "title": "Proposal for test automation suite job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know CI/CD, GitHub Actions and many other technologies. Happy to share details.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD"
+   ],
+   "date": "2026-04-20",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Test automation suite",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-076",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "auth-sso",
+   "title": "Proposal for single sign-on integration job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know OAuth2, Node.js and many other technologies. Happy to share details.",
+   "skills": [
+    "OAuth2",
+    "Node.js",
+    "Keycloak"
+   ],
+   "date": "2025-12-03",
+   "client_industry": "enterprise",
+   "outcome": "ignored",
+   "category": "Single sign-on integration",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-077",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Stripe, Django and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2025-08-06",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-078",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "realtime-chat",
+   "title": "Proposal for realtime support chat job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Node.js, React and many other technologies. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "WebSockets",
+    "Socket.IO"
+   ],
+   "date": "2024-03-19",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Realtime support chat",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-079",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "shop-next",
+   "title": "Proposal for headless e-commerce storefront job",
+   "text": "You need a faster online shop that takes card payments; I built exactly that for a ecommerce client. Lifted mobile conversion by 14% after the rebuild. I used React, Next.js, TypeScript. Happy to share details.",
+   "skills": [
+    "React",
+    "Next.js",
+    "TypeScript"
+   ],
+   "date": "2024-01-03",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "Headless e-commerce storefront",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-080",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Webpack, CDN and many other technologies. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2024-05-13",
+   "client_industry": "travel",
+   "outcome": "won",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-081",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know PWA, Mapbox and many other technologies. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2024-10-22",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-082",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "shop-next",
+   "title": "Proposal for headless e-commerce storefront job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know React, Next.js and many other technologies. Happy to share details.",
+   "skills": [
+    "React",
+    "Next.js",
+    "TypeScript"
+   ],
+   "date": "2026-09-12",
+   "client_industry": "ecommerce",
+   "outcome": "replied",
+   "category": "Headless e-commerce storefront",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-083",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "saas-dash",
+   "title": "Proposal for multi-tenant saas dashboard job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Node.js, Prisma and many other technologies. Happy to share details.",
+   "skills": [
+    "React",
+    "TypeScript",
+    "Node.js"
+   ],
+   "date": "2024-01-06",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Multi-tenant SaaS dashboard",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-084",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "auth-sso",
+   "title": "Proposal for single sign-on integration job",
+   "text": "You need one login for all the internal tools; I built exactly that for a enterprise client. Replaced 4 separate logins with one. I used OAuth2, Node.js, Keycloak. Happy to share details.",
+   "skills": [
+    "OAuth2",
+    "Node.js",
+    "Keycloak"
+   ],
+   "date": "2026-04-23",
+   "client_industry": "enterprise",
+   "outcome": "replied",
+   "category": "Single sign-on integration",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-085",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "e2e-tests",
+   "title": "Proposal for test automation suite job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know GitHub Actions, Jest and many other technologies. Happy to share details.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD"
+   ],
+   "date": "2024-04-07",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Test automation suite",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-086",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "You need kept the sales system and the website in sync; I built exactly that for a real estate client. Synced 50k contacts nightly without loss. I used Python, Django, HubSpot API. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2024-07-13",
+   "client_industry": "real estate",
+   "outcome": "replied",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-087",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "lms-portal",
+   "title": "Proposal for course platform job",
+   "text": "You need a site where students buy and watch courses; I built exactly that for a edtech client. Sold 1,300 course seats in launch quarter. I used Django, React, Postgres. Happy to share details.",
+   "skills": [
+    "Django",
+    "React",
+    "Postgres"
+   ],
+   "date": "2026-04-02",
+   "client_industry": "edtech",
+   "outcome": "ignored",
+   "category": "Course platform",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-088",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "You need one API that the mobile app and partners call; I built exactly that for a logistics client. Reduced p95 API latency from 900 ms to 180 ms. I used Node.js, GraphQL, Express. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2024-06-08",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-089",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Webpack, Lighthouse and many other technologies. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2026-01-23",
+   "client_industry": "travel",
+   "outcome": "replied",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-090",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Lighthouse, Core Web Vitals and many other technologies. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2024-06-05",
+   "client_industry": "travel",
+   "outcome": "ignored",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-091",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know PWA, TypeScript and many other technologies. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2026-09-13",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-092",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "You need one API that the mobile app and partners call; I built exactly that for a logistics client. Reduced p95 API latency from 900 ms to 180 ms. I used Node.js, GraphQL, Express. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2025-03-10",
+   "client_industry": "logistics",
+   "outcome": "won",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-093",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "lms-portal",
+   "title": "Proposal for course platform job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Django, React and many other technologies. Happy to share details.",
+   "skills": [
+    "Django",
+    "React",
+    "Postgres"
+   ],
+   "date": "2026-08-11",
+   "client_industry": "edtech",
+   "outcome": "replied",
+   "category": "Course platform",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-094",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "e2e-tests",
+   "title": "Proposal for test automation suite job",
+   "text": "You need automatic browser tests that run before every release; I built exactly that for a fintech client. Cut regression bugs reaching production by 60%. I used Playwright, Jest, CI/CD. Happy to share details.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD"
+   ],
+   "date": "2025-08-22",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Test automation suite",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-095",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "You need made a slow booking site load fast on phones; I built exactly that for a travel client. LCP improved from 4.1 s to 1.6 s. I used Lighthouse, React, Webpack. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2024-10-14",
+   "client_industry": "travel",
+   "outcome": "replied",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-096",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Next.js, SEO and many other technologies. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2025-07-06",
+   "client_industry": "media",
+   "outcome": "ignored",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-097",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "shop-next",
+   "title": "Proposal for headless e-commerce storefront job",
+   "text": "You need a faster online shop that takes card payments; I built exactly that for a ecommerce client. Lifted mobile conversion by 14% after the rebuild. I used React, Next.js, TypeScript. Happy to share details.",
+   "skills": [
+    "React",
+    "Next.js",
+    "TypeScript"
+   ],
+   "date": "2024-03-04",
+   "client_industry": "ecommerce",
+   "outcome": "replied",
+   "category": "Headless e-commerce storefront",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-098",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "auth-sso",
+   "title": "Proposal for single sign-on integration job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Keycloak, OAuth2 and many other technologies. Happy to share details.",
+   "skills": [
+    "OAuth2",
+    "Node.js",
+    "Keycloak"
+   ],
+   "date": "2026-04-10",
+   "client_industry": "enterprise",
+   "outcome": "won",
+   "category": "Single sign-on integration",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-099",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "lms-portal",
+   "title": "Proposal for course platform job",
+   "text": "You need a site where students buy and watch courses; I built exactly that for a edtech client. Sold 1,300 course seats in launch quarter. I used Django, React, Postgres. Happy to share details.",
+   "skills": [
+    "Django",
+    "React",
+    "Postgres"
+   ],
+   "date": "2024-12-21",
+   "client_industry": "edtech",
+   "outcome": "won",
+   "category": "Course platform",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-100",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "You need made a slow booking site load fast on phones; I built exactly that for a travel client. LCP improved from 4.1 s to 1.6 s. I used Lighthouse, React, Webpack. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2025-08-07",
+   "client_industry": "travel",
+   "outcome": "won",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-101",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "You need an installable app that shows where each parcel is; I built exactly that for a logistics client. Drivers updated 98% of drops in real time. I used React, PWA, Mapbox. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2025-01-22",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-102",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "clinic-book",
+   "title": "Proposal for clinic appointment booking job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Python, Celery and many other technologies. Happy to share details.",
+   "skills": [
+    "Django",
+    "Python",
+    "Celery"
+   ],
+   "date": "2024-11-17",
+   "client_industry": "healthcare",
+   "outcome": "ignored",
+   "category": "Clinic appointment booking",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-103",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "auth-sso",
+   "title": "Proposal for single sign-on integration job",
+   "text": "You need one login for all the internal tools; I built exactly that for a enterprise client. Replaced 4 separate logins with one. I used OAuth2, Node.js, Keycloak. Happy to share details.",
+   "skills": [
+    "OAuth2",
+    "Node.js",
+    "Keycloak"
+   ],
+   "date": "2026-08-12",
+   "client_industry": "enterprise",
+   "outcome": "won",
+   "category": "Single sign-on integration",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-104",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "You need kept the sales system and the website in sync; I built exactly that for a real estate client. Synced 50k contacts nightly without loss. I used Python, Django, HubSpot API. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2024-10-22",
+   "client_industry": "real estate",
+   "outcome": "replied",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-105",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "You need kept the sales system and the website in sync; I built exactly that for a real estate client. Synced 50k contacts nightly without loss. I used Python, Django, HubSpot API. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2025-09-11",
+   "client_industry": "real estate",
+   "outcome": "won",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-106",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "You need kept the sales system and the website in sync; I built exactly that for a real estate client. Synced 50k contacts nightly without loss. I used Python, Django, HubSpot API. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2024-09-12",
+   "client_industry": "real estate",
+   "outcome": "won",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-107",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know AWS, Express and many other technologies. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2024-06-17",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-108",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "auth-sso",
+   "title": "Proposal for single sign-on integration job",
+   "text": "You need one login for all the internal tools; I built exactly that for a enterprise client. Replaced 4 separate logins with one. I used OAuth2, Node.js, Keycloak. Happy to share details.",
+   "skills": [
+    "OAuth2",
+    "Node.js",
+    "Keycloak"
+   ],
+   "date": "2026-03-03",
+   "client_industry": "enterprise",
+   "outcome": "won",
+   "category": "Single sign-on integration",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-109",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "saas-dash",
+   "title": "Proposal for multi-tenant saas dashboard job",
+   "text": "You need an admin portal where each company sees only its own data; I built exactly that for a saas client. Onboarded 35 customer workspaces in 2 months. I used React, TypeScript, Node.js. Happy to share details.",
+   "skills": [
+    "React",
+    "TypeScript",
+    "Node.js"
+   ],
+   "date": "2026-10-19",
+   "client_industry": "saas",
+   "outcome": "won",
+   "category": "Multi-tenant SaaS dashboard",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-110",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "e2e-tests",
+   "title": "Proposal for test automation suite job",
+   "text": "You need automatic browser tests that run before every release; I built exactly that for a fintech client. Cut regression bugs reaching production by 60%. I used Playwright, Jest, CI/CD. Happy to share details.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD"
+   ],
+   "date": "2024-04-14",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Test automation suite",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-111",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "realtime-chat",
+   "title": "Proposal for realtime support chat job",
+   "text": "You need live chat between customers and agents; I built exactly that for a saas client. Handled 2,000 concurrent chats on one instance. I used Node.js, WebSockets, Socket.IO. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "WebSockets",
+    "Socket.IO"
+   ],
+   "date": "2025-03-12",
+   "client_industry": "saas",
+   "outcome": "won",
+   "category": "Realtime support chat",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-112",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "lms-portal",
+   "title": "Proposal for course platform job",
+   "text": "You need a site where students buy and watch courses; I built exactly that for a edtech client. Sold 1,300 course seats in launch quarter. I used Django, React, Postgres. Happy to share details.",
+   "skills": [
+    "Django",
+    "React",
+    "Postgres"
+   ],
+   "date": "2025-06-16",
+   "client_industry": "edtech",
+   "outcome": "won",
+   "category": "Course platform",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-113",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "You need kept the sales system and the website in sync; I built exactly that for a real estate client. Synced 50k contacts nightly without loss. I used Python, Django, HubSpot API. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2024-12-17",
+   "client_industry": "real estate",
+   "outcome": "replied",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-114",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Node.js, Express and many other technologies. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2025-10-26",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-115",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Stripe, HubSpot API and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2025-10-03",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-116",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know React, Mapbox and many other technologies. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2024-11-19",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-117",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know HubSpot API, Stripe and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2024-09-12",
+   "client_industry": "real estate",
+   "outcome": "replied",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-118",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "You need made a slow booking site load fast on phones; I built exactly that for a travel client. LCP improved from 4.1 s to 1.6 s. I used Lighthouse, React, Webpack. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2025-10-03",
+   "client_industry": "travel",
+   "outcome": "replied",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-119",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "saas-dash",
+   "title": "Proposal for multi-tenant saas dashboard job",
+   "text": "You need an admin portal where each company sees only its own data; I built exactly that for a saas client. Onboarded 35 customer workspaces in 2 months. I used React, TypeScript, Node.js. Happy to share details.",
+   "skills": [
+    "React",
+    "TypeScript",
+    "Node.js"
+   ],
+   "date": "2025-09-02",
+   "client_industry": "saas",
+   "outcome": "won",
+   "category": "Multi-tenant SaaS dashboard",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-120",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "You need kept the sales system and the website in sync; I built exactly that for a real estate client. Synced 50k contacts nightly without loss. I used Python, Django, HubSpot API. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2024-03-08",
+   "client_industry": "real estate",
+   "outcome": "won",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-121",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "You need made a slow booking site load fast on phones; I built exactly that for a travel client. LCP improved from 4.1 s to 1.6 s. I used Lighthouse, React, Webpack. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2024-12-03",
+   "client_industry": "travel",
+   "outcome": "ignored",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-122",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "shop-next",
+   "title": "Proposal for headless e-commerce storefront job",
+   "text": "You need a faster online shop that takes card payments; I built exactly that for a ecommerce client. Lifted mobile conversion by 14% after the rebuild. I used React, Next.js, TypeScript. Happy to share details.",
+   "skills": [
+    "React",
+    "Next.js",
+    "TypeScript"
+   ],
+   "date": "2024-08-01",
+   "client_industry": "ecommerce",
+   "outcome": "won",
+   "category": "Headless e-commerce storefront",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-123",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know PWA, React and many other technologies. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2026-05-14",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-124",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "realtime-chat",
+   "title": "Proposal for realtime support chat job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know WebSockets, Redis and many other technologies. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "WebSockets",
+    "Socket.IO"
+   ],
+   "date": "2024-03-21",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Realtime support chat",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-125",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "saas-dash",
+   "title": "Proposal for multi-tenant saas dashboard job",
+   "text": "You need an admin portal where each company sees only its own data; I built exactly that for a saas client. Onboarded 35 customer workspaces in 2 months. I used React, TypeScript, Node.js. Happy to share details.",
+   "skills": [
+    "React",
+    "TypeScript",
+    "Node.js"
+   ],
+   "date": "2025-05-07",
+   "client_industry": "saas",
+   "outcome": "won",
+   "category": "Multi-tenant SaaS dashboard",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-126",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "You need a fast magazine site editors can update themselves; I built exactly that for a media client. Organic traffic doubled in 5 months. I used Next.js, Sanity, SEO. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2026-08-28",
+   "client_industry": "media",
+   "outcome": "replied",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-127",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Express, AWS and many other technologies. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2026-10-25",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-128",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "cms-blog",
+   "title": "Proposal for content site with headless cms job",
+   "text": "You need a fast magazine site editors can update themselves; I built exactly that for a media client. Organic traffic doubled in 5 months. I used Next.js, Sanity, SEO. Happy to share details.",
+   "skills": [
+    "Next.js",
+    "Sanity",
+    "SEO"
+   ],
+   "date": "2024-06-23",
+   "client_industry": "media",
+   "outcome": "replied",
+   "category": "Content site with headless CMS",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-129",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "You need an installable app that shows where each parcel is; I built exactly that for a logistics client. Drivers updated 98% of drops in real time. I used React, PWA, Mapbox. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2025-01-16",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-130",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "realtime-chat",
+   "title": "Proposal for realtime support chat job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Node.js, Socket.IO and many other technologies. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "WebSockets",
+    "Socket.IO"
+   ],
+   "date": "2024-03-05",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Realtime support chat",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-131",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "lms-portal",
+   "title": "Proposal for course platform job",
+   "text": "You need a site where students buy and watch courses; I built exactly that for a edtech client. Sold 1,300 course seats in launch quarter. I used Django, React, Postgres. Happy to share details.",
+   "skills": [
+    "Django",
+    "React",
+    "Postgres"
+   ],
+   "date": "2024-02-09",
+   "client_industry": "edtech",
+   "outcome": "won",
+   "category": "Course platform",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-132",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "clinic-book",
+   "title": "Proposal for clinic appointment booking job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Postgres, Redis and many other technologies. Happy to share details.",
+   "skills": [
+    "Django",
+    "Python",
+    "Celery"
+   ],
+   "date": "2026-01-16",
+   "client_industry": "healthcare",
+   "outcome": "ignored",
+   "category": "Clinic appointment booking",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-133",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "You need one API that the mobile app and partners call; I built exactly that for a logistics client. Reduced p95 API latency from 900 ms to 180 ms. I used Node.js, GraphQL, Express. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2026-02-16",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-134",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "perf-audit",
+   "title": "Proposal for web performance overhaul job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Lighthouse, CDN and many other technologies. Happy to share details.",
+   "skills": [
+    "Lighthouse",
+    "React",
+    "Webpack"
+   ],
+   "date": "2026-06-20",
+   "client_industry": "travel",
+   "outcome": "replied",
+   "category": "Web performance overhaul",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-135",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "You need an installable app that shows where each parcel is; I built exactly that for a logistics client. Drivers updated 98% of drops in real time. I used React, PWA, Mapbox. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2025-03-28",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-136",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "shop-next",
+   "title": "Proposal for headless e-commerce storefront job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know React, Next.js and many other technologies. Happy to share details.",
+   "skills": [
+    "React",
+    "Next.js",
+    "TypeScript"
+   ],
+   "date": "2025-08-24",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "Headless e-commerce storefront",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-137",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "shop-next",
+   "title": "Proposal for headless e-commerce storefront job",
+   "text": "You need a faster online shop that takes card payments; I built exactly that for a ecommerce client. Lifted mobile conversion by 14% after the rebuild. I used React, Next.js, TypeScript. Happy to share details.",
+   "skills": [
+    "React",
+    "Next.js",
+    "TypeScript"
+   ],
+   "date": "2026-11-15",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "Headless e-commerce storefront",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-138",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Express, Node.js and many other technologies. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2026-02-20",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-139",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "You need kept the sales system and the website in sync; I built exactly that for a real estate client. Synced 50k contacts nightly without loss. I used Python, Django, HubSpot API. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2024-01-21",
+   "client_industry": "real estate",
+   "outcome": "won",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-140",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "crm-integr",
+   "title": "Proposal for crm and payment integrations job",
+   "text": "You need kept the sales system and the website in sync; I built exactly that for a real estate client. Synced 50k contacts nightly without loss. I used Python, Django, HubSpot API. Happy to share details.",
+   "skills": [
+    "Python",
+    "Django",
+    "HubSpot API"
+   ],
+   "date": "2024-10-03",
+   "client_industry": "real estate",
+   "outcome": "ignored",
+   "category": "CRM and payment integrations",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-141",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "shop-next",
+   "title": "Proposal for headless e-commerce storefront job",
+   "text": "You need a faster online shop that takes card payments; I built exactly that for a ecommerce client. Lifted mobile conversion by 14% after the rebuild. I used React, Next.js, TypeScript. Happy to share details.",
+   "skills": [
+    "React",
+    "Next.js",
+    "TypeScript"
+   ],
+   "date": "2024-06-23",
+   "client_industry": "ecommerce",
+   "outcome": "replied",
+   "category": "Headless e-commerce storefront",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-142",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "pwa-delivery",
+   "title": "Proposal for delivery tracking pwa job",
+   "text": "You need an installable app that shows where each parcel is; I built exactly that for a logistics client. Drivers updated 98% of drops in real time. I used React, PWA, Mapbox. Happy to share details.",
+   "skills": [
+    "React",
+    "PWA",
+    "Mapbox"
+   ],
+   "date": "2025-07-12",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "Delivery tracking PWA",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-143",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "realtime-chat",
+   "title": "Proposal for realtime support chat job",
+   "text": "You need live chat between customers and agents; I built exactly that for a saas client. Handled 2,000 concurrent chats on one instance. I used Node.js, WebSockets, Socket.IO. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "WebSockets",
+    "Socket.IO"
+   ],
+   "date": "2024-01-24",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Realtime support chat",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-144",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "saas-dash",
+   "title": "Proposal for multi-tenant saas dashboard job",
+   "text": "You need an admin portal where each company sees only its own data; I built exactly that for a saas client. Onboarded 35 customer workspaces in 2 months. I used React, TypeScript, Node.js. Happy to share details.",
+   "skills": [
+    "React",
+    "TypeScript",
+    "Node.js"
+   ],
+   "date": "2024-08-17",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Multi-tenant SaaS dashboard",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-145",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "e2e-tests",
+   "title": "Proposal for test automation suite job",
+   "text": "You need automatic browser tests that run before every release; I built exactly that for a fintech client. Cut regression bugs reaching production by 60%. I used Playwright, Jest, CI/CD. Happy to share details.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD"
+   ],
+   "date": "2025-11-06",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Test automation suite",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-146",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "api-gateway",
+   "title": "Proposal for rest and graphql api layer job",
+   "text": "You need one API that the mobile app and partners call; I built exactly that for a logistics client. Reduced p95 API latency from 900 ms to 180 ms. I used Node.js, GraphQL, Express. Happy to share details.",
+   "skills": [
+    "Node.js",
+    "GraphQL",
+    "Express"
+   ],
+   "date": "2024-03-10",
+   "client_industry": "logistics",
+   "outcome": "won",
+   "category": "REST and GraphQL API layer",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-147",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "clinic-book",
+   "title": "Proposal for clinic appointment booking job",
+   "text": "You need online booking with reminders sent in the background; I built exactly that for a healthcare client. Cut no-shows by 22% with automatic SMS reminders. I used Django, Python, Celery. Happy to share details.",
+   "skills": [
+    "Django",
+    "Python",
+    "Celery"
+   ],
+   "date": "2026-04-14",
+   "client_industry": "healthcare",
+   "outcome": "won",
+   "category": "Clinic appointment booking",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-148",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "e2e-tests",
+   "title": "Proposal for test automation suite job",
+   "text": "You need automatic browser tests that run before every release; I built exactly that for a fintech client. Cut regression bugs reaching production by 60%. I used Playwright, Jest, CI/CD. Happy to share details.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD"
+   ],
+   "date": "2024-09-05",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Test automation suite",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  },
+  {
+   "id": "fullstack-prop-149",
+   "persona": "fullstack",
+   "type": "past_proposal",
+   "project": "e2e-tests",
+   "title": "Proposal for test automation suite job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know TypeScript, GitHub Actions and many other technologies. Happy to share details.",
+   "skills": [
+    "Playwright",
+    "Jest",
+    "CI/CD"
+   ],
+   "date": "2026-03-10",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Test automation suite",
+   "source": "data/personas/fullstack/past_proposals.jsonl"
+  }
+ ]
+}

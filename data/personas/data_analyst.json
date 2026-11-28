@@ -1,0 +1,3537 @@
+{
+ "persona_id": "data_analyst",
+ "display_name": "Sana Iqbal (synthetic)",
+ "headline": "Data analyst - SQL, dbt, BI dashboards",
+ "hourly_rate_usd": 25,
+ "minimum_project_budget_usd": 150,
+ "skills": [
+  "A/B testing",
+  "Airbyte",
+  "Airflow",
+  "BigQuery",
+  "DAX",
+  "Excel",
+  "GA4",
+  "GeoPandas",
+  "Git",
+  "Great Expectations",
+  "KPI design",
+  "Looker",
+  "Looker Studio",
+  "Metabase",
+  "NLP",
+  "Postgres",
+  "Power BI",
+  "Power Query",
+  "Python",
+  "QGIS",
+  "SQL",
+  "SciPy",
+  "Snowflake",
+  "Tableau",
+  "VBA",
+  "cohort analysis",
+  "data modeling",
+  "dbt",
+  "financial modeling",
+  "pandas",
+  "sentiment analysis",
+  "statistics"
+ ],
+ "items": [
+  {
+   "id": "data_analyst-cv",
+   "persona": "data_analyst",
+   "type": "cv",
+   "project": null,
+   "title": "Curriculum vitae",
+   "text": "Sana Iqbal (synthetic) - Data analyst - SQL, dbt, BI dashboards.\nSkills: A/B testing, Airbyte, Airflow, BigQuery, DAX, Excel, GA4, GeoPandas, Git, Great Expectations, KPI design, Looker, Looker Studio, Metabase, NLP, Postgres, Power BI, Power Query, Python, QGIS, SQL, SciPy, Snowflake, Tableau, VBA, cohort analysis, data modeling, dbt, financial modeling, pandas, sentiment analysis, statistics.\n- Sales performance dashboard (retail): Weekly reporting time dropped from 6 hours to 20 minutes.\n- Analytics warehouse with dbt (saas): Replaced 140 ad-hoc queries with 38 tested models.\n- Cohort retention analysis (edtech): Found the week-2 drop that led to a new onboarding email.\n- A/B test analysis framework (ecommerce): Standardised 25 experiments with power analysis.\n- Operations KPI dashboards (logistics): On-time delivery visible per depot daily.\n- Financial model automation (finance): Month-end close cut by 2 days.\n- Customer survey analysis (hospitality): Coded 9,000 free-text responses into 12 themes.\n- Marketing data pipeline (marketing): Unified spend from 6 ad platforms.\n- Subscription churn diagnostics (saas): Identified 3 plans driving 70% of churn.\n- Store location analysis (retail): Shortlisted 4 sites later approved by the board.\n- Workforce attrition report (hr): Flagged two teams with 30% annual turnover.\n- Data quality monitoring (fintech): Caught 17 broken loads before reports went out.",
+   "skills": [
+    "A/B testing",
+    "Airbyte",
+    "Airflow",
+    "BigQuery",
+    "DAX",
+    "Excel",
+    "GA4",
+    "GeoPandas",
+    "Git",
+    "Great Expectations",
+    "KPI design",
+    "Looker",
+    "Looker Studio",
+    "Metabase",
+    "NLP",
+    "Postgres",
+    "Power BI",
+    "Power Query",
+    "Python",
+    "QGIS",
+    "SQL",
+    "SciPy",
+    "Snowflake",
+    "Tableau",
+    "VBA",
+    "cohort analysis",
+    "data modeling",
+    "dbt",
+    "financial modeling",
+    "pandas",
+    "sentiment analysis",
+    "statistics"
+   ],
+   "date": "2026-09-01",
+   "client_industry": null,
+   "outcome": null,
+   "source": "data/personas/data_analyst/cv.pdf"
+  },
+  {
+   "id": "data_analyst-case-sales-bi",
+   "persona": "data_analyst",
+   "type": "case_study",
+   "project": "sales-bi",
+   "title": "Sales performance dashboard",
+   "text": "# Sales performance dashboard\nClient: a retail company.\nProblem: they needed one page the sales director opens every Monday.\nApproach: I designed and delivered the solution with Power BI, DAX, SQL. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Weekly reporting time dropped from 6 hours to 20 minutes.",
+   "skills": [
+    "Power BI",
+    "DAX",
+    "SQL",
+    "Excel",
+    "data modeling"
+   ],
+   "date": "2023-05-20",
+   "client_industry": "retail",
+   "outcome": "delivered",
+   "source": "data/personas/data_analyst/case_studies/sales-bi.md"
+  },
+  {
+   "id": "data_analyst-readme-sales-bi",
+   "persona": "data_analyst",
+   "type": "readme",
+   "project": "sales-bi",
+   "title": "sales-bi README",
+   "text": "# sales-bi\nSales performance dashboard. Stack: Power BI / DAX / SQL / Excel / data modeling.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Power BI",
+    "DAX",
+    "SQL",
+    "Excel",
+    "data modeling"
+   ],
+   "date": "2023-05-20",
+   "client_industry": "retail",
+   "outcome": null,
+   "source": "github://data_analyst/sales-bi/README.md"
+  },
+  {
+   "id": "data_analyst-code-sales-bi",
+   "persona": "data_analyst",
+   "type": "code",
+   "project": "sales-bi",
+   "title": "sales-bi/main",
+   "text": "import excel\nimport data_modeling\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for sales-bi.\"\"\"\n    ...",
+   "skills": [
+    "Excel",
+    "data modeling"
+   ],
+   "date": "2023-05-20",
+   "client_industry": "retail",
+   "outcome": null,
+   "source": "github://data_analyst/sales-bi/src/main.py"
+  },
+  {
+   "id": "data_analyst-review-sales-bi",
+   "persona": "data_analyst",
+   "type": "review",
+   "project": "sales-bi",
+   "title": "Review: Sales performance dashboard",
+   "text": "4.6 stars. \"Delivered one page the sales director opens every Monday on time. Weekly reporting time dropped from 6 hours to 20 minutes. Would hire again.\"",
+   "skills": [
+    "Power BI",
+    "DAX"
+   ],
+   "date": "2023-05-20",
+   "client_industry": "retail",
+   "outcome": "4.6 stars",
+   "source": "data/personas/data_analyst/reviews.json"
+  },
+  {
+   "id": "data_analyst-case-dbt-warehouse",
+   "persona": "data_analyst",
+   "type": "case_study",
+   "project": "dbt-warehouse",
+   "title": "Analytics warehouse with dbt",
+   "text": "# Analytics warehouse with dbt\nClient: a saas company.\nProblem: they needed cleaned-up tables everyone reports from.\nApproach: I designed and delivered the solution with dbt, Snowflake, SQL. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Replaced 140 ad-hoc queries with 38 tested models.",
+   "skills": [
+    "dbt",
+    "Snowflake",
+    "SQL",
+    "data modeling",
+    "Git"
+   ],
+   "date": "2026-05-25",
+   "client_industry": "saas",
+   "outcome": "delivered",
+   "source": "data/personas/data_analyst/case_studies/dbt-warehouse.md"
+  },
+  {
+   "id": "data_analyst-readme-dbt-warehouse",
+   "persona": "data_analyst",
+   "type": "readme",
+   "project": "dbt-warehouse",
+   "title": "dbt-warehouse README",
+   "text": "# dbt-warehouse\nAnalytics warehouse with dbt. Stack: dbt / Snowflake / SQL / data modeling / Git.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "dbt",
+    "Snowflake",
+    "SQL",
+    "data modeling",
+    "Git"
+   ],
+   "date": "2026-05-25",
+   "client_industry": "saas",
+   "outcome": null,
+   "source": "github://data_analyst/dbt-warehouse/README.md"
+  },
+  {
+   "id": "data_analyst-code-dbt-warehouse",
+   "persona": "data_analyst",
+   "type": "code",
+   "project": "dbt-warehouse",
+   "title": "dbt-warehouse/main",
+   "text": "import data_modeling\nimport git\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for dbt-warehouse.\"\"\"\n    ...",
+   "skills": [
+    "data modeling",
+    "Git"
+   ],
+   "date": "2026-05-25",
+   "client_industry": "saas",
+   "outcome": null,
+   "source": "github://data_analyst/dbt-warehouse/src/main.py"
+  },
+  {
+   "id": "data_analyst-case-cohort-retention",
+   "persona": "data_analyst",
+   "type": "case_study",
+   "project": "cohort-retention",
+   "title": "Cohort retention analysis",
+   "text": "# Cohort retention analysis\nClient: a edtech company.\nProblem: they needed showed when and why students stop logging in.\nApproach: I designed and delivered the solution with SQL, Python, pandas. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Found the week-2 drop that led to a new onboarding email.",
+   "skills": [
+    "SQL",
+    "Python",
+    "pandas",
+    "cohort analysis",
+    "Looker"
+   ],
+   "date": "2026-12-21",
+   "client_industry": "edtech",
+   "outcome": "delivered",
+   "source": "data/personas/data_analyst/case_studies/cohort-retention.md"
+  },
+  {
+   "id": "data_analyst-readme-cohort-retention",
+   "persona": "data_analyst",
+   "type": "readme",
+   "project": "cohort-retention",
+   "title": "cohort-retention README",
+   "text": "# cohort-retention\nCohort retention analysis. Stack: SQL / Python / pandas / cohort analysis / Looker.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "SQL",
+    "Python",
+    "pandas",
+    "cohort analysis",
+    "Looker"
+   ],
+   "date": "2026-12-21",
+   "client_industry": "edtech",
+   "outcome": null,
+   "source": "github://data_analyst/cohort-retention/README.md"
+  },
+  {
+   "id": "data_analyst-code-cohort-retention",
+   "persona": "data_analyst",
+   "type": "code",
+   "project": "cohort-retention",
+   "title": "cohort-retention/main",
+   "text": "import cohort_analysis\nimport looker\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for cohort-retention.\"\"\"\n    ...",
+   "skills": [
+    "cohort analysis",
+    "Looker"
+   ],
+   "date": "2026-12-21",
+   "client_industry": "edtech",
+   "outcome": null,
+   "source": "github://data_analyst/cohort-retention/src/main.py"
+  },
+  {
+   "id": "data_analyst-review-cohort-retention",
+   "persona": "data_analyst",
+   "type": "review",
+   "project": "cohort-retention",
+   "title": "Review: Cohort retention analysis",
+   "text": "5.0 stars. \"Delivered showed when and why students stop logging in on time. Found the week-2 drop that led to a new onboarding email. Would hire again.\"",
+   "skills": [
+    "SQL",
+    "Python"
+   ],
+   "date": "2026-12-21",
+   "client_industry": "edtech",
+   "outcome": "5.0 stars",
+   "source": "data/personas/data_analyst/reviews.json"
+  },
+  {
+   "id": "data_analyst-case-ab-test",
+   "persona": "data_analyst",
+   "type": "case_study",
+   "project": "ab-test",
+   "title": "A/B test analysis framework",
+   "text": "# A/B test analysis framework\nClient: a ecommerce company.\nProblem: they needed tells product managers whether a change really worked.\nApproach: I designed and delivered the solution with statistics, A/B testing, Python. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Standardised 25 experiments with power analysis.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python",
+    "SciPy",
+    "SQL"
+   ],
+   "date": "2025-05-02",
+   "client_industry": "ecommerce",
+   "outcome": "delivered",
+   "source": "data/personas/data_analyst/case_studies/ab-test.md"
+  },
+  {
+   "id": "data_analyst-readme-ab-test",
+   "persona": "data_analyst",
+   "type": "readme",
+   "project": "ab-test",
+   "title": "ab-test README",
+   "text": "# ab-test\nA/B test analysis framework. Stack: statistics / A/B testing / Python / SciPy / SQL.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python",
+    "SciPy",
+    "SQL"
+   ],
+   "date": "2025-05-02",
+   "client_industry": "ecommerce",
+   "outcome": null,
+   "source": "github://data_analyst/ab-test/README.md"
+  },
+  {
+   "id": "data_analyst-code-ab-test",
+   "persona": "data_analyst",
+   "type": "code",
+   "project": "ab-test",
+   "title": "ab-test/main",
+   "text": "import scipy\nimport sql\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for ab-test.\"\"\"\n    ...",
+   "skills": [
+    "SciPy",
+    "SQL"
+   ],
+   "date": "2025-05-02",
+   "client_industry": "ecommerce",
+   "outcome": null,
+   "source": "github://data_analyst/ab-test/src/main.py"
+  },
+  {
+   "id": "data_analyst-review-ab-test",
+   "persona": "data_analyst",
+   "type": "review",
+   "project": "ab-test",
+   "title": "Review: A/B test analysis framework",
+   "text": "5.0 stars. \"Delivered tells product managers whether a change really worked on time. Standardised 25 experiments with power analysis. Would hire again.\"",
+   "skills": [
+    "statistics",
+    "A/B testing"
+   ],
+   "date": "2025-05-02",
+   "client_industry": "ecommerce",
+   "outcome": "5.0 stars",
+   "source": "data/personas/data_analyst/reviews.json"
+  },
+  {
+   "id": "data_analyst-case-tableau-ops",
+   "persona": "data_analyst",
+   "type": "case_study",
+   "project": "tableau-ops",
+   "title": "Operations KPI dashboards",
+   "text": "# Operations KPI dashboards\nClient: a logistics company.\nProblem: they needed screens showing late deliveries by depot.\nApproach: I designed and delivered the solution with Tableau, SQL. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: On-time delivery visible per depot daily.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery",
+    "KPI design"
+   ],
+   "date": "2023-07-13",
+   "client_industry": "logistics",
+   "outcome": "delivered",
+   "source": "data/personas/data_analyst/case_studies/tableau-ops.md"
+  },
+  {
+   "id": "data_analyst-readme-tableau-ops",
+   "persona": "data_analyst",
+   "type": "readme",
+   "project": "tableau-ops",
+   "title": "tableau-ops README",
+   "text": "# tableau-ops\nOperations KPI dashboards. Stack: Tableau / SQL / BigQuery / KPI design.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery",
+    "KPI design"
+   ],
+   "date": "2023-07-13",
+   "client_industry": "logistics",
+   "outcome": null,
+   "source": "github://data_analyst/tableau-ops/README.md"
+  },
+  {
+   "id": "data_analyst-code-tableau-ops",
+   "persona": "data_analyst",
+   "type": "code",
+   "project": "tableau-ops",
+   "title": "tableau-ops/main",
+   "text": "import bigquery\nimport kpi_design\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for tableau-ops.\"\"\"\n    ...",
+   "skills": [
+    "BigQuery",
+    "KPI design"
+   ],
+   "date": "2023-07-13",
+   "client_industry": "logistics",
+   "outcome": null,
+   "source": "github://data_analyst/tableau-ops/src/main.py"
+  },
+  {
+   "id": "data_analyst-case-excel-model",
+   "persona": "data_analyst",
+   "type": "case_study",
+   "project": "excel-model",
+   "title": "Financial model automation",
+   "text": "# Financial model automation\nClient: a finance company.\nProblem: they needed a spreadsheet that builds the monthly accounts pack itself.\nApproach: I designed and delivered the solution with Excel, VBA. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Month-end close cut by 2 days.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query",
+    "financial modeling"
+   ],
+   "date": "2024-04-17",
+   "client_industry": "finance",
+   "outcome": "delivered",
+   "source": "data/personas/data_analyst/case_studies/excel-model.md"
+  },
+  {
+   "id": "data_analyst-readme-excel-model",
+   "persona": "data_analyst",
+   "type": "readme",
+   "project": "excel-model",
+   "title": "excel-model README",
+   "text": "# excel-model\nFinancial model automation. Stack: Excel / VBA / Power Query / financial modeling.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query",
+    "financial modeling"
+   ],
+   "date": "2024-04-17",
+   "client_industry": "finance",
+   "outcome": null,
+   "source": "github://data_analyst/excel-model/README.md"
+  },
+  {
+   "id": "data_analyst-code-excel-model",
+   "persona": "data_analyst",
+   "type": "code",
+   "project": "excel-model",
+   "title": "excel-model/main",
+   "text": "import power_query\nimport financial_modeling\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for excel-model.\"\"\"\n    ...",
+   "skills": [
+    "Power Query",
+    "financial modeling"
+   ],
+   "date": "2024-04-17",
+   "client_industry": "finance",
+   "outcome": null,
+   "source": "github://data_analyst/excel-model/src/main.py"
+  },
+  {
+   "id": "data_analyst-case-survey-insights",
+   "persona": "data_analyst",
+   "type": "case_study",
+   "project": "survey-insights",
+   "title": "Customer survey analysis",
+   "text": "# Customer survey analysis\nClient: a hospitality company.\nProblem: they needed turned thousands of guest comments into a short list of fixes.\nApproach: I designed and delivered the solution with Python, pandas, NLP. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Coded 9,000 free-text responses into 12 themes.",
+   "skills": [
+    "Python",
+    "pandas",
+    "NLP",
+    "sentiment analysis",
+    "Excel"
+   ],
+   "date": "2026-08-25",
+   "client_industry": "hospitality",
+   "outcome": "delivered",
+   "source": "data/personas/data_analyst/case_studies/survey-insights.md"
+  },
+  {
+   "id": "data_analyst-readme-survey-insights",
+   "persona": "data_analyst",
+   "type": "readme",
+   "project": "survey-insights",
+   "title": "survey-insights README",
+   "text": "# survey-insights\nCustomer survey analysis. Stack: Python / pandas / NLP / sentiment analysis / Excel.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "pandas",
+    "NLP",
+    "sentiment analysis",
+    "Excel"
+   ],
+   "date": "2026-08-25",
+   "client_industry": "hospitality",
+   "outcome": null,
+   "source": "github://data_analyst/survey-insights/README.md"
+  },
+  {
+   "id": "data_analyst-code-survey-insights",
+   "persona": "data_analyst",
+   "type": "code",
+   "project": "survey-insights",
+   "title": "survey-insights/main",
+   "text": "import sentiment_analysis\nimport excel\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for survey-insights.\"\"\"\n    ...",
+   "skills": [
+    "sentiment analysis",
+    "Excel"
+   ],
+   "date": "2026-08-25",
+   "client_industry": "hospitality",
+   "outcome": null,
+   "source": "github://data_analyst/survey-insights/src/main.py"
+  },
+  {
+   "id": "data_analyst-review-survey-insights",
+   "persona": "data_analyst",
+   "type": "review",
+   "project": "survey-insights",
+   "title": "Review: Customer survey analysis",
+   "text": "5.0 stars. \"Delivered turned thousands of guest comments into a short list of fixes on time. Coded 9,000 free-text responses into 12 themes. Would hire again.\"",
+   "skills": [
+    "Python",
+    "pandas"
+   ],
+   "date": "2026-08-25",
+   "client_industry": "hospitality",
+   "outcome": "5.0 stars",
+   "source": "data/personas/data_analyst/reviews.json"
+  },
+  {
+   "id": "data_analyst-case-etl-airbyte",
+   "persona": "data_analyst",
+   "type": "case_study",
+   "project": "etl-airbyte",
+   "title": "Marketing data pipeline",
+   "text": "# Marketing data pipeline\nClient: a marketing company.\nProblem: they needed all advertising spend in one report.\nApproach: I designed and delivered the solution with Airbyte, BigQuery, SQL. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Unified spend from 6 ad platforms.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL",
+    "Looker Studio",
+    "GA4"
+   ],
+   "date": "2024-08-18",
+   "client_industry": "marketing",
+   "outcome": "delivered",
+   "source": "data/personas/data_analyst/case_studies/etl-airbyte.md"
+  },
+  {
+   "id": "data_analyst-readme-etl-airbyte",
+   "persona": "data_analyst",
+   "type": "readme",
+   "project": "etl-airbyte",
+   "title": "etl-airbyte README",
+   "text": "# etl-airbyte\nMarketing data pipeline. Stack: Airbyte / BigQuery / SQL / Looker Studio / GA4.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL",
+    "Looker Studio",
+    "GA4"
+   ],
+   "date": "2024-08-18",
+   "client_industry": "marketing",
+   "outcome": null,
+   "source": "github://data_analyst/etl-airbyte/README.md"
+  },
+  {
+   "id": "data_analyst-code-etl-airbyte",
+   "persona": "data_analyst",
+   "type": "code",
+   "project": "etl-airbyte",
+   "title": "etl-airbyte/main",
+   "text": "import looker_studio\nimport ga4\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for etl-airbyte.\"\"\"\n    ...",
+   "skills": [
+    "Looker Studio",
+    "GA4"
+   ],
+   "date": "2024-08-18",
+   "client_industry": "marketing",
+   "outcome": null,
+   "source": "github://data_analyst/etl-airbyte/src/main.py"
+  },
+  {
+   "id": "data_analyst-review-etl-airbyte",
+   "persona": "data_analyst",
+   "type": "review",
+   "project": "etl-airbyte",
+   "title": "Review: Marketing data pipeline",
+   "text": "5.0 stars. \"Delivered all advertising spend in one report on time. Unified spend from 6 ad platforms. Would hire again.\"",
+   "skills": [
+    "Airbyte",
+    "BigQuery"
+   ],
+   "date": "2024-08-18",
+   "client_industry": "marketing",
+   "outcome": "5.0 stars",
+   "source": "data/personas/data_analyst/reviews.json"
+  },
+  {
+   "id": "data_analyst-case-churn-sql",
+   "persona": "data_analyst",
+   "type": "case_study",
+   "project": "churn-sql",
+   "title": "Subscription churn diagnostics",
+   "text": "# Subscription churn diagnostics\nClient: a saas company.\nProblem: they needed which customers cancel and on what plan.\nApproach: I designed and delivered the solution with SQL, Postgres. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Identified 3 plans driving 70% of churn.",
+   "skills": [
+    "SQL",
+    "Postgres",
+    "Metabase",
+    "cohort analysis"
+   ],
+   "date": "2024-05-19",
+   "client_industry": "saas",
+   "outcome": "delivered",
+   "source": "data/personas/data_analyst/case_studies/churn-sql.md"
+  },
+  {
+   "id": "data_analyst-readme-churn-sql",
+   "persona": "data_analyst",
+   "type": "readme",
+   "project": "churn-sql",
+   "title": "churn-sql README",
+   "text": "# churn-sql\nSubscription churn diagnostics. Stack: SQL / Postgres / Metabase / cohort analysis.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "SQL",
+    "Postgres",
+    "Metabase",
+    "cohort analysis"
+   ],
+   "date": "2024-05-19",
+   "client_industry": "saas",
+   "outcome": null,
+   "source": "github://data_analyst/churn-sql/README.md"
+  },
+  {
+   "id": "data_analyst-code-churn-sql",
+   "persona": "data_analyst",
+   "type": "code",
+   "project": "churn-sql",
+   "title": "churn-sql/main",
+   "text": "import metabase\nimport cohort_analysis\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for churn-sql.\"\"\"\n    ...",
+   "skills": [
+    "Metabase",
+    "cohort analysis"
+   ],
+   "date": "2024-05-19",
+   "client_industry": "saas",
+   "outcome": null,
+   "source": "github://data_analyst/churn-sql/src/main.py"
+  },
+  {
+   "id": "data_analyst-case-geo-analysis",
+   "persona": "data_analyst",
+   "type": "case_study",
+   "project": "geo-analysis",
+   "title": "Store location analysis",
+   "text": "# Store location analysis\nClient: a retail company.\nProblem: they needed maps that show where a new shop should open.\nApproach: I designed and delivered the solution with Python, GeoPandas. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Shortlisted 4 sites later approved by the board.",
+   "skills": [
+    "Python",
+    "GeoPandas",
+    "QGIS",
+    "SQL"
+   ],
+   "date": "2025-05-08",
+   "client_industry": "retail",
+   "outcome": "delivered",
+   "source": "data/personas/data_analyst/case_studies/geo-analysis.md"
+  },
+  {
+   "id": "data_analyst-readme-geo-analysis",
+   "persona": "data_analyst",
+   "type": "readme",
+   "project": "geo-analysis",
+   "title": "geo-analysis README",
+   "text": "# geo-analysis\nStore location analysis. Stack: Python / GeoPandas / QGIS / SQL.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Python",
+    "GeoPandas",
+    "QGIS",
+    "SQL"
+   ],
+   "date": "2025-05-08",
+   "client_industry": "retail",
+   "outcome": null,
+   "source": "github://data_analyst/geo-analysis/README.md"
+  },
+  {
+   "id": "data_analyst-code-geo-analysis",
+   "persona": "data_analyst",
+   "type": "code",
+   "project": "geo-analysis",
+   "title": "geo-analysis/main",
+   "text": "import qgis\nimport sql\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for geo-analysis.\"\"\"\n    ...",
+   "skills": [
+    "QGIS",
+    "SQL"
+   ],
+   "date": "2025-05-08",
+   "client_industry": "retail",
+   "outcome": null,
+   "source": "github://data_analyst/geo-analysis/src/main.py"
+  },
+  {
+   "id": "data_analyst-review-geo-analysis",
+   "persona": "data_analyst",
+   "type": "review",
+   "project": "geo-analysis",
+   "title": "Review: Store location analysis",
+   "text": "4.6 stars. \"Delivered maps that show where a new shop should open on time. Shortlisted 4 sites later approved by the board. Would hire again.\"",
+   "skills": [
+    "Python",
+    "GeoPandas"
+   ],
+   "date": "2025-05-08",
+   "client_industry": "retail",
+   "outcome": "4.6 stars",
+   "source": "data/personas/data_analyst/reviews.json"
+  },
+  {
+   "id": "data_analyst-case-hr-analytics",
+   "persona": "data_analyst",
+   "type": "case_study",
+   "project": "hr-analytics",
+   "title": "Workforce attrition report",
+   "text": "# Workforce attrition report\nClient: a hr company.\nProblem: they needed a report on which teams lose people and why.\nApproach: I designed and delivered the solution with Power BI, SQL. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Flagged two teams with 30% annual turnover.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics",
+    "Excel"
+   ],
+   "date": "2025-08-12",
+   "client_industry": "hr",
+   "outcome": "delivered",
+   "source": "data/personas/data_analyst/case_studies/hr-analytics.md"
+  },
+  {
+   "id": "data_analyst-readme-hr-analytics",
+   "persona": "data_analyst",
+   "type": "readme",
+   "project": "hr-analytics",
+   "title": "hr-analytics README",
+   "text": "# hr-analytics\nWorkforce attrition report. Stack: Power BI / SQL / statistics / Excel.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics",
+    "Excel"
+   ],
+   "date": "2025-08-12",
+   "client_industry": "hr",
+   "outcome": null,
+   "source": "github://data_analyst/hr-analytics/README.md"
+  },
+  {
+   "id": "data_analyst-code-hr-analytics",
+   "persona": "data_analyst",
+   "type": "code",
+   "project": "hr-analytics",
+   "title": "hr-analytics/main",
+   "text": "import statistics\nimport excel\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for hr-analytics.\"\"\"\n    ...",
+   "skills": [
+    "statistics",
+    "Excel"
+   ],
+   "date": "2025-08-12",
+   "client_industry": "hr",
+   "outcome": null,
+   "source": "github://data_analyst/hr-analytics/src/main.py"
+  },
+  {
+   "id": "data_analyst-review-hr-analytics",
+   "persona": "data_analyst",
+   "type": "review",
+   "project": "hr-analytics",
+   "title": "Review: Workforce attrition report",
+   "text": "4.8 stars. \"Delivered a report on which teams lose people and why on time. Flagged two teams with 30% annual turnover. Would hire again.\"",
+   "skills": [
+    "Power BI",
+    "SQL"
+   ],
+   "date": "2025-08-12",
+   "client_industry": "hr",
+   "outcome": "4.8 stars",
+   "source": "data/personas/data_analyst/reviews.json"
+  },
+  {
+   "id": "data_analyst-case-data-quality",
+   "persona": "data_analyst",
+   "type": "case_study",
+   "project": "data-quality",
+   "title": "Data quality monitoring",
+   "text": "# Data quality monitoring\nClient: a fintech company.\nProblem: they needed automatic checks that warn when data looks wrong.\nApproach: I designed and delivered the solution with Great Expectations, dbt. I scoped deliverables, shipped in weekly increments and wrote handover docs.\nResult: Caught 17 broken loads before reports went out.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL",
+    "Airflow"
+   ],
+   "date": "2024-08-17",
+   "client_industry": "fintech",
+   "outcome": "delivered",
+   "source": "data/personas/data_analyst/case_studies/data-quality.md"
+  },
+  {
+   "id": "data_analyst-readme-data-quality",
+   "persona": "data_analyst",
+   "type": "readme",
+   "project": "data-quality",
+   "title": "data-quality README",
+   "text": "# data-quality\nData quality monitoring. Stack: Great Expectations / dbt / SQL / Airflow.\n## Setup\n`make install && make run`\n## Notes\nSee docs/ for architecture. Tests run in CI.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL",
+    "Airflow"
+   ],
+   "date": "2024-08-17",
+   "client_industry": "fintech",
+   "outcome": null,
+   "source": "github://data_analyst/data-quality/README.md"
+  },
+  {
+   "id": "data_analyst-code-data-quality",
+   "persona": "data_analyst",
+   "type": "code",
+   "project": "data-quality",
+   "title": "data-quality/main",
+   "text": "import sql\nimport airflow\n\ndef run_pipeline(cfg):\n    \"\"\"Entry point for data-quality.\"\"\"\n    ...",
+   "skills": [
+    "SQL",
+    "Airflow"
+   ],
+   "date": "2024-08-17",
+   "client_industry": "fintech",
+   "outcome": null,
+   "source": "github://data_analyst/data-quality/src/main.py"
+  },
+  {
+   "id": "data_analyst-prop-000",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "You need tells product managers whether a change really worked; I built exactly that for a ecommerce client. Standardised 25 experiments with power analysis. I used statistics, A/B testing, Python. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2026-12-27",
+   "client_industry": "ecommerce",
+   "outcome": "won",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-001",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "geo-analysis",
+   "title": "Proposal for store location analysis job",
+   "text": "You need maps that show where a new shop should open; I built exactly that for a retail client. Shortlisted 4 sites later approved by the board. I used Python, GeoPandas, QGIS. Happy to share details.",
+   "skills": [
+    "Python",
+    "GeoPandas",
+    "QGIS"
+   ],
+   "date": "2025-03-14",
+   "client_industry": "retail",
+   "outcome": "ignored",
+   "category": "Store location analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-002",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "You need a spreadsheet that builds the monthly accounts pack itself; I built exactly that for a finance client. Month-end close cut by 2 days. I used Excel, VBA, Power Query. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2026-11-14",
+   "client_industry": "finance",
+   "outcome": "won",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-003",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "You need a spreadsheet that builds the monthly accounts pack itself; I built exactly that for a finance client. Month-end close cut by 2 days. I used Excel, VBA, Power Query. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2026-06-22",
+   "client_industry": "finance",
+   "outcome": "won",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-004",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know A/B testing, SciPy and many other technologies. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2024-08-20",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-005",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "churn-sql",
+   "title": "Proposal for subscription churn diagnostics job",
+   "text": "You need which customers cancel and on what plan; I built exactly that for a saas client. Identified 3 plans driving 70% of churn. I used SQL, Postgres, Metabase. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Postgres",
+    "Metabase"
+   ],
+   "date": "2024-06-15",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Subscription churn diagnostics",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-006",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "cohort-retention",
+   "title": "Proposal for cohort retention analysis job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Python, pandas and many other technologies. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Python",
+    "pandas"
+   ],
+   "date": "2026-12-18",
+   "client_industry": "edtech",
+   "outcome": "replied",
+   "category": "Cohort retention analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-007",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "survey-insights",
+   "title": "Proposal for customer survey analysis job",
+   "text": "You need turned thousands of guest comments into a short list of fixes; I built exactly that for a hospitality client. Coded 9,000 free-text responses into 12 themes. I used Python, pandas, NLP. Happy to share details.",
+   "skills": [
+    "Python",
+    "pandas",
+    "NLP"
+   ],
+   "date": "2025-10-24",
+   "client_industry": "hospitality",
+   "outcome": "replied",
+   "category": "Customer survey analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-008",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "You need tells product managers whether a change really worked; I built exactly that for a ecommerce client. Standardised 25 experiments with power analysis. I used statistics, A/B testing, Python. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2024-03-17",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-009",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "You need all advertising spend in one report; I built exactly that for a marketing client. Unified spend from 6 ad platforms. I used Airbyte, BigQuery, SQL. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2025-11-23",
+   "client_industry": "marketing",
+   "outcome": "ignored",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-010",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "You need a report on which teams lose people and why; I built exactly that for a hr client. Flagged two teams with 30% annual turnover. I used Power BI, SQL, statistics. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2024-05-15",
+   "client_industry": "hr",
+   "outcome": "won",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-011",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "You need tells product managers whether a change really worked; I built exactly that for a ecommerce client. Standardised 25 experiments with power analysis. I used statistics, A/B testing, Python. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2025-01-20",
+   "client_industry": "ecommerce",
+   "outcome": "won",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-012",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Great Expectations, SQL and many other technologies. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2025-10-14",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-013",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "You need automatic checks that warn when data looks wrong; I built exactly that for a fintech client. Caught 17 broken loads before reports went out. I used Great Expectations, dbt, SQL. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2025-07-10",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-014",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "You need screens showing late deliveries by depot; I built exactly that for a logistics client. On-time delivery visible per depot daily. I used Tableau, SQL, BigQuery. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2025-12-08",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-015",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "You need all advertising spend in one report; I built exactly that for a marketing client. Unified spend from 6 ad platforms. I used Airbyte, BigQuery, SQL. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2025-11-18",
+   "client_industry": "marketing",
+   "outcome": "replied",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-016",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "sales-bi",
+   "title": "Proposal for sales performance dashboard job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Power BI, data modeling and many other technologies. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "DAX",
+    "SQL"
+   ],
+   "date": "2025-08-02",
+   "client_industry": "retail",
+   "outcome": "replied",
+   "category": "Sales performance dashboard",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-017",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "You need automatic checks that warn when data looks wrong; I built exactly that for a fintech client. Caught 17 broken loads before reports went out. I used Great Expectations, dbt, SQL. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2026-03-01",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-018",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Tableau, SQL and many other technologies. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2025-07-09",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-019",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "sales-bi",
+   "title": "Proposal for sales performance dashboard job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Power BI, Excel and many other technologies. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "DAX",
+    "SQL"
+   ],
+   "date": "2025-04-24",
+   "client_industry": "retail",
+   "outcome": "ignored",
+   "category": "Sales performance dashboard",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-020",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "survey-insights",
+   "title": "Proposal for customer survey analysis job",
+   "text": "You need turned thousands of guest comments into a short list of fixes; I built exactly that for a hospitality client. Coded 9,000 free-text responses into 12 themes. I used Python, pandas, NLP. Happy to share details.",
+   "skills": [
+    "Python",
+    "pandas",
+    "NLP"
+   ],
+   "date": "2025-03-04",
+   "client_industry": "hospitality",
+   "outcome": "won",
+   "category": "Customer survey analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-021",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "dbt-warehouse",
+   "title": "Proposal for analytics warehouse with dbt job",
+   "text": "You need cleaned-up tables everyone reports from; I built exactly that for a saas client. Replaced 140 ad-hoc queries with 38 tested models. I used dbt, Snowflake, SQL. Happy to share details.",
+   "skills": [
+    "dbt",
+    "Snowflake",
+    "SQL"
+   ],
+   "date": "2026-04-10",
+   "client_industry": "saas",
+   "outcome": "won",
+   "category": "Analytics warehouse with dbt",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-022",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "sales-bi",
+   "title": "Proposal for sales performance dashboard job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Excel, DAX and many other technologies. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "DAX",
+    "SQL"
+   ],
+   "date": "2025-08-10",
+   "client_industry": "retail",
+   "outcome": "replied",
+   "category": "Sales performance dashboard",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-023",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "You need tells product managers whether a change really worked; I built exactly that for a ecommerce client. Standardised 25 experiments with power analysis. I used statistics, A/B testing, Python. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2026-02-04",
+   "client_industry": "ecommerce",
+   "outcome": "replied",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-024",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "churn-sql",
+   "title": "Proposal for subscription churn diagnostics job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Metabase, cohort analysis and many other technologies. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Postgres",
+    "Metabase"
+   ],
+   "date": "2025-12-05",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Subscription churn diagnostics",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-025",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Tableau, KPI design and many other technologies. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2024-06-10",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-026",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "You need a report on which teams lose people and why; I built exactly that for a hr client. Flagged two teams with 30% annual turnover. I used Power BI, SQL, statistics. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2024-06-25",
+   "client_industry": "hr",
+   "outcome": "ignored",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-027",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know KPI design, BigQuery and many other technologies. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2024-01-01",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-028",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Airbyte, Looker Studio and many other technologies. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2025-05-08",
+   "client_industry": "marketing",
+   "outcome": "ignored",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-029",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know SQL, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2024-10-06",
+   "client_industry": "ecommerce",
+   "outcome": "won",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-030",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know KPI design, SQL and many other technologies. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2026-09-27",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-031",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Excel, Power Query and many other technologies. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2025-01-25",
+   "client_industry": "finance",
+   "outcome": "ignored",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-032",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know BigQuery, KPI design and many other technologies. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2026-10-09",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-033",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "You need all advertising spend in one report; I built exactly that for a marketing client. Unified spend from 6 ad platforms. I used Airbyte, BigQuery, SQL. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2024-12-19",
+   "client_industry": "marketing",
+   "outcome": "won",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-034",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Excel, Power BI and many other technologies. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2025-08-21",
+   "client_industry": "hr",
+   "outcome": "ignored",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-035",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know BigQuery, SQL and many other technologies. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2026-06-25",
+   "client_industry": "marketing",
+   "outcome": "ignored",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-036",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "You need a spreadsheet that builds the monthly accounts pack itself; I built exactly that for a finance client. Month-end close cut by 2 days. I used Excel, VBA, Power Query. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2025-10-27",
+   "client_industry": "finance",
+   "outcome": "replied",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-037",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Power BI, statistics and many other technologies. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2025-10-26",
+   "client_industry": "hr",
+   "outcome": "ignored",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-038",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "churn-sql",
+   "title": "Proposal for subscription churn diagnostics job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know cohort analysis, Metabase and many other technologies. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Postgres",
+    "Metabase"
+   ],
+   "date": "2024-01-04",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Subscription churn diagnostics",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-039",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "survey-insights",
+   "title": "Proposal for customer survey analysis job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Python, sentiment analysis and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "pandas",
+    "NLP"
+   ],
+   "date": "2025-03-18",
+   "client_industry": "hospitality",
+   "outcome": "ignored",
+   "category": "Customer survey analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-040",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Power BI, SQL and many other technologies. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2024-10-18",
+   "client_industry": "hr",
+   "outcome": "ignored",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-041",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Power Query, VBA and many other technologies. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2024-05-08",
+   "client_industry": "finance",
+   "outcome": "ignored",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-042",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "You need all advertising spend in one report; I built exactly that for a marketing client. Unified spend from 6 ad platforms. I used Airbyte, BigQuery, SQL. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2026-01-15",
+   "client_industry": "marketing",
+   "outcome": "replied",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-043",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Looker Studio, Airbyte and many other technologies. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2026-10-08",
+   "client_industry": "marketing",
+   "outcome": "won",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-044",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "You need tells product managers whether a change really worked; I built exactly that for a ecommerce client. Standardised 25 experiments with power analysis. I used statistics, A/B testing, Python. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2026-01-05",
+   "client_industry": "ecommerce",
+   "outcome": "won",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-045",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "survey-insights",
+   "title": "Proposal for customer survey analysis job",
+   "text": "You need turned thousands of guest comments into a short list of fixes; I built exactly that for a hospitality client. Coded 9,000 free-text responses into 12 themes. I used Python, pandas, NLP. Happy to share details.",
+   "skills": [
+    "Python",
+    "pandas",
+    "NLP"
+   ],
+   "date": "2024-08-14",
+   "client_industry": "hospitality",
+   "outcome": "ignored",
+   "category": "Customer survey analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-046",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know SQL, Tableau and many other technologies. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2026-08-26",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-047",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Excel, statistics and many other technologies. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2024-10-06",
+   "client_industry": "hr",
+   "outcome": "ignored",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-048",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "You need all advertising spend in one report; I built exactly that for a marketing client. Unified spend from 6 ad platforms. I used Airbyte, BigQuery, SQL. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2025-05-06",
+   "client_industry": "marketing",
+   "outcome": "ignored",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-049",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know VBA, Power Query and many other technologies. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2024-06-27",
+   "client_industry": "finance",
+   "outcome": "ignored",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-050",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "churn-sql",
+   "title": "Proposal for subscription churn diagnostics job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Postgres, Metabase and many other technologies. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Postgres",
+    "Metabase"
+   ],
+   "date": "2026-04-10",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Subscription churn diagnostics",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-051",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "dbt-warehouse",
+   "title": "Proposal for analytics warehouse with dbt job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Snowflake, SQL and many other technologies. Happy to share details.",
+   "skills": [
+    "dbt",
+    "Snowflake",
+    "SQL"
+   ],
+   "date": "2024-11-19",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Analytics warehouse with dbt",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-052",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "dbt-warehouse",
+   "title": "Proposal for analytics warehouse with dbt job",
+   "text": "You need cleaned-up tables everyone reports from; I built exactly that for a saas client. Replaced 140 ad-hoc queries with 38 tested models. I used dbt, Snowflake, SQL. Happy to share details.",
+   "skills": [
+    "dbt",
+    "Snowflake",
+    "SQL"
+   ],
+   "date": "2024-01-04",
+   "client_industry": "saas",
+   "outcome": "won",
+   "category": "Analytics warehouse with dbt",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-053",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "You need tells product managers whether a change really worked; I built exactly that for a ecommerce client. Standardised 25 experiments with power analysis. I used statistics, A/B testing, Python. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2026-10-15",
+   "client_industry": "ecommerce",
+   "outcome": "replied",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-054",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know SQL, statistics and many other technologies. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2024-08-21",
+   "client_industry": "hr",
+   "outcome": "ignored",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-055",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "survey-insights",
+   "title": "Proposal for customer survey analysis job",
+   "text": "You need turned thousands of guest comments into a short list of fixes; I built exactly that for a hospitality client. Coded 9,000 free-text responses into 12 themes. I used Python, pandas, NLP. Happy to share details.",
+   "skills": [
+    "Python",
+    "pandas",
+    "NLP"
+   ],
+   "date": "2026-08-08",
+   "client_industry": "hospitality",
+   "outcome": "ignored",
+   "category": "Customer survey analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-056",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "cohort-retention",
+   "title": "Proposal for cohort retention analysis job",
+   "text": "You need showed when and why students stop logging in; I built exactly that for a edtech client. Found the week-2 drop that led to a new onboarding email. I used SQL, Python, pandas. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Python",
+    "pandas"
+   ],
+   "date": "2024-07-26",
+   "client_industry": "edtech",
+   "outcome": "won",
+   "category": "Cohort retention analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-057",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "You need screens showing late deliveries by depot; I built exactly that for a logistics client. On-time delivery visible per depot daily. I used Tableau, SQL, BigQuery. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2025-02-22",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-058",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "sales-bi",
+   "title": "Proposal for sales performance dashboard job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know SQL, Excel and many other technologies. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "DAX",
+    "SQL"
+   ],
+   "date": "2025-04-14",
+   "client_industry": "retail",
+   "outcome": "won",
+   "category": "Sales performance dashboard",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-059",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know SQL, Looker Studio and many other technologies. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2024-08-01",
+   "client_industry": "marketing",
+   "outcome": "replied",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-060",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "geo-analysis",
+   "title": "Proposal for store location analysis job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Python, QGIS and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "GeoPandas",
+    "QGIS"
+   ],
+   "date": "2026-10-15",
+   "client_industry": "retail",
+   "outcome": "ignored",
+   "category": "Store location analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-061",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "churn-sql",
+   "title": "Proposal for subscription churn diagnostics job",
+   "text": "You need which customers cancel and on what plan; I built exactly that for a saas client. Identified 3 plans driving 70% of churn. I used SQL, Postgres, Metabase. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Postgres",
+    "Metabase"
+   ],
+   "date": "2025-04-05",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Subscription churn diagnostics",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-062",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know BigQuery, KPI design and many other technologies. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2026-09-21",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-063",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know A/B testing, Python and many other technologies. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2026-07-05",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-064",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "churn-sql",
+   "title": "Proposal for subscription churn diagnostics job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know SQL, cohort analysis and many other technologies. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Postgres",
+    "Metabase"
+   ],
+   "date": "2026-04-13",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Subscription churn diagnostics",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-065",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "You need all advertising spend in one report; I built exactly that for a marketing client. Unified spend from 6 ad platforms. I used Airbyte, BigQuery, SQL. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2024-09-07",
+   "client_industry": "marketing",
+   "outcome": "replied",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-066",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know Looker Studio, Airbyte and many other technologies. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2026-02-16",
+   "client_industry": "marketing",
+   "outcome": "ignored",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-067",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Airflow, SQL and many other technologies. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2025-05-12",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-068",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "sales-bi",
+   "title": "Proposal for sales performance dashboard job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Excel, DAX and many other technologies. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "DAX",
+    "SQL"
+   ],
+   "date": "2024-01-01",
+   "client_industry": "retail",
+   "outcome": "ignored",
+   "category": "Sales performance dashboard",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-069",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "You need a spreadsheet that builds the monthly accounts pack itself; I built exactly that for a finance client. Month-end close cut by 2 days. I used Excel, VBA, Power Query. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2025-05-26",
+   "client_industry": "finance",
+   "outcome": "replied",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-070",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "survey-insights",
+   "title": "Proposal for customer survey analysis job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know NLP, pandas and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "pandas",
+    "NLP"
+   ],
+   "date": "2026-02-17",
+   "client_industry": "hospitality",
+   "outcome": "ignored",
+   "category": "Customer survey analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-071",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know SQL, Airflow and many other technologies. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2025-06-04",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-072",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "geo-analysis",
+   "title": "Proposal for store location analysis job",
+   "text": "You need maps that show where a new shop should open; I built exactly that for a retail client. Shortlisted 4 sites later approved by the board. I used Python, GeoPandas, QGIS. Happy to share details.",
+   "skills": [
+    "Python",
+    "GeoPandas",
+    "QGIS"
+   ],
+   "date": "2025-07-06",
+   "client_industry": "retail",
+   "outcome": "won",
+   "category": "Store location analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-073",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know dbt, Airflow and many other technologies. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2026-06-07",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-074",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Power BI, SQL and many other technologies. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2024-08-09",
+   "client_industry": "hr",
+   "outcome": "ignored",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-075",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "You need automatic checks that warn when data looks wrong; I built exactly that for a fintech client. Caught 17 broken loads before reports went out. I used Great Expectations, dbt, SQL. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2026-07-15",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-076",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "You need a spreadsheet that builds the monthly accounts pack itself; I built exactly that for a finance client. Month-end close cut by 2 days. I used Excel, VBA, Power Query. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2025-01-20",
+   "client_industry": "finance",
+   "outcome": "won",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-077",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "You need tells product managers whether a change really worked; I built exactly that for a ecommerce client. Standardised 25 experiments with power analysis. I used statistics, A/B testing, Python. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2026-08-28",
+   "client_industry": "ecommerce",
+   "outcome": "won",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-078",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "You need all advertising spend in one report; I built exactly that for a marketing client. Unified spend from 6 ad platforms. I used Airbyte, BigQuery, SQL. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2026-12-22",
+   "client_industry": "marketing",
+   "outcome": "replied",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-079",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "dbt-warehouse",
+   "title": "Proposal for analytics warehouse with dbt job",
+   "text": "You need cleaned-up tables everyone reports from; I built exactly that for a saas client. Replaced 140 ad-hoc queries with 38 tested models. I used dbt, Snowflake, SQL. Happy to share details.",
+   "skills": [
+    "dbt",
+    "Snowflake",
+    "SQL"
+   ],
+   "date": "2024-04-22",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Analytics warehouse with dbt",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-080",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "You need screens showing late deliveries by depot; I built exactly that for a logistics client. On-time delivery visible per depot daily. I used Tableau, SQL, BigQuery. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2025-06-02",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-081",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "cohort-retention",
+   "title": "Proposal for cohort retention analysis job",
+   "text": "You need showed when and why students stop logging in; I built exactly that for a edtech client. Found the week-2 drop that led to a new onboarding email. I used SQL, Python, pandas. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Python",
+    "pandas"
+   ],
+   "date": "2024-12-20",
+   "client_industry": "edtech",
+   "outcome": "replied",
+   "category": "Cohort retention analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-082",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "You need all advertising spend in one report; I built exactly that for a marketing client. Unified spend from 6 ad platforms. I used Airbyte, BigQuery, SQL. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2025-11-06",
+   "client_industry": "marketing",
+   "outcome": "ignored",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-083",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "You need a report on which teams lose people and why; I built exactly that for a hr client. Flagged two teams with 30% annual turnover. I used Power BI, SQL, statistics. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2024-10-16",
+   "client_industry": "hr",
+   "outcome": "won",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-084",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "cohort-retention",
+   "title": "Proposal for cohort retention analysis job",
+   "text": "You need showed when and why students stop logging in; I built exactly that for a edtech client. Found the week-2 drop that led to a new onboarding email. I used SQL, Python, pandas. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Python",
+    "pandas"
+   ],
+   "date": "2026-06-25",
+   "client_industry": "edtech",
+   "outcome": "replied",
+   "category": "Cohort retention analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-085",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know SQL, BigQuery and many other technologies. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2024-09-10",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-086",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "sales-bi",
+   "title": "Proposal for sales performance dashboard job",
+   "text": "You need one page the sales director opens every Monday; I built exactly that for a retail client. Weekly reporting time dropped from 6 hours to 20 minutes. I used Power BI, DAX, SQL. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "DAX",
+    "SQL"
+   ],
+   "date": "2026-07-03",
+   "client_industry": "retail",
+   "outcome": "replied",
+   "category": "Sales performance dashboard",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-087",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "You need all advertising spend in one report; I built exactly that for a marketing client. Unified spend from 6 ad platforms. I used Airbyte, BigQuery, SQL. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2024-02-04",
+   "client_industry": "marketing",
+   "outcome": "replied",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-088",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Airbyte, BigQuery and many other technologies. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2024-04-14",
+   "client_industry": "marketing",
+   "outcome": "ignored",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-089",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Tableau, BigQuery and many other technologies. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2024-03-01",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-090",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "You need automatic checks that warn when data looks wrong; I built exactly that for a fintech client. Caught 17 broken loads before reports went out. I used Great Expectations, dbt, SQL. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2025-01-05",
+   "client_industry": "fintech",
+   "outcome": "won",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-091",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know SQL, dbt and many other technologies. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2026-02-28",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-092",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "dbt-warehouse",
+   "title": "Proposal for analytics warehouse with dbt job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Snowflake, SQL and many other technologies. Happy to share details.",
+   "skills": [
+    "dbt",
+    "Snowflake",
+    "SQL"
+   ],
+   "date": "2026-07-17",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Analytics warehouse with dbt",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-093",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "You need screens showing late deliveries by depot; I built exactly that for a logistics client. On-time delivery visible per depot daily. I used Tableau, SQL, BigQuery. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2025-04-25",
+   "client_industry": "logistics",
+   "outcome": "won",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-094",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Tableau, SQL and many other technologies. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2026-11-23",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-095",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know GA4, Looker Studio and many other technologies. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2025-01-16",
+   "client_industry": "marketing",
+   "outcome": "ignored",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-096",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Power Query, VBA and many other technologies. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2026-04-23",
+   "client_industry": "finance",
+   "outcome": "won",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-097",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know BigQuery, SQL and many other technologies. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2026-01-10",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-098",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "You need a report on which teams lose people and why; I built exactly that for a hr client. Flagged two teams with 30% annual turnover. I used Power BI, SQL, statistics. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2024-10-02",
+   "client_industry": "hr",
+   "outcome": "ignored",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-099",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know BigQuery, SQL and many other technologies. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2025-12-10",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-100",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "You need tells product managers whether a change really worked; I built exactly that for a ecommerce client. Standardised 25 experiments with power analysis. I used statistics, A/B testing, Python. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2024-07-13",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-101",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "churn-sql",
+   "title": "Proposal for subscription churn diagnostics job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know SQL, cohort analysis and many other technologies. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Postgres",
+    "Metabase"
+   ],
+   "date": "2026-08-19",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Subscription churn diagnostics",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-102",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know KPI design, BigQuery and many other technologies. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2025-01-02",
+   "client_industry": "logistics",
+   "outcome": "ignored",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-103",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "dbt-warehouse",
+   "title": "Proposal for analytics warehouse with dbt job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know SQL, Snowflake and many other technologies. Happy to share details.",
+   "skills": [
+    "dbt",
+    "Snowflake",
+    "SQL"
+   ],
+   "date": "2025-03-13",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Analytics warehouse with dbt",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-104",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "churn-sql",
+   "title": "Proposal for subscription churn diagnostics job",
+   "text": "You need which customers cancel and on what plan; I built exactly that for a saas client. Identified 3 plans driving 70% of churn. I used SQL, Postgres, Metabase. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Postgres",
+    "Metabase"
+   ],
+   "date": "2025-11-21",
+   "client_industry": "saas",
+   "outcome": "won",
+   "category": "Subscription churn diagnostics",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-105",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "dbt-warehouse",
+   "title": "Proposal for analytics warehouse with dbt job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know SQL, Snowflake and many other technologies. Happy to share details.",
+   "skills": [
+    "dbt",
+    "Snowflake",
+    "SQL"
+   ],
+   "date": "2026-06-08",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Analytics warehouse with dbt",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-106",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "cohort-retention",
+   "title": "Proposal for cohort retention analysis job",
+   "text": "You need showed when and why students stop logging in; I built exactly that for a edtech client. Found the week-2 drop that led to a new onboarding email. I used SQL, Python, pandas. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Python",
+    "pandas"
+   ],
+   "date": "2026-12-18",
+   "client_industry": "edtech",
+   "outcome": "replied",
+   "category": "Cohort retention analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-107",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "dbt-warehouse",
+   "title": "Proposal for analytics warehouse with dbt job",
+   "text": "You need cleaned-up tables everyone reports from; I built exactly that for a saas client. Replaced 140 ad-hoc queries with 38 tested models. I used dbt, Snowflake, SQL. Happy to share details.",
+   "skills": [
+    "dbt",
+    "Snowflake",
+    "SQL"
+   ],
+   "date": "2026-07-14",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Analytics warehouse with dbt",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-108",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "You need automatic checks that warn when data looks wrong; I built exactly that for a fintech client. Caught 17 broken loads before reports went out. I used Great Expectations, dbt, SQL. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2025-01-25",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-109",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "You need screens showing late deliveries by depot; I built exactly that for a logistics client. On-time delivery visible per depot daily. I used Tableau, SQL, BigQuery. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2026-01-05",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-110",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Power Query, financial modeling and many other technologies. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2025-11-10",
+   "client_industry": "finance",
+   "outcome": "ignored",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-111",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "dbt-warehouse",
+   "title": "Proposal for analytics warehouse with dbt job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Git, dbt and many other technologies. Happy to share details.",
+   "skills": [
+    "dbt",
+    "Snowflake",
+    "SQL"
+   ],
+   "date": "2024-06-24",
+   "client_industry": "saas",
+   "outcome": "replied",
+   "category": "Analytics warehouse with dbt",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-112",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "churn-sql",
+   "title": "Proposal for subscription churn diagnostics job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know cohort analysis, Postgres and many other technologies. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Postgres",
+    "Metabase"
+   ],
+   "date": "2026-12-03",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Subscription churn diagnostics",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-113",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know dbt, Airflow and many other technologies. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2026-03-07",
+   "client_industry": "fintech",
+   "outcome": "replied",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-114",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know SQL, statistics and many other technologies. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2026-04-15",
+   "client_industry": "hr",
+   "outcome": "ignored",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-115",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "You need a spreadsheet that builds the monthly accounts pack itself; I built exactly that for a finance client. Month-end close cut by 2 days. I used Excel, VBA, Power Query. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2024-12-24",
+   "client_industry": "finance",
+   "outcome": "ignored",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-116",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "You need tells product managers whether a change really worked; I built exactly that for a ecommerce client. Standardised 25 experiments with power analysis. I used statistics, A/B testing, Python. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2024-11-03",
+   "client_industry": "ecommerce",
+   "outcome": "won",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-117",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know GA4, Airbyte and many other technologies. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2026-09-12",
+   "client_industry": "marketing",
+   "outcome": "ignored",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-118",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "You need a report on which teams lose people and why; I built exactly that for a hr client. Flagged two teams with 30% annual turnover. I used Power BI, SQL, statistics. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2026-06-21",
+   "client_industry": "hr",
+   "outcome": "ignored",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-119",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "You need a spreadsheet that builds the monthly accounts pack itself; I built exactly that for a finance client. Month-end close cut by 2 days. I used Excel, VBA, Power Query. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2024-08-01",
+   "client_industry": "finance",
+   "outcome": "replied",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-120",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "Hello, I have read your job post and I am the perfect fit. I know statistics, SQL and many other technologies. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2025-11-12",
+   "client_industry": "hr",
+   "outcome": "ignored",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-121",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "You need tells product managers whether a change really worked; I built exactly that for a ecommerce client. Standardised 25 experiments with power analysis. I used statistics, A/B testing, Python. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2025-06-19",
+   "client_industry": "ecommerce",
+   "outcome": "won",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-122",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "sales-bi",
+   "title": "Proposal for sales performance dashboard job",
+   "text": "You need one page the sales director opens every Monday; I built exactly that for a retail client. Weekly reporting time dropped from 6 hours to 20 minutes. I used Power BI, DAX, SQL. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "DAX",
+    "SQL"
+   ],
+   "date": "2026-06-02",
+   "client_industry": "retail",
+   "outcome": "replied",
+   "category": "Sales performance dashboard",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-123",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "tableau-ops",
+   "title": "Proposal for operations kpi dashboards job",
+   "text": "You need screens showing late deliveries by depot; I built exactly that for a logistics client. On-time delivery visible per depot daily. I used Tableau, SQL, BigQuery. Happy to share details.",
+   "skills": [
+    "Tableau",
+    "SQL",
+    "BigQuery"
+   ],
+   "date": "2024-12-06",
+   "client_industry": "logistics",
+   "outcome": "replied",
+   "category": "Operations KPI dashboards",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-124",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "cohort-retention",
+   "title": "Proposal for cohort retention analysis job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know SQL, pandas and many other technologies. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Python",
+    "pandas"
+   ],
+   "date": "2024-11-07",
+   "client_industry": "edtech",
+   "outcome": "ignored",
+   "category": "Cohort retention analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-125",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "You need all advertising spend in one report; I built exactly that for a marketing client. Unified spend from 6 ad platforms. I used Airbyte, BigQuery, SQL. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2024-08-12",
+   "client_industry": "marketing",
+   "outcome": "replied",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-126",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know SQL, dbt and many other technologies. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2025-01-07",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-127",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "churn-sql",
+   "title": "Proposal for subscription churn diagnostics job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Metabase, Postgres and many other technologies. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Postgres",
+    "Metabase"
+   ],
+   "date": "2025-10-02",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Subscription churn diagnostics",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-128",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "You need a spreadsheet that builds the monthly accounts pack itself; I built exactly that for a finance client. Month-end close cut by 2 days. I used Excel, VBA, Power Query. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2026-09-14",
+   "client_industry": "finance",
+   "outcome": "won",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-129",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "cohort-retention",
+   "title": "Proposal for cohort retention analysis job",
+   "text": "You need showed when and why students stop logging in; I built exactly that for a edtech client. Found the week-2 drop that led to a new onboarding email. I used SQL, Python, pandas. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Python",
+    "pandas"
+   ],
+   "date": "2025-01-25",
+   "client_industry": "edtech",
+   "outcome": "replied",
+   "category": "Cohort retention analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-130",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "You need automatic checks that warn when data looks wrong; I built exactly that for a fintech client. Caught 17 broken loads before reports went out. I used Great Expectations, dbt, SQL. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2024-11-02",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-131",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "survey-insights",
+   "title": "Proposal for customer survey analysis job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know sentiment analysis, Excel and many other technologies. Happy to share details.",
+   "skills": [
+    "Python",
+    "pandas",
+    "NLP"
+   ],
+   "date": "2024-09-28",
+   "client_industry": "hospitality",
+   "outcome": "ignored",
+   "category": "Customer survey analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-132",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "You need tells product managers whether a change really worked; I built exactly that for a ecommerce client. Standardised 25 experiments with power analysis. I used statistics, A/B testing, Python. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2024-02-14",
+   "client_industry": "ecommerce",
+   "outcome": "ignored",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-133",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "dbt-warehouse",
+   "title": "Proposal for analytics warehouse with dbt job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know dbt, Git and many other technologies. Happy to share details.",
+   "skills": [
+    "dbt",
+    "Snowflake",
+    "SQL"
+   ],
+   "date": "2024-09-02",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Analytics warehouse with dbt",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-134",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "You need a report on which teams lose people and why; I built exactly that for a hr client. Flagged two teams with 30% annual turnover. I used Power BI, SQL, statistics. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2025-01-07",
+   "client_industry": "hr",
+   "outcome": "won",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-135",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "survey-insights",
+   "title": "Proposal for customer survey analysis job",
+   "text": "You need turned thousands of guest comments into a short list of fixes; I built exactly that for a hospitality client. Coded 9,000 free-text responses into 12 themes. I used Python, pandas, NLP. Happy to share details.",
+   "skills": [
+    "Python",
+    "pandas",
+    "NLP"
+   ],
+   "date": "2024-03-23",
+   "client_industry": "hospitality",
+   "outcome": "ignored",
+   "category": "Customer survey analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-136",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "cohort-retention",
+   "title": "Proposal for cohort retention analysis job",
+   "text": "You need showed when and why students stop logging in; I built exactly that for a edtech client. Found the week-2 drop that led to a new onboarding email. I used SQL, Python, pandas. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Python",
+    "pandas"
+   ],
+   "date": "2025-04-25",
+   "client_industry": "edtech",
+   "outcome": "ignored",
+   "category": "Cohort retention analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-137",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "You need a report on which teams lose people and why; I built exactly that for a hr client. Flagged two teams with 30% annual turnover. I used Power BI, SQL, statistics. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2025-04-20",
+   "client_industry": "hr",
+   "outcome": "replied",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-138",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "churn-sql",
+   "title": "Proposal for subscription churn diagnostics job",
+   "text": "You need which customers cancel and on what plan; I built exactly that for a saas client. Identified 3 plans driving 70% of churn. I used SQL, Postgres, Metabase. Happy to share details.",
+   "skills": [
+    "SQL",
+    "Postgres",
+    "Metabase"
+   ],
+   "date": "2026-02-03",
+   "client_industry": "saas",
+   "outcome": "won",
+   "category": "Subscription churn diagnostics",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-139",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "dbt-warehouse",
+   "title": "Proposal for analytics warehouse with dbt job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Snowflake, Git and many other technologies. Happy to share details.",
+   "skills": [
+    "dbt",
+    "Snowflake",
+    "SQL"
+   ],
+   "date": "2024-11-04",
+   "client_industry": "saas",
+   "outcome": "ignored",
+   "category": "Analytics warehouse with dbt",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-140",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "etl-airbyte",
+   "title": "Proposal for marketing data pipeline job",
+   "text": "You need all advertising spend in one report; I built exactly that for a marketing client. Unified spend from 6 ad platforms. I used Airbyte, BigQuery, SQL. Happy to share details.",
+   "skills": [
+    "Airbyte",
+    "BigQuery",
+    "SQL"
+   ],
+   "date": "2024-08-01",
+   "client_industry": "marketing",
+   "outcome": "ignored",
+   "category": "Marketing data pipeline",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-141",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "You need a spreadsheet that builds the monthly accounts pack itself; I built exactly that for a finance client. Month-end close cut by 2 days. I used Excel, VBA, Power Query. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2026-03-15",
+   "client_industry": "finance",
+   "outcome": "replied",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-142",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "excel-model",
+   "title": "Proposal for financial model automation job",
+   "text": "You need a spreadsheet that builds the monthly accounts pack itself; I built exactly that for a finance client. Month-end close cut by 2 days. I used Excel, VBA, Power Query. Happy to share details.",
+   "skills": [
+    "Excel",
+    "VBA",
+    "Power Query"
+   ],
+   "date": "2024-10-22",
+   "client_industry": "finance",
+   "outcome": "replied",
+   "category": "Financial model automation",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-143",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "sales-bi",
+   "title": "Proposal for sales performance dashboard job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know SQL, Excel and many other technologies. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "DAX",
+    "SQL"
+   ],
+   "date": "2024-04-02",
+   "client_industry": "retail",
+   "outcome": "ignored",
+   "category": "Sales performance dashboard",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-144",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "ab-test",
+   "title": "Proposal for a/b test analysis framework job",
+   "text": "You need tells product managers whether a change really worked; I built exactly that for a ecommerce client. Standardised 25 experiments with power analysis. I used statistics, A/B testing, Python. Happy to share details.",
+   "skills": [
+    "statistics",
+    "A/B testing",
+    "Python"
+   ],
+   "date": "2025-01-09",
+   "client_industry": "ecommerce",
+   "outcome": "won",
+   "category": "A/B test analysis framework",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-145",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "Hi there! I am a hardworking expert ready to start now. I know Airflow, dbt and many other technologies. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2025-08-23",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-146",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "data-quality",
+   "title": "Proposal for data quality monitoring job",
+   "text": "Dear Sir/Madam, I am passionate about this job. I know Great Expectations, Airflow and many other technologies. Happy to share details.",
+   "skills": [
+    "Great Expectations",
+    "dbt",
+    "SQL"
+   ],
+   "date": "2024-08-20",
+   "client_industry": "fintech",
+   "outcome": "ignored",
+   "category": "Data quality monitoring",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-147",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "hr-analytics",
+   "title": "Proposal for workforce attrition report job",
+   "text": "You need a report on which teams lose people and why; I built exactly that for a hr client. Flagged two teams with 30% annual turnover. I used Power BI, SQL, statistics. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "SQL",
+    "statistics"
+   ],
+   "date": "2026-10-08",
+   "client_industry": "hr",
+   "outcome": "won",
+   "category": "Workforce attrition report",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-148",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "survey-insights",
+   "title": "Proposal for customer survey analysis job",
+   "text": "You need turned thousands of guest comments into a short list of fixes; I built exactly that for a hospitality client. Coded 9,000 free-text responses into 12 themes. I used Python, pandas, NLP. Happy to share details.",
+   "skills": [
+    "Python",
+    "pandas",
+    "NLP"
+   ],
+   "date": "2026-09-21",
+   "client_industry": "hospitality",
+   "outcome": "won",
+   "category": "Customer survey analysis",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  },
+  {
+   "id": "data_analyst-prop-149",
+   "persona": "data_analyst",
+   "type": "past_proposal",
+   "project": "sales-bi",
+   "title": "Proposal for sales performance dashboard job",
+   "text": "You need one page the sales director opens every Monday; I built exactly that for a retail client. Weekly reporting time dropped from 6 hours to 20 minutes. I used Power BI, DAX, SQL. Happy to share details.",
+   "skills": [
+    "Power BI",
+    "DAX",
+    "SQL"
+   ],
+   "date": "2025-10-13",
+   "client_industry": "retail",
+   "outcome": "won",
+   "category": "Sales performance dashboard",
+   "source": "data/personas/data_analyst/past_proposals.jsonl"
+  }
+ ]
+}

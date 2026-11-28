@@ -1,0 +1,151 @@
+item,job_id,proposal,human_score
+1,job-0200,"You need cleaned-up tables everyone reports from. I built exactly that for a saas client (Analytics warehouse with dbt): Replaced 140 ad-hoc queries with 38 tested models [data_analyst-case-dbt-warehouse].
+
+My dbt-warehouse repo shows the Git, Snowflake, dbt side [data_analyst-readme-dbt-warehouse].
+
+Plan: a short scoping call, a first working version in 4 days, then weekly increments with tests and handover notes. I would deliver this for $1000 within 14 days. Could we do a 15-minute call to confirm scope?",
+2,job-0105,"You need kept the sales system and the website in sync. I built a site where students buy and watch courses for a edtech client (Course platform): Sold 1,300 course seats in launch quarter [fullstack-case-lms-portal].
+
+CRM and payment integrations: synced 50k contacts nightly without loss, using HubSpot API, Stripe, webhooks [fullstack-case-crm-integr]. Multi-tenant SaaS dashboard: onboarded 35 customer workspaces in 2 months, using Postgres, React [fullstack-case-saas-dash]. My lms-portal repo shows the AWS S3 side [fullstack-readme-lms-portal]. That client rated the work 4.6 stars [fullstack-review-saas-dash].
+
+Plan: a short scoping call, a first working version in 10 days, then weekly increments with tests and handover notes. I would deliver this for $1800 within 30 days. Could we do a 15-minute call to confirm scope?",
+3,job-0008,"You need a model that tells the retention team which subscribers are about to leave. I built a system that reads scanned invoices and fills the accounting form for a fintech client (Invoice extraction pipeline): Field-level F1 of 0.93 on 4,000 vendor invoices [ai_ml-case-invoice-ocr].
+
+Book recommendation engine: raised click-through on recommendations by 9%, using Python [ai_ml-case-recsys-books]. Card fraud scoring: flagged 71% of fraud at 0.5% false-positive rate, using XGBoost [ai_ml-case-fraud-graph]. My churn-lab repo shows the classification side [ai_ml-readme-churn-lab].
+
+Plan: a short scoping call, a first working version in 3 days, then weekly increments with tests and handover notes. I would deliver this for $1130 within 7 days. Could we do a 15-minute call to confirm scope?",
+4,job-0073,"You need online booking with reminders sent in the background. I built exactly that for a healthcare client (Clinic appointment booking): Cut no-shows by 22% with automatic SMS reminders [fullstack-case-clinic-book].
+
+Multi-tenant SaaS dashboard: onboarded 35 customer workspaces in 2 months, using Postgres [fullstack-case-saas-dash]. Realtime support chat: handled 2,000 concurrent chats on one instance, using Redis [fullstack-case-realtime-chat]. My clinic-book repo shows the Celery side [fullstack-readme-clinic-book]. That client rated the work 4.6 stars [fullstack-review-clinic-book].
+
+Plan: a short scoping call, a first working version in 7 days, then weekly increments with tests and handover notes. I would deliver this for $1530 within 21 days. Could we do a 15-minute call to confirm scope?",
+5,job-0092,"You need automatic browser tests that run before every release. I built exactly that for a fintech client (Test automation suite): Cut regression bugs reaching production by 60% [fullstack-case-e2e-tests].
+
+My e2e-tests repo shows the GitHub Actions, Jest, Playwright side [fullstack-readme-e2e-tests]. That client rated the work 5.0 stars [fullstack-review-e2e-tests].
+
+Plan: a short scoping call, a first working version in 15 days, then weekly increments with tests and handover notes. I would deliver this for $920 within 45 days. Could we do a 15-minute call to confirm scope?",
+6,job-0016,"You need a camera system that spots scratched parts before they ship. I built a system that reads scanned invoices and fills the accounting form for a fintech client (Invoice extraction pipeline): Field-level F1 of 0.93 on 4,000 vendor invoices [ai_ml-case-invoice-ocr].
+
+Book recommendation engine: raised click-through on recommendations by 9%, using Python [ai_ml-case-recsys-books]. Defect detection on assembly line: detected 97% of scratches at 30 fps on an edge box, using YOLO, computer vision [ai_ml-case-cv-defects]. That client rated the work 4.6 stars [ai_ml-review-cv-defects].
+
+Plan: a short scoping call, a first working version in 4 days, then weekly increments with tests and handover notes. I would deliver this for $1350 within 14 days. Could we do a 15-minute call to confirm scope?",
+7,job-0145,"Your post asks for looking for someone smart to improve our process. I built a spreadsheet that builds the monthly accounts pack itself for a finance client (Financial model automation): Month-end close cut by 2 days [data_analyst-case-excel-model].
+
+Sales performance dashboard: weekly reporting time dropped from 6 hours to 20 minutes, using Excel, Power BI, SQL [data_analyst-case-sales-bi]. That client rated the work 4.6 stars [data_analyst-review-sales-bi].
+
+Plan: a short scoping call, a first working version in 4 days, then weekly increments with tests and handover notes. I would deliver this for $1040 within 14 days. Could we do a 15-minute call to confirm scope?",
+8,job-0140,"Your post asks for looking for someone smart to improve our process. I built a site where students buy and watch courses for a edtech client (Course platform): Sold 1,300 course seats in launch quarter [fullstack-case-lms-portal].
+
+Clinic appointment booking: cut no-shows by 22% with automatic SMS reminders, using Django [fullstack-case-clinic-book]. Realtime support chat: handled 2,000 concurrent chats on one instance, using React [fullstack-case-realtime-chat]. My lms-portal repo shows the AWS S3 side [fullstack-readme-lms-portal]. That client rated the work 4.6 stars [fullstack-review-clinic-book].
+
+Plan: a short scoping call, a first working version in 15 days, then weekly increments with tests and handover notes. I would deliver this for $2440 within 45 days. Could we do a 15-minute call to confirm scope?",
+9,job-0046,"Your post asks for looking for someone smart to improve our ai. I built a support bot that answers from the company's own docs and shows where each answer came from for a saas client (RAG helpdesk assistant): Answered 62% of tier-1 tickets with cited sources, latency under 2 s [ai_ml-case-rag-helpdesk].
+
+Invoice extraction pipeline: field-level F1 of 0.93 on 4,000 vendor invoices, using Python [ai_ml-case-invoice-ocr]. My rag-helpdesk repo shows the FastAPI, Pinecone side [ai_ml-readme-rag-helpdesk]. That client rated the work 4.8 stars [ai_ml-review-rag-helpdesk].
+
+Plan: a short scoping call, a first working version in 7 days, then weekly increments with tests and handover notes. I would deliver this for $849 within 21 days. Could we do a 15-minute call to confirm scope?",
+10,job-0028,"You need a chat assistant that checks listings and books property viewings. I built a system that reads scanned invoices and fills the accounting form for a fintech client (Invoice extraction pipeline): Field-level F1 of 0.93 on 4,000 vendor invoices [ai_ml-case-invoice-ocr].
+
+Book recommendation engine: raised click-through on recommendations by 9%, using Python [ai_ml-case-recsys-books]. Tool-using sales agent: booked 120 viewings in the pilot month, using agents, tool calling [ai_ml-case-chat-agent]. That client rated the work 5.0 stars [ai_ml-review-chat-agent].
+
+Plan: a short scoping call, a first working version in 3 days, then weekly increments with tests and handover notes. I would deliver this for $1090 within 7 days. Could we do a 15-minute call to confirm scope?",
+11,job-0175,"Your post asks for looking for someone smart to improve our ai. I built one page the sales director opens every Monday for a retail client (Sales performance dashboard): Weekly reporting time dropped from 6 hours to 20 minutes [data_analyst-case-sales-bi].
+
+Subscription churn diagnostics: identified 3 plans driving 70% of churn, using SQL [data_analyst-case-churn-sql]. Workforce attrition report: flagged two teams with 30% annual turnover, using Power BI, statistics [data_analyst-case-hr-analytics]. That client rated the work 4.6 stars [data_analyst-review-sales-bi].
+
+Plan: a short scoping call, a first working version in 10 days, then weekly increments with tests and handover notes. I would deliver this for $1590 within 30 days. Could we do a 15-minute call to confirm scope?",
+12,job-0003,"You need weekly predictions of how much of each product each shop will sell. I built exactly that for a retail client (Retail demand forecasting): Reduced stock-outs by 11% across 40 stores [ai_ml-case-forecast-retail].
+
+Invoice extraction pipeline: field-level F1 of 0.93 on 4,000 vendor invoices, using Python [ai_ml-case-invoice-ocr]. My forecast-retail repo shows the Prophet, pandas side [ai_ml-readme-forecast-retail]. That client rated the work 5.0 stars [ai_ml-review-forecast-retail].
+
+Plan: a short scoping call, a first working version in 10 days, then weekly increments with tests and handover notes. I would deliver this for $2160 within 30 days. Could we do a 15-minute call to confirm scope?",
+13,job-0087,"You need a site where students buy and watch courses. I built exactly that for a edtech client (Course platform): Sold 1,300 course seats in launch quarter [fullstack-case-lms-portal].
+
+Clinic appointment booking: cut no-shows by 22% with automatic SMS reminders, using Django [fullstack-case-clinic-book]. Headless e-commerce storefront: lifted mobile conversion by 14% after the rebuild, using Stripe [fullstack-case-shop-next]. My lms-portal repo shows the AWS S3 side [fullstack-readme-lms-portal]. That client rated the work 4.6 stars [fullstack-review-clinic-book].
+
+Plan: a short scoping call, a first working version in 10 days, then weekly increments with tests and handover notes. I would deliver this for $1820 within 30 days. Could we do a 15-minute call to confirm scope?",
+14,job-0009,"You need a risk score for each card payment. I built exactly that for a fintech client (Card fraud scoring): Flagged 71% of fraud at 0.5% false-positive rate [ai_ml-case-fraud-graph].
+
+Telecom churn prediction: cut false negatives on the retention list by 18% using gradient boosting and calibrated thresholds, using XGBoost [ai_ml-case-churn-lab]. My fraud-graph repo shows the SQL, anomaly detection side [ai_ml-readme-fraud-graph].
+
+Plan: a short scoping call, a first working version in 4 days, then weekly increments with tests and handover notes. I would deliver this for $1360 within 14 days. Could we do a 15-minute call to confirm scope?",
+15,job-0025,"You need a camera system that spots scratched parts before they ship. I built a scheduled job that retrains and registers models every week for a insurance client (Model training pipeline on Airflow): Cut retraining time from 2 days to 3 hours [ai_ml-case-mlops-pipe].
+
+Defect detection on assembly line: detected 97% of scratches at 30 fps on an edge box, using ONNX, PyTorch, Python [ai_ml-case-cv-defects]. My mlops-pipe repo shows the AWS, MLOps side [ai_ml-readme-mlops-pipe].
+
+Plan: a short scoping call, a first working version in 4 days, then weekly increments with tests and handover notes. I would deliver this for $1350 within 14 days. Could we do a 15-minute call to confirm scope?",
+16,job-0052,"You need a camera system that spots scratched parts before they ship. I built exactly that for a manufacturing client (Defect detection on assembly line): Detected 97% of scratches at 30 fps on an edge box [ai_ml-case-cv-defects].
+
+Invoice extraction pipeline: field-level F1 of 0.93 on 4,000 vendor invoices, using PyTorch [ai_ml-case-invoice-ocr]. My cv-defects repo shows the ONNX, computer vision side [ai_ml-readme-cv-defects]. That client rated the work 4.6 stars [ai_ml-review-cv-defects].
+
+Plan: a short scoping call, a first working version in 15 days, then weekly increments with tests and handover notes. I would deliver this for $1700 within 45 days. Could we do a 15-minute call to confirm scope?",
+17,job-0147,"You need screens showing late deliveries by depot. I built exactly that for a logistics client (Operations KPI dashboards): On-time delivery visible per depot daily [data_analyst-case-tableau-ops].
+
+Subscription churn diagnostics: identified 3 plans driving 70% of churn, using SQL [data_analyst-case-churn-sql]. My tableau-ops repo shows the BigQuery, Tableau side [data_analyst-readme-tableau-ops]. That client rated the work 5.0 stars [data_analyst-review-cohort-retention].
+
+Plan: a short scoping call, a first working version in 3 days, then weekly increments with tests and handover notes. I would deliver this for $730 within 7 days. Could we do a 15-minute call to confirm scope?",
+18,job-0128,"Your post asks for looking for someone smart to improve our website. I built one API that the mobile app and partners call for a logistics client (REST and GraphQL API layer): Reduced p95 API latency from 900 ms to 180 ms [fullstack-case-api-gateway].
+
+Single sign-on integration: replaced 4 separate logins with one, using Node.js, OAuth2, TypeScript [fullstack-case-auth-sso]. That client rated the work 4.6 stars [fullstack-review-api-gateway].
+
+Plan: a short scoping call, a first working version in 15 days, then weekly increments with tests and handover notes. I would deliver this for $2450 within 45 days. Could we do a 15-minute call to confirm scope?",
+19,job-0096,"You need made a slow booking site load fast on phones. I built exactly that for a travel client (Web performance overhaul): LCP improved from 4.1 s to 1.6 s [fullstack-case-perf-audit].
+
+My perf-audit repo shows the CDN, Core Web Vitals, Webpack side [fullstack-readme-perf-audit]. That client rated the work 5.0 stars [fullstack-review-perf-audit].
+
+Plan: a short scoping call, a first working version in 4 days, then weekly increments with tests and handover notes. I would deliver this for $1200 within 14 days. Could we do a 15-minute call to confirm scope?",
+20,job-0161,"You need tells product managers whether a change really worked. I built exactly that for a ecommerce client (A/B test analysis framework): Standardised 25 experiments with power analysis [data_analyst-case-ab-test].
+
+Financial model automation: month-end close cut by 2 days, using Excel, VBA, financial modeling [data_analyst-case-excel-model]. Subscription churn diagnostics: identified 3 plans driving 70% of churn, using SQL [data_analyst-case-churn-sql]. My ab-test repo shows the A/B testing, SciPy side [data_analyst-readme-ab-test]. That client rated the work 5.0 stars [data_analyst-review-ab-test].
+
+Plan: a short scoping call, a first working version in 15 days, then weekly increments with tests and handover notes. I would deliver this for $2030 within 45 days. Could we do a 15-minute call to confirm scope?",
+21,job-0010,"You need personalised 'readers also liked' suggestions on a bookshop. I built exactly that for a ecommerce client (Book recommendation engine): Raised click-through on recommendations by 9% [ai_ml-case-recsys-books].
+
+My recsys-books repo shows the Redis, implicit feedback, recommender systems side [ai_ml-readme-recsys-books]. That client rated the work 5.0 stars [ai_ml-review-recsys-books].
+
+Plan: a short scoping call, a first working version in 15 days, then weekly increments with tests and handover notes. I would deliver this for $2330 within 45 days. Could we do a 15-minute call to confirm scope?",
+22,job-0070,"You need a scheduled job that retrains and registers models every week. I built exactly that for a insurance client (Model training pipeline on Airflow): Cut retraining time from 2 days to 3 hours [ai_ml-case-mlops-pipe].
+
+Invoice extraction pipeline: field-level F1 of 0.93 on 4,000 vendor invoices, using Docker [ai_ml-case-invoice-ocr]. My mlops-pipe repo shows the AWS, MLOps side [ai_ml-readme-mlops-pipe]. That client rated the work 4.6 stars [ai_ml-review-mlops-pipe].
+
+Plan: a short scoping call, a first working version in 4 days, then weekly increments with tests and handover notes. I would deliver this for $940 within 14 days. Could we do a 15-minute call to confirm scope?",
+23,job-0004,"You need personalised 'readers also liked' suggestions on a bookshop. I built exactly that for a ecommerce client (Book recommendation engine): Raised click-through on recommendations by 9% [ai_ml-case-recsys-books].
+
+My recsys-books repo shows the FAISS, Redis, implicit feedback side [ai_ml-readme-recsys-books]. That client rated the work 5.0 stars [ai_ml-review-recsys-books].
+
+Plan: a short scoping call, a first working version in 4 days, then weekly increments with tests and handover notes. I would deliver this for $1307 within 14 days. Could we do a 15-minute call to confirm scope?",
+24,job-0042,"You need a system that reads scanned invoices and fills the accounting form. I built exactly that for a fintech client (Invoice extraction pipeline): Field-level F1 of 0.93 on 4,000 vendor invoices [ai_ml-case-invoice-ocr].
+
+Book recommendation engine: raised click-through on recommendations by 9%, using Python [ai_ml-case-recsys-books]. My invoice-ocr repo shows the Docker, LayoutLM side [ai_ml-readme-invoice-ocr]. That client rated the work 5.0 stars [ai_ml-review-churn-lab].
+
+Plan: a short scoping call, a first working version in 4 days, then weekly increments with tests and handover notes. I would deliver this for $1440 within 14 days. Could we do a 15-minute call to confirm scope?",
+25,job-0149,"You need cleaned-up tables everyone reports from. I built which customers cancel and on what plan for a saas client (Subscription churn diagnostics): Identified 3 plans driving 70% of churn [data_analyst-case-churn-sql].
+
+Analytics warehouse with dbt: replaced 140 ad-hoc queries with 38 tested models, using SQL, data modeling, dbt [data_analyst-case-dbt-warehouse].
+
+Plan: a short scoping call, a first working version in 10 days, then weekly increments with tests and handover notes. I would deliver this for $880 within 30 days. Could we do a 15-minute call to confirm scope?",
+26,job-0102,"You need made a slow booking site load fast on phones. I built exactly that for a travel client (Web performance overhaul): LCP improved from 4.1 s to 1.6 s [fullstack-case-perf-audit].
+
+Realtime support chat: handled 2,000 concurrent chats on one instance, using React [fullstack-case-realtime-chat]. My perf-audit repo shows the Core Web Vitals, Webpack side [fullstack-readme-perf-audit]. That client rated the work 5.0 stars [fullstack-review-perf-audit].
+
+Plan: a short scoping call, a first working version in 3 days, then weekly increments with tests and handover notes. I would deliver this for $910 within 7 days. Could we do a 15-minute call to confirm scope?",
+27,job-0124,"You need a faster online shop that takes card payments. I built exactly that for a ecommerce client (Headless e-commerce storefront): Lifted mobile conversion by 14% after the rebuild [fullstack-case-shop-next].
+
+Realtime support chat: handled 2,000 concurrent chats on one instance, using React [fullstack-case-realtime-chat]. My shop-next repo shows the Next.js, Tailwind side [fullstack-readme-shop-next]. That client rated the work 4.6 stars [fullstack-review-shop-next].
+
+Plan: a short scoping call, a first working version in 15 days, then weekly increments with tests and handover notes. I would deliver this for $1360 within 45 days. Could we do a 15-minute call to confirm scope?",
+28,job-0047,"You need personalised 'readers also liked' suggestions on a bookshop. I built exactly that for a ecommerce client (Book recommendation engine): Raised click-through on recommendations by 9% [ai_ml-case-recsys-books].
+
+Clause extraction for contracts: extracted 14 clause types with 0.88 macro F1, using Hugging Face, NLP, Python, spaCy [ai_ml-case-ner-legal]. My recsys-books repo shows the FAISS, Redis side [ai_ml-readme-recsys-books]. That client rated the work 5.0 stars [ai_ml-review-ner-legal].
+
+Plan: a short scoping call, a first working version in 10 days, then weekly increments with tests and handover notes. I would deliver this for $2190 within 30 days. Could we do a 15-minute call to confirm scope?",
+29,job-0141,"You need one page the sales director opens every Monday. I built exactly that for a retail client (Sales performance dashboard): Weekly reporting time dropped from 6 hours to 20 minutes [data_analyst-case-sales-bi].
+
+Analytics warehouse with dbt: replaced 140 ad-hoc queries with 38 tested models, using Git, SQL, data modeling [data_analyst-case-dbt-warehouse]. My sales-bi repo shows the DAX, Power BI side [data_analyst-readme-sales-bi]. That client rated the work 4.6 stars [data_analyst-review-sales-bi].
+
+Plan: a short scoping call, a first working version in 10 days, then weekly increments with tests and handover notes. I would deliver this for $1040 within 30 days. Could we do a 15-minute call to confirm scope?",
+30,job-0074,"You need live chat between customers and agents. I built one API that the mobile app and partners call for a logistics client (REST and GraphQL API layer): Reduced p95 API latency from 900 ms to 180 ms [fullstack-case-api-gateway].
+
+Realtime support chat: handled 2,000 concurrent chats on one instance, using Node.js, React, Socket.IO [fullstack-case-realtime-chat]. That client rated the work 4.6 stars [fullstack-review-api-gateway].
+
+Plan: a short scoping call, a first working version in 10 days, then weekly increments with tests and handover notes. I would deliver this for $1870 within 30 days. Could we do a 15-minute call to confirm scope?",
