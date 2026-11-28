@@ -1,0 +1,53 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	intake(intake)
+	halt(halt)
+	job_analyst(job_analyst)
+	risk_assessor(risk_assessor)
+	fit_matcher(fit_matcher)
+	decide(decide)
+	pricing(pricing)
+	writer(writer)
+	verifier(verifier)
+	critic(critic)
+	compliance(compliance)
+	preview(preview)
+	approval(approval)
+	execute(execute)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> intake;
+	approval -. &nbsp;end&nbsp; .-> __end__;
+	approval -.-> execute;
+	approval -.-> preview;
+	compliance -. &nbsp;end&nbsp; .-> __end__;
+	compliance -.-> preview;
+	critic -. &nbsp;end&nbsp; .-> __end__;
+	critic -.-> compliance;
+	critic -.-> writer;
+	decide -. &nbsp;end&nbsp; .-> __end__;
+	decide -.-> pricing;
+	fit_matcher --> decide;
+	intake -.-> fit_matcher;
+	intake -.-> halt;
+	intake -.-> job_analyst;
+	intake -.-> risk_assessor;
+	job_analyst --> decide;
+	preview -. &nbsp;end&nbsp; .-> __end__;
+	preview -.-> approval;
+	pricing -. &nbsp;end&nbsp; .-> __end__;
+	pricing -.-> writer;
+	risk_assessor --> decide;
+	verifier -. &nbsp;end&nbsp; .-> __end__;
+	verifier -.-> critic;
+	writer -. &nbsp;end&nbsp; .-> __end__;
+	writer -.-> verifier;
+	execute --> __end__;
+	halt --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
