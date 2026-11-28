@@ -25,7 +25,8 @@ COPY data/personas data/personas
 COPY data/policy_pack data/policy_pack
 COPY --from=web /web/dist apps/web/dist
 COPY infra/docker/start.sh /start.sh
-RUN pip install . && python -c "from fastembed import TextEmbedding; from fastembed.rerank.cross_encoder import TextCrossEncoder; \
-TextEmbedding('BAAI/bge-small-en-v1.5'); TextCrossEncoder('Xenova/ms-marco-MiniLM-L-6-v2')" && chmod +x /start.sh
+ARG PRELOAD_MODELS=0
+RUN pip install . && chmod +x /start.sh && if [ "$PRELOAD_MODELS" = "1" ]; then python -c "from fastembed import TextEmbedding; \
+from fastembed.rerank.cross_encoder import TextCrossEncoder; TextEmbedding('BAAI/bge-small-en-v1.5'); TextCrossEncoder('Xenova/ms-marco-MiniLM-L-6-v2')"; fi
 EXPOSE 8000
 CMD ["/start.sh"]

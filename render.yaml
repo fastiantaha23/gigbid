@@ -1,0 +1,22 @@
+# Render Blueprint: free web service built from infra/docker/deploy.Dockerfile.
+# Free instances have 512 MB RAM, so the open embedding/reranker models are swapped for the
+# dependency-free hashing backend (documented in docs/RUNBOOK.md; evals used the real models).
+services:
+  - type: web
+    name: gigbid
+    runtime: docker
+    plan: free
+    dockerfilePath: ./infra/docker/deploy.Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: EMBEDDINGS_BACKEND
+        value: hashing
+      - key: WORKER_MODE
+        value: inline
+      - key: APP_SECRET_KEY
+        generateValue: true
+      - key: TOKEN_ENCRYPTION_KEY
+        generateValue: true
+      - key: REVIEWER_PASSWORD
+        sync: false
