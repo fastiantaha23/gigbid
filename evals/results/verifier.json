@@ -1,0 +1,20 @@
+{
+ "generated_at": "2026-11-28T15:14:50",
+ "labelled_claims": 179,
+ "unsupported_detection": {
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "tp": 107,
+  "fp": 0,
+  "fn": 0
+ },
+ "true_negatives": 72,
+ "accuracy": 1.0,
+ "ungrounded_drafts": {
+  "n": 44,
+  "unsupported_per_proposal_before": 1.0,
+  "unsupported_per_proposal_after": 0.0
+ },
+ "errors": []
+}

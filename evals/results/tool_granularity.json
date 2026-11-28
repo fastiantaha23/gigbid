@@ -1,0 +1,29 @@
+{
+ "generated_at": "2026-11-28T15:29:53",
+ "n_tasks": 40,
+ "selector": "offline BM25 over tool names+descriptions (proxy; set LLM_API_KEY for LLM selection)",
+ "results": {
+  "fine": {
+   "n_tools": 30,
+   "tool_selection_accuracy": 0.825,
+   "argument_accuracy": 0.825,
+   "schema_tokens_per_task": 378,
+   "tokens_per_task": 398
+  },
+  "coarse": {
+   "n_tools": 4,
+   "tool_selection_accuracy": 0.675,
+   "argument_accuracy": 0.5625,
+   "schema_tokens_per_task": 91,
+   "tokens_per_task": 111
+  },
+  "best": {
+   "n_tools": 17,
+   "tool_selection_accuracy": 0.9,
+   "argument_accuracy": 0.9,
+   "schema_tokens_per_task": 402,
+   "tokens_per_task": 422
+  }
+ },
+ "note": "coarse: argument accuracy = 0.5 x correct action + 0.5 x other arguments"
+}

@@ -1,0 +1,22 @@
+{
+ "generated_at": "2026-11-28T14:36:13",
+ "optimisation": "lexical-first evidence grading: skip the cross-encoder for items an exact skill match already proves; grading pool 15->10",
+ "measured_on": "Fit Matcher retrieval for the first 12 dev jobs (63 requirements), same machine, cold reranker cache each run",
+ "before_s_per_job": 2.02,
+ "after_s_per_job": 1.26,
+ "speedup": 1.6,
+ "end_to_end_before_opt_s_per_job_under_load": [
+  8.566,
+  26.16,
+  26.24,
+  27.15,
+  29.38,
+  29.58,
+  30.38,
+  31.73,
+  32.13,
+  35.44,
+  36.39
+ ],
+ "source_logs": "data/processed/pipeline_eval_before_opt.log (not committed; per-job times copied here)"
+}

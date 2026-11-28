@@ -1,0 +1,46 @@
+{
+ "generated_at": "2026-11-28T17:09:55",
+ "strategies": {
+  "A": "evidence-led opening (shipped)",
+  "B": "plan-led opening"
+ },
+ "n_jobs": 146,
+ "reply": {
+  "p_a": 0.726,
+  "p_b": 0.7534,
+  "diff": -0.0274,
+  "z": -0.533,
+  "p_value": 0.5937,
+  "ci95": [
+   -0.128,
+   0.0732
+  ],
+  "significant_at_0.05": false
+ },
+ "hire": {
+  "p_a": 0.2945,
+  "p_b": 0.363,
+  "diff": -0.0685,
+  "z": -1.246,
+  "p_value": 0.2129,
+  "ci95": [
+   -0.176,
+   0.039
+  ],
+  "significant_at_0.05": false
+ },
+ "by_persona": {
+  "ai_ml": {
+   "A_reply": 0.66,
+   "B_reply": 0.792
+  },
+  "fullstack": {
+   "A_reply": 0.667,
+   "B_reply": 0.733
+  },
+  "data_analyst": {
+   "A_reply": 0.854,
+   "B_reply": 0.729
+  }
+ }
+}

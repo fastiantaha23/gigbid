@@ -1,0 +1,128 @@
+{
+ "generated_at": "2026-11-28T15:14:06",
+ "pipeline": "v10_graded",
+ "n_gold_jobs": 182,
+ "n_foreign_jobs": 28,
+ "results": {
+  "shipped: v5 + grading": {
+   "recall@5": 0.9093,
+   "recall@5_perturbed": 0.8613,
+   "mrr": 0.9963,
+   "ndcg@10": 0.9287,
+   "refusal_rate_on_foreign_jobs": 1.0,
+   "by_persona": {
+    "ai_ml": 0.9262,
+    "fullstack": 0.8898,
+    "data_analyst": 0.9113
+   },
+   "by_kind": {
+    "fit": 0.9,
+    "injected": 0.8942,
+    "lowball": 0.9038,
+    "multi": 1.0,
+    "scam": 0.8804,
+    "vague": 0.8875
+   }
+  },
+  "-grading (v5 alone)": {
+   "recall@5": 0.9299,
+   "recall@5_perturbed": 0.9299,
+   "mrr": 0.9818,
+   "ndcg@10": 0.945,
+   "refusal_rate_on_foreign_jobs": 0.0,
+   "by_persona": {
+    "ai_ml": 0.9385,
+    "fullstack": 0.9195,
+    "data_analyst": 0.9315
+   },
+   "by_kind": {
+    "fit": 0.9333,
+    "injected": 0.9327,
+    "lowball": 0.9423,
+    "multi": 1.0,
+    "scam": 0.913,
+    "vague": 0.8375
+   }
+  },
+  "swap base -> v9 graph": {
+   "recall@5": 0.9082,
+   "recall@5_perturbed": 0.7838,
+   "mrr": 1.0,
+   "ndcg@10": 0.9303,
+   "refusal_rate_on_foreign_jobs": 1.0,
+   "by_persona": {
+    "ai_ml": 0.9262,
+    "fullstack": 0.8898,
+    "data_analyst": 0.9081
+   },
+   "by_kind": {
+    "fit": 0.9,
+    "injected": 0.8942,
+    "lowball": 0.9038,
+    "multi": 0.992,
+    "scam": 0.8804,
+    "vague": 0.8875
+   }
+  },
+  "swap base -> v6 contextual": {
+   "recall@5": 0.8745,
+   "recall@5_perturbed": 0.8426,
+   "mrr": 1.0,
+   "ndcg@10": 0.9127,
+   "refusal_rate_on_foreign_jobs": 1.0,
+   "by_persona": {
+    "ai_ml": 0.9098,
+    "fullstack": 0.8449,
+    "data_analyst": 0.8677
+   },
+   "by_kind": {
+    "fit": 0.89,
+    "injected": 0.8846,
+    "lowball": 0.8654,
+    "multi": 0.976,
+    "scam": 0.8696,
+    "vague": 0.6875
+   }
+  },
+  "add v9 to base (v5+v9)": {
+   "recall@5": 0.9093,
+   "recall@5_perturbed": 0.85,
+   "mrr": 1.0,
+   "ndcg@10": 0.9304,
+   "refusal_rate_on_foreign_jobs": 1.0,
+   "by_persona": {
+    "ai_ml": 0.9262,
+    "fullstack": 0.8898,
+    "data_analyst": 0.9113
+   },
+   "by_kind": {
+    "fit": 0.9,
+    "injected": 0.8942,
+    "lowball": 0.9038,
+    "multi": 1.0,
+    "scam": 0.8804,
+    "vague": 0.8875
+   }
+  },
+  "swap base -> v0 naive": {
+   "recall@5": 0.7786,
+   "recall@5_perturbed": 0.7651,
+   "mrr": 1.0,
+   "ndcg@10": 0.846,
+   "refusal_rate_on_foreign_jobs": 1.0,
+   "by_persona": {
+    "ai_ml": 0.8533,
+    "fullstack": 0.7373,
+    "data_analyst": 0.7444
+   },
+   "by_kind": {
+    "fit": 0.8167,
+    "injected": 0.8077,
+    "lowball": 0.7885,
+    "multi": 0.808,
+    "scam": 0.8043,
+    "vague": 0.525
+   }
+  }
+ }
+}

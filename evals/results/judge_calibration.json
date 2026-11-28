@@ -1,0 +1,8 @@
+{
+ "generated_at": "2026-11-28T17:09:57",
+ "items": 30,
+ "judge": "offline rubric judge",
+ "judge_mean": 5.0,
+ "human_labels": 0,
+ "status": "UNCALIBRATED: 0/30 human labels. Fill evals/datasets/judge_calibration_labels.csv and re-run."
+}
